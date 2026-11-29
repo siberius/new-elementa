@@ -4774,7 +4774,7 @@ if(allowSpin&&!t&&!$c&&!jt&&!oi&&(!kbT||i-kbT>1500)&&!Gn.matches&&i-Jc>900?(Ps=M
       if(fact)fact.textContent=St==='en'?f.en:f.cs;
     }
     // CTA: "Prozkoumat ve 3D" jen tehdy, kdy je výroční záznam přímo o prvku nebo je to spec. den prvku
-    var showElCta=isSpec||(todayEntry&&(todayEntry.kat==='Objev prvku'||todayEntry.kat==='Svátek / Den'));
+    var showElCta=isSpec||(todayEntry&&todayEntry.kat==='Objev prvku');
     if(cta){
       if(showElCta){
         cta.textContent=Xe('Prozkoumat '+el.symbol+' ve 3D','Explore '+el.symbol+' in 3D');
