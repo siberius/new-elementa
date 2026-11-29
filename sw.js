@@ -1,7 +1,7 @@
 /* New Elementa — service worker pro offline běh a instalovatelnost.
    Verzi CACHE zvyšuj při každém vydání nového index.html, jinak mají žáci
    starou verzi v otevřených kartách a nová se „neprojeví“. */
-const CACHE = 'new-elementa-v46';
+const CACHE = 'new-elementa-v47';
 const ASSETS = [
   './',
   './index.html',
@@ -37,5 +37,21 @@ self.addEventListener('fetch', (e) => {
       }
       return res;
     }).catch(() => caches.match('./index.html')))
+  );
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = e.notification.data && e.notification.data.url ? e.notification.data.url : './';
+  e.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
+      for (let client of windowClients) {
+        if (client.url.includes('index.html') && 'focus' in client) {
+          if ('navigate' in client) client.navigate(url);
+          return client.focus();
+        }
+      }
+      if (clients.openWindow) return clients.openWindow(url);
+    })
   );
 });
