@@ -1,7 +1,7 @@
 /* New Elementa — service worker pro offline běh a instalovatelnost.
    Verzi CACHE zvyšuj při každém vydání nového index.html, jinak mají žáci
    starou verzi v otevřených kartách a nová se „neprojeví“. */
-const CACHE = 'new-elementa-v38';
+const CACHE = 'new-elementa-v39';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,8 @@ const ASSETS = [
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png',
+  './icons/favicon.ico',
+  './icons/icon.svg',
 ];
 
 self.addEventListener('install', (e) => {
