@@ -1,7 +1,7 @@
 /* New Elementa — service worker pro offline běh a instalovatelnost.
    Verzi CACHE zvyšuj při každém vydání nového index.html, jinak mají žáci
    starou verzi v otevřených kartách a nová se „neprojeví“. */
-const CACHE = 'new-elementa-v68';
+const CACHE = 'new-elementa-v69';
 const ASSETS = [
   './',
   './index.html',
