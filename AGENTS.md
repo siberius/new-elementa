@@ -1,5 +1,9 @@
 # New Elementa — Pravidla a konvence
 
+V oddělené pracovní kopii na tomto počítači je společné jádro v `/home/lu/Dokumenty/aicoding/AGENTS.md`.
+
+Nejdřív přečti [společné pracovní jádro aicoding](../../AGENTS.md).
+
 ## Pravidlo pro instalaci na plochu mobilu (PWA), ikony a zákaz duplicit (§7.11)
 Při vytvoření či úpravě funkce instalace aplikace na plochu mobilu je **povinné automaticky navrhnout, vygenerovat a do projektu integrovat kompletní sadu aplikačních ikon i manifest**:
 1. **Uložení výhradně ve složce `icons/`:** Všechny ikony patří do podsložky `icons/` (`icon.svg`, `favicon.svg`, `icon-512.png`, `icon-192.png`, `apple-touch-icon.png` 180×180 px pro iOS Safari, `favicon.ico`, `manifest.json` / `manifest.webmanifest`).
