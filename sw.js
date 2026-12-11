@@ -1,7 +1,6 @@
-/* New Elementa — service worker pro offline běh a instalovatelnost.
-   Verzi CACHE zvyšuj při každém vydání nového index.html, jinak mají žáci
-   starou verzi v otevřených kartách a nová se „neprojeví“. */
-const CACHE = 'new-elementa-v69';
+/* New Elementa: service worker pro offline běh. Verzi cache zvyšuj při vydání. */
+const CACHE = 'new-elementa-v70';
+const START_URL = self.registration.scope;
 const ASSETS = [
   './',
   './index.html',
@@ -12,46 +11,63 @@ const ASSETS = [
   './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png',
   './icons/favicon.ico',
+  './icons/favicon.svg',
   './icons/icon.svg',
 ];
 
-self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+self.addEventListener('install', (event) => {
+  event.waitUntil(caches.open(CACHE)
+    .then(cache => cache.addAll(ASSETS.map(path => new Request(path, {cache:'reload'}))))
+    .then(() => self.skipWaiting()));
 });
 
-self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+self.addEventListener('activate', (event) => {
+  event.waitUntil(caches.keys()
+    .then(keys => Promise.all(keys
+      .filter(key => key !== CACHE && /^new-elementa-v\d+$/.test(key))
+      .map(key => caches.delete(key))))
+    .then(() => self.clients.claim()));
 });
 
-self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
-  e.respondWith(
-    caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
-      if (res && res.ok && new URL(e.request.url).origin === self.location.origin) {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(e.request, copy));
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET' || !request.url.startsWith(START_URL)) return;
+
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    try {
+      const response = await fetch(request);
+      if (response.ok && response.type === 'basic') {
+        await cache.put(request, response.clone()).catch(() => {});
       }
-      return res;
-    }).catch(() => caches.match('./index.html')))
-  );
+      return response;
+    } catch (error) {
+      // Instalovaná aplikace se může otevírat i s parametry v adrese.
+      const url = new URL(request.url);
+      url.search = '';
+      if (request.mode === 'navigate' &&
+          (url.href === START_URL || url.href === new URL('./index.html', START_URL).href)) {
+        const start = await cache.match(START_URL);
+        if (start) return start;
+      }
+      throw error;
+    }
+  })());
 });
 
-self.addEventListener('notificationclick', (e) => {
-  e.notification.close();
-  const url = e.notification.data && e.notification.data.url ? e.notification.data.url : './';
-  e.waitUntil(
-    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
-      for (let client of windowClients) {
-        if (client.url.includes('index.html') && 'focus' in client) {
-          if ('navigate' in client) client.navigate(url);
-          return client.focus();
-        }
-      }
-      if (clients.openWindow) return clients.openWindow(url);
-    })
-  );
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil((async () => {
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const index = new URL('./index.html', START_URL).href;
+    for (const window of windows) {
+      const url = new URL(window.url);
+      url.search = '';
+      url.hash = '';
+      if (url.href === START_URL || url.href === index) return window.focus();
+    }
+    return self.clients.openWindow(START_URL);
+  })());
 });

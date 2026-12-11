@@ -46,7 +46,7 @@ No installation, no build:
 2. **Local:** Download or clone the repository and open `index.html` in a modern browser (double-click is enough).
 3. You need WebGL 2 and hardware acceleration.
 
-The model and the embedded database **work offline**. If a connection is available, the app tries to update the element data online.
+The model and the embedded database **work offline**. The daily card uses the device’s local date. If you enable alerts, the app checks for selected anniversaries when you open it.
 
 ### Controls
 
@@ -61,7 +61,7 @@ The model and the embedded database **work offline**. If a connection is availab
 ### Data and Third-Party Licenses
 
 - **Element database:** [Bowserinator / Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).  
-  Embedded backup: 118 elements (28 September 2026); a selection of fields from the source. The Czech element names are the app’s own data. Data updates online.
+  Embedded database: 118 elements (28 September 2026), with selected fields from the source. The Czech element names are the app’s own data.
 - **3D library:** Three.js r180 + OrbitControls, embedded directly in `index.html` · MIT (© 2010–2025 the three.js authors · <https://threejs.org/license>).
 - **Curriculum / facts:** [IUPAC – periodic table](https://iupac.org/what-we-do/periodic-table-of-elements/).
 
@@ -125,7 +125,7 @@ Nic se neinstaluje, žádný build:
 2. **Lokálně:** Stáhni nebo naklonuj repozitář a otevři `index.html` v moderním prohlížeči (dvojklik stačí).
 3. Potřebuješ WebGL 2 a hardwarovou akceleraci.
 
-Model i zabudovaná databáze **fungují bez internetu**. Je-li připojení k dispozici, aplikace se pokusí aktualizovat data prvků online.
+Model i zabudovaná databáze **fungují bez internetu**. Karta dne se řídí datem zařízení. Při zapnutých upozorněních aplikace po otevření zkontroluje, zda na dnešek připadá některé z vybraných výročí.
 
 ### Ovládání
 
@@ -140,7 +140,7 @@ Model i zabudovaná databáze **fungují bez internetu**. Je-li připojení k di
 ### Data a licence třetích stran
 
 - **Databáze prvků:** [Bowserinator / Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).  
-  Vložená záloha: 118 prvků (28. 9. 2026), výběr polí ze zdroje. České názvy prvků jsou vlastní data aplikace. Online se data aktualizují.
+  Vložená databáze obsahuje 118 prvků (28. 9. 2026) a vybraná pole ze zdroje. České názvy prvků jsou vlastní data aplikace.
 - **3D knihovna:** Three.js r180 + OrbitControls, vložené přímo do `index.html` · MIT (© 2010–2025 autoři three.js · <https://threejs.org/license>).
 - **Kurikulum / fakta:** [IUPAC – periodická soustava](https://iupac.org/what-we-do/periodic-table-of-elements/).
 
