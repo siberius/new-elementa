@@ -1290,12 +1290,16 @@
     "day": 27,
     "month": 4,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu dubnia (1970) & * P. H. Abelson (1913)",
+    "kdo": "Oznámení výsledků výzkumu prvku 105",
     "rok": "1970",
     "prvek": "Db (105), Np (93), O (8)",
-    "txt": "Tým A. Ghiorsa v Berkeley oznámil prvek 105 (²⁴⁹Cf + ¹⁵N); Abelson spoluobjevil neptunium; r. 1775 Lavoisierův pokus s HgO a kyslíkem.",
-    "kdo_en": "Announcement of the Discovery of Aprilium (1970) & * P. H. Abelson (1913)",
-    "txt_en": "A. Ghiorso's team at Berkeley reported element 105 (²⁴⁹Cf + ¹⁵N); Abelson co-discovered neptunium; 1775 Lavoisier's experiment with HgO and oxygen."
+    "txt": "V roce 1970 tým Alberta Ghiorsa oznámil přípravu izotopu ²⁶⁰Db z kalifornia a dusíku. V tento den se roku 1913 narodil Philip Abelson, spoluobjevitel neptunia. V roce 1775 popsal Antoine Lavoisier pokus, při němž zahříváním oxidu rtuťnatého získal kyslík.",
+    "kdo_en": "Berkeley team reports element 105",
+    "txt_en": "In 1970, Albert Ghiorso’s team reported producing ²⁶⁰Db from californium and nitrogen. Philip Abelson, who helped discover neptunium, was born on this date in 1913. In 1775, Antoine Lavoisier described an experiment in which he obtained oxygen by heating mercury(II) oxide.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/April.html",
+      "https://doi.org/10.1103/PhysRevLett.24.1498"
+    ]
   },
   "04-28": {
     "day": 28,
@@ -2302,12 +2306,16 @@
     "day": 28,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* P. A. Čerenkov (1904) & * Ch. H. Townes (1915)",
+    "kdo": "Narození Pavla Čerenkova a Charlese Townese",
     "rok": "1904",
     "prvek": "Čerenkovovo záření, laser",
-    "txt": "Čerenkov objevil záření klíčové pro detektory neutrin a urychlovačové detektory; Townes spoluvynalezl laser. maser a",
-    "kdo_en": "* P. A. Cherenkov (1904) & * Ch. H. Townes (1915)",
-    "txt_en": "Cherenkov discovered radiation key to neutrino detectors and accelerator detectors; Townes co-invented the laser. masseur a"
+    "txt": "Pavel Čerenkov se narodil v roce 1904. Studoval světlo, které vyzařuje nabitá částice pohybující se prostředím rychleji než světlo v tomto prostředí. Charles Townes, narozený v roce 1915, se podílel na vývoji maseru a laseru.",
+    "kdo_en": "Births of Pavel Cherenkov and Charles Townes",
+    "txt_en": "Pavel Cherenkov was born in 1904. He studied the light emitted by a charged particle travelling through a medium faster than light travels through that medium. Charles Townes, born in 1915, helped develop the maser and the laser.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1958/cerenkov/facts/",
+      "https://www.nobelprize.org/prizes/physics/1964/townes/facts/"
+    ]
   },
   "07-29": {
     "day": 29,
@@ -2786,12 +2794,16 @@
     "day": 10,
     "month": 9,
     "kat": "Částicová fyzika",
-    "kdo": "První svazek v LHC (2008) & * C. G. Mosander (1797) & * A. H. Compton (1892)",
+    "kdo": "První oběh protonů v urychlovači LHC",
     "rok": "2008",
     "prvek": "LHC (p⁺), La, Er, Tb, foton",
-    "txt": "V 27km prstenci LHC oběhl první svazek protonů; Mosander objevil La, Er, Tb; Compton prokázal částicovou povahu fotonu.",
-    "kdo_en": "First volume at LHC (2008) & * C. G. Mosander (1797) & * A. H. Compton (1892)",
-    "txt_en": "In the 27km ring of the LHC, the first beam of protons orbited; Mosander discovered La, Er, Tb; Compton demonstrated the particle nature of the photon."
+    "txt": "V roce 2008 v CERN poprvé navedli svazek protonů po celém 27kilometrovém okruhu LHC. Na stejný den připadají narozeniny Carla Mosandera (1797), objevitele lanthanu, erbia a terbia, a Arthura Comptona (1892), který studoval rozptyl rentgenového záření.",
+    "kdo_en": "First proton beam completes a lap of the LHC",
+    "txt_en": "In 2008, CERN steered a proton beam around the entire 27-kilometre LHC ring for the first time. Carl Mosander, who discovered lanthanum, erbium and terbium, was born on this date in 1797. Arthur Compton, who studied X-ray scattering, was born in 1892.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/September.html",
+      "https://home.cern/first-beam-in-the-lhc-accelerating-science/"
+    ]
   },
   "09-11": {
     "day": 11,
@@ -3809,12 +3821,15 @@
     "day": 12,
     "month": 12,
     "kat": "Objev prvku",
-    "kdo": "Oznámení 1. čisté sloučeniny kalifornia & * A. Werner",
+    "kdo": "První čistá sloučenina kalifornia",
     "rok": "",
     "prvek": "Cf (98), komplexy kovů",
-    "txt": "V USA představena 1. čistá sloučenina prvku 98; Werner založil koordinační chemii (také * W. Henry 1775, rozpustnost plynů)305.",
-    "kdo_en": "Notice 1. pure compounds california & * A. Werner",
-    "txt_en": "1st pure element 98 compound introduced in US; Werner founded coordination chemistry (also * W. Henry 1775, solubility of gases)305."
+    "txt": "Na zasedání Americké jaderné společnosti v roce 1960 vědci oznámili přípravu první čisté sloučeniny kalifornia. V tento den se narodili také Alfred Werner, průkopník koordinační chemie, a William Henry, který zkoumal rozpustnost plynů v kapalinách.",
+    "kdo_en": "First pure compound of californium",
+    "txt_en": "At a 1960 meeting of the American Nuclear Society, researchers reported the first pure compound of californium. This date is also the birthday of Alfred Werner, a pioneer of coordination chemistry, and William Henry, who studied the solubility of gases in liquids.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/December.html"
+    ]
   },
   "12-13": {
     "day": 13,
@@ -3864,12 +3879,16 @@
     "day": 17,
     "month": 12,
     "kat": "Objev prvku",
-    "kdo": "Laboratorní objev štěpení uranu (1938) & * H. Davy (1778) & * W. Libby (1908)",
+    "kdo": "Pokus, který vedl k vysvětlení štěpení uranu",
     "rok": "1938",
     "prvek": "U (92), Na–Ba, B, ¹⁴C",
-    "txt": "Hahn a Strassmann detekovali štěpení uranu; Davy izoloval Na, K, Ca, Mg, Sr, Ba, B; Libby vyvinul ¹⁴C datování (r. 1832 též Faradayův 1. zákon elektrolýzy)305.",
-    "kdo_en": "Laboratory Discovery of Uranium Fission (1938) & * H. Davy (1778) & * W. Libby (1908)",
-    "txt_en": "Hahn and Strassmann detected the fission of uranium; Davy isolated Na, K, Ca, Mg, Sr, Ba, B; Libby vyvinul ¹⁴C datování (r. 1832 též Faradayův 1. zákon elektrolýzy)305."
+    "txt": "V roce 1938 našli Otto Hahn a Fritz Strassmann mezi produkty ozáření uranu baryum. Výsledek později vysvětlili Lise Meitnerová a Otto Frisch jako štěpení jádra. V tento den se narodili také Humphry Davy (1778), který izoloval sodík a draslík, a Willard Libby (1908), autor radiouhlíkové datovací metody. V roce 1832 formuloval Michael Faraday první zákon elektrolýzy.",
+    "kdo_en": "The experiment that led to the explanation of uranium fission",
+    "txt_en": "In 1938, Otto Hahn and Fritz Strassmann found barium among the products of uranium irradiation. Lise Meitner and Otto Frisch later explained the result as nuclear fission. Humphry Davy, who isolated sodium and potassium, was born on this date in 1778, and Willard Libby, who developed radiocarbon dating, in 1908. In 1832, Michael Faraday stated his first law of electrolysis.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/December.html",
+      "https://www.loc.gov/item/today-in-history/december-17"
+    ]
   },
   "12-18": {
     "day": 18,
@@ -3886,23 +3905,33 @@
     "day": 19,
     "month": 12,
     "kat": "Objev prvku",
-    "kdo": "Syntéza berkelia (1949) & * V. Votruba (1909) & * E. Cornell (1961)",
+    "kdo": "Objev berkelia",
     "rok": "1949",
     "prvek": "Bk (97), BEC (Rb), QED",
-    "txt": "V Berkeley izolován 5. transuran berkelium; Votruba založil českou částicovou fyziku; Cornell spoluvytvořil 1. BEC (také * A. Walsh 1916, AAS)112.",
-    "kdo_en": "Berkelium Synthesis (1949) & * V. Votruba (1909) & * E. Cornell (1961)",
-    "txt_en": "5th transuranium berkelium isolated at Berkeley; Votruba founded Czech particle physics; Cornell spoluvytvořil 1. BEC (také * A. Walsh 1916, AAS)112."
+    "txt": "V roce 1949 vědci v Berkeley objevili berkelium. Na stejný den připadají narozeniny fyzika Václava Votruby (1909), průkopníka československé částicové fyziky, Alana Walshe (1916), který rozvinul atomovou absorpční spektrometrii, a Erica Cornella (1961), který se podílel na přípravě Boseho–Einsteinova kondenzátu.",
+    "kdo_en": "Discovery of berkelium",
+    "txt_en": "In 1949, researchers in Berkeley discovered berkelium. Also born on this date were Václav Votruba (1909), a pioneer of particle physics in Czechoslovakia, Alan Walsh (1916), who developed atomic absorption spectrometry, and Eric Cornell (1961), who helped produce a Bose–Einstein condensate.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/December.html",
+      "https://www.mat.savba.sk/MATEMATICI/matematici.php?cislo=243",
+      "https://www.nobelprize.org/prizes/physics/2001/cornell/facts/"
+    ]
   },
   "12-20": {
     "day": 20,
     "month": 12,
     "kat": "Objev prvku",
-    "kdo": "Identifikace einsteinia (1952) & vyhlášení IYPT 2019 (2017) & * J. Heyrovský (1890)",
+    "kdo": "Objev einsteinia",
     "rok": "1952",
     "prvek": "Es (99), PSP, polarografie",
-    "txt": "V Berkeley identifikován prvek 99 z testu Ivy Mike; OSN vyhlásila rok IYPT; 2019 za narození českého nobelisty J. Heyrovského.",
-    "kdo_en": "Identification of einsteinium (1952) & announcement of IYPT 2019 (2017) & * J. Heyrovský (1890)",
-    "txt_en": "V Berkeley identifikován prvek 99 z testu Ivy Mike; UN declares year of IYPT; 2019 za narození českého nobelisty J. Heyrovského."
+    "txt": "V roce 1952 vědci v Berkeley identifikovali einsteinium. Na stejný den připadá narození Jaroslava Heyrovského (1890), průkopníka polarografie. V roce 2017 vyhlásilo Valné shromáždění OSN rok 2019 Mezinárodním rokem periodické tabulky chemických prvků.",
+    "kdo_en": "Discovery of einsteinium",
+    "txt_en": "In 1952, researchers in Berkeley identified einsteinium. Jaroslav Heyrovský, a pioneer of polarography, was born on the same date in 1890. In 2017, the UN General Assembly proclaimed 2019 the International Year of the Periodic Table of Chemical Elements.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/DecemberIYPT.html",
+      "https://www.nobelprize.org/prizes/chemistry/1959/heyrovsky/facts/",
+      "https://iupac.org/united-nations-proclaims-international-year-periodic-table-chemical-elements/"
+    ]
   },
   "12-21": {
     "day": 21,
