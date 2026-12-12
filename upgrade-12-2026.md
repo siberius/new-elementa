@@ -157,6 +157,12 @@ V kartě prvku se rozložení rovin na kouli skryje a zůstane akce **Zaostřit 
 
 Opravu jsme potvrdili na testovací adrese a 12. prosince 2026 nasadili na [školní web New Elementa](https://school.vibemaker.cz/new-elementa/). Nasazení zahrnulo `index.html` a `sw.js` s cache v72. Místní test nad produkčními soubory v71 ověřil oznámení o aktualizaci, zachování pokroku a offline start.
 
+### Vydání v73
+
+V nabídce **Další pohledy** lze přepnout mezi Janetovou a klasickou tabulkou se stejným vybraným prvkem. Tlačítko **Sdílet prvek** předá přímý odkaz systémové nabídce nebo ho zkopíruje do schránky. Když kopírování selže, aplikace zobrazí odkaz k ručnímu zkopírování. Přímý odkaz otevře kartu také v náhradní tabulce bez WebGL.
+
+Dne 12. prosince 2026 jsme nasadili `index.html` a `sw.js` na [školní web New Elementa](https://school.vibemaker.cz/new-elementa/). Místní test nad produkční v72 potvrdil oznámení o aktualizaci, zachování uloženého pokroku a offline start s cache v73. Na [GitHub Pages](https://siberius.github.io/new-elementa/) jsme ověřili přepínání tabulek v obou jazycích, kopírování a otevření přímého odkazu. Systémovou nabídku sdílení jsme ověřili simulací v Chromu.
+
 ## Kontrola před předáním každého vydání
 
 - Otevři kopii samotného `index.html` z disku s vypnutou sítí. Najdi Fe, otevři kartu dne a spusť misi. Samostatně na lokálním HTTP serveru ověř instalovanou PWA po prvním načtení, přechod ze staré cache a opětovné spuštění offline.
