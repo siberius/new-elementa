@@ -1,5 +1,5 @@
 /* New Elementa: service worker pro offline běh. Verzi cache zvyšuj při vydání. */
-const CACHE = 'new-elementa-v71';
+const CACHE = 'new-elementa-v72';
 const START_URL = self.registration.scope;
 const ASSETS = [
   './',
