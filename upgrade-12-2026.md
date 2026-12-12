@@ -135,3 +135,10 @@ Starší TeSaveProgress() zapisuje do solved.zs cílové Z. V migraci proto pou�
 Pilot učitelského odkazu může nést například fragment `#lesson=v1&view=sphere&missions=zs-liquid-metal&blind=1`. Tento příklad ověřuje jednu misi při vývoji. Hotové sestavy mají rozsah uvedený v C8. Současný fragment `#element-26` musí dále otevřít železo. Učitel otevře odkaz na čistém zařízení, žák absolvuje první úlohu a po obnovení stránky pokračuje ve své vlastní relaci. Neznámá verze konfigurace nabídne běžný start. QR kód zakóduje přesně tutéž adresu místně a bez údajů o žákovi.
 
 **Předání další směně nebo modelu:** do krátkého zápisu uveď ID dokončeného kroku, změněné funkce, vstupy skutečně spuštěných zkoušek, pozorovaný výsledek a jeden následující krok. Pro první iteraci stačí reprodukce La, opravený detail ve dvou režimech a zpráva o kontrole Ba/Ce. Tím vznikne vzor pro další opravy před plošným zásahem do všech 118 prvků.
+
+### Návrh pro dlouhodobou údržbu zdrojů výročí
+
+- Ke každé historické události vyber doklad, který výslovně potvrzuje datum a popis události. Pro vědecký článek použij DOI, pro dějiny instituce její archiv a pro udělení ceny oficiální databázi pořadatele.
+- Pro další čtení o prvku lze nabídnout příslušné heslo v Britannice, na Wikipedii ve zvoleném jazyce nebo v periodické tabulce Royal Society of Chemistry. V rozhraní pojmenuj odkaz podle cíle, například „ECS · První zasedání“ nebo „Britannica · Hliník“. U Wikipedie může interní ověřovací protokol uchovat také trvalý odkaz na konkrétní revizi.
+- Spolu s adresou uchovej název dokumentu, instituci nebo autora, rok vydání, DOI či jiný identifikátor, datum věcného ověření a případně číslo stránky. Vložený český a anglický text má dát smysl i bez sítě.
+- Před vydáním a při pravidelné redakční kontrole projdi cílové adresy včetně přesměrování. U přesměrování ověř také název a obsah cíle, protože přesun na domovskou stránku může vrátit stav 200. Timeout, zákaz přístupu pro roboty či předplatné vyžadují zvláštní vyhodnocení. Při zániku stránky hledej stejný dokument podle citace a případně připoj veřejnou archivní kopii.
