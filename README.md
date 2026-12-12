@@ -6,16 +6,18 @@ Interactive 3D visualization of the periodic table in a single HTML file.
 Interaktivní 3D vizualizace periodické soustavy prvků v jediném HTML souboru.  
 118 prvků · 7 period · 3 protínající se roviny (elektronové bloky s / p / d / f).
 
-[![Online App](https://img.shields.io/badge/🚀%20Online%20Web%20App-school.vibemaker.cz%2Fnew-elementa-blue?style=for-the-badge)](https://school.vibemaker.cz/new-elementa/)  
-[![Elements](https://img.shields.io/badge/118%20elements-7%20periods-blue?style=flat-square)](https://school.vibemaker.cz/new-elementa/)
+[![Online App](https://img.shields.io/badge/🚀%20Online%20Web%20App-school.vibemaker.cz%2Felementa-blue?style=for-the-badge)](https://school.vibemaker.cz/elementa/)
+[![Elements](https://img.shields.io/badge/118%20elements-7%20periods-blue?style=flat-square)](https://school.vibemaker.cz/elementa/)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![No build](https://img.shields.io/badge/build-not%20required-lightgrey?style=flat-square)](index.html)
 [![PWA Ready](https://img.shields.io/badge/PWA-offline%20ready-brightgreen?style=flat-square)](sw.js)
 
-> 🚀 **Online verze / Live 3D web app:** [https://school.vibemaker.cz/new-elementa/](https://school.vibemaker.cz/new-elementa/)  
+> 🚀 **Online verze / Live 3D web app:** [https://school.vibemaker.cz/elementa/](https://school.vibemaker.cz/elementa/)
 > *(Aplikace běží přímo v prohlížeči, funguje offline a nevyžaduje instalaci)*
+>
+> **Testovací verze v71 / v71 test preview** · [GitHub Pages](https://siberius.github.io/new-elementa/)
 
-[![New Elementa — 3D Spatial Map of the Elements](new-elementa.gif)](https://school.vibemaker.cz/new-elementa/)
+[![New Elementa — 3D Spatial Map of the Elements](new-elementa.gif)](https://school.vibemaker.cz/elementa/)
 
 ---
 
@@ -28,8 +30,11 @@ Interaktivní 3D vizualizace periodické soustavy prvků v jediném HTML souboru
 - **Exploring relations** — highlight a period, group / series or a comparison pair (e.g. La ↔ Ac); guides for the group 3 convention (Sc–Y–Lu–Lr).
 - **Search** — by symbol, name or atomic number.
 - **Keyboard navigation** — arrow keys rotate and tilt, `+` / `-` zoom, `Home` resets the view.
-- **Teaching mode** — five tasks in one panel: predict the period and block of an element, a four-question Socratic check (group 3 convention, Lr with a 7p electron, what the ellipses mean, how many elements period 6 has), a flat periodic table, progressive hints, and a short formative summary. The panel rolls up into a strip under the header so the model stays usable, and the camera turns to the element once it has been identified.
-- **Flat periodic table** — the printed layout with sector-coloured sockets and glossy CPK spheres that match the 3D model; type in the field above it, `Enter` selects, arrow keys move between matches.
+- **Learning missions** — 19 missions across four levels. Choose an element, confirm the answer and use hints or feedback to revise it. Learning progress is stored in this browser.
+- **Learning labs** — first ionization energy, states of matter at 1 atm, bond character and the origins of elements.
+- **More views** — Janet’s left-step table and a sample chart of nuclides. Compare isotopes and open their shared element card.
+- **Hydrogen orbital** — the hydrogen card includes a 2D probability-density slice for the 1s and 2s states.
+- **3D table** — search by symbol, name or atomic number, filter periods and project the electron blocks into layers.
 - **Appearance settings** — colors by periods / blocks / categories, labels, auto-rotation, band opacity, layer spacing, unfolding the planes, front / top / perspective views.
 - **Czech / English** — language switch in the map and settings panel.
 
@@ -42,11 +47,11 @@ Interaktivní 3D vizualizace periodické soustavy prvků v jediném HTML souboru
 
 No installation, no build:
 
-1. **Online:** Open [https://school.vibemaker.cz/new-elementa/](https://school.vibemaker.cz/new-elementa/)
+1. **Online:** Open [https://school.vibemaker.cz/elementa/](https://school.vibemaker.cz/elementa/)
 2. **Local:** Download or clone the repository and open `index.html` in a modern browser (double-click is enough).
-3. You need WebGL 2 and hardware acceleration.
+3. The 3D views use WebGL 2. A fallback table is available when it cannot start.
 
-The model and the embedded database **work offline**. The daily card uses the device’s local date. If you enable alerts, the app checks for selected anniversaries when you open it.
+The model and the embedded database **work offline**. To test PWA installation and offline reloading, first open the HTTPS preview online so the service worker can cache the app. The daily card uses the device’s local date. If you enable alerts, the app checks for selected anniversaries when you open it.
 
 ### Controls
 
@@ -72,7 +77,7 @@ The ellipses are a map of the system, not electron trajectories. Sector sizes an
 Why are related educational applications featured here? This project is part of an open didactic ecosystem created by a biology and computer science teacher. All tools in this suite share three foundational pedagogical principles:
 
 - **Zero technical barrier:** Single-file SPAs with no build step, no backend server, and no setup. They run instantly on school computers, tablets, and phones directly in any modern browser, fully functional offline.
-- **Exploratory & visual learning:** Complex spatial and logical structures (such as 3D atomic orbital planes in *New Elementa* or algorithm loops in *CodeFlowChart*) are transformed into tangible, interactive models where students learn by direct exploration and immediate feedback.
+- **Exploratory & visual learning:** Complex spatial and logical structures (such as the spatial arrangement of element blocks in *New Elementa* or algorithm loops in *CodeFlowChart*) are transformed into tangible, interactive models where students learn by direct exploration and immediate feedback.
 - **Data privacy & student safety:** 100% offline-first architecture with local browser storage only — no pupil registration, no passwords, no user tracking, and no external telemetry.
 
 **Explore related classroom tools:**
@@ -107,8 +112,11 @@ The MIT license covers the app's own code. Three.js and OrbitControls have their
 - **Objevování souvislostí** — zvýraznění periody, skupiny / řady a srovnávací dvojice (např. La ↔ Ac); vodítka pro konvenci skupiny 3 (Sc–Y–Lu–Lr).
 - **Vyhledávání** — podle značky, názvu nebo protonového čísla.
 - **Klávesnice** — šipky otáčejí a naklánějí, `+` / `-` přibližují, `Home` vrací výchozí pohled.
-- **Režim výuky** — pět úkolů v jednom panelu: předpověď periody a bloku prvku, sokratická kontrola ze čtyř otázek (konvence skupiny 3, Lr s elektronem 7p, význam elips, počet prvků 6. periody), plošná periodická tabulka, postupné nápovědy a krátká zpětná vazba. Panel se sroluje do lišty pod hlavičkou, aby šel dál používat model, a po určení prvku se kamera natočí na jeho kouli.
-- **Plošná periodická tabulka** — tištěné rozvržení s lůžky ve fázové barvě sektoru a lesklými koulemi CPK, které odpovídají 3D modelu; do pole nad tabulkou se píše jako do běžné tabulky, `Enter` vybere, šipky jedou mezi nálezy.
+- **Výukové mise** — 19 misí ve čtyřech úrovních. Vyber prvek, potvrď odpověď a podle nápovědy nebo zpětné vazby ji můžeš opravit. Pokrok se ukládá v prohlížeči.
+- **Výukové laboratoře** — první ionizační energie, skupenství při 1 atm, charakter vazeb a vznik prvků.
+- **Další pohledy** — Janetova levokroková tabulka a ukázková mapa nuklidů. Porovnej izotopy a otevři jejich společnou kartu prvku.
+- **Orbital vodíku** — karta vodíku obsahuje 2D řez hustotou pravděpodobnosti pro stavy 1s a 2s.
+- **3D tabulka** — hledej podle značky, názvu nebo protonového čísla, filtruj periody a vysuň elektronové bloky do vrstev.
 - **Nastavení vzhledu** — barvy podle period / bloků / kategorií, popisky, automatické otáčení, průsvitnost pásů, rozestup vrstev, rozložení rovin, pohledy zepředu / shora / perspektiva.
 - **Čeština / angličtina** — přepínač jazyka v mapě a nastavení.
 
@@ -121,11 +129,11 @@ The MIT license covers the app's own code. Three.js and OrbitControls have their
 
 Nic se neinstaluje, žádný build:
 
-1. **Online:** Otevři [https://school.vibemaker.cz/new-elementa/](https://school.vibemaker.cz/new-elementa/)
+1. **Online:** Otevři [https://school.vibemaker.cz/elementa/](https://school.vibemaker.cz/elementa/)
 2. **Lokálně:** Stáhni nebo naklonuj repozitář a otevři `index.html` v moderním prohlížeči (dvojklik stačí).
-3. Potřebuješ WebGL 2 a hardwarovou akceleraci.
+3. Prostorové pohledy používají WebGL 2. Když se nepodaří spustit, otevře se náhradní tabulka.
 
-Model i zabudovaná databáze **fungují bez internetu**. Karta dne se řídí datem zařízení. Při zapnutých upozorněních aplikace po otevření zkontroluje, zda na dnešek připadá některé z vybraných výročí.
+Model i zabudovaná databáze **fungují bez internetu**. Pro test instalace PWA a offline obnovení otevři testovací HTTPS adresu nejdřív s připojením, aby se soubory uložily do cache. Karta dne se řídí datem zařízení. Při zapnutých upozorněních aplikace po otevření zkontroluje, zda na dnešek připadá některé z vybraných výročí.
 
 ### Ovládání
 

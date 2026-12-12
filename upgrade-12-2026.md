@@ -126,7 +126,7 @@ V nabídce **Další pohledy** je Janetova tabulka se 118 prvky v osmi řádcíc
 
 Mapa obsahuje 13 nuklidů H, He, C, N a O. Na vodorovné ose je počet neutronů N, na svislé počet protonů Z. Uhlík-12 a uhlík-14 mají oba Z = 6, jejich N je 6 a 8. Při změně pohledu zůstává stejné Z a při návratu k mapě se obnoví naposledy zvolený nuklid daného prvku, pokud se mezitím nezměnil prvek. Oba nuklidy otevírají stejný detail uhlíku. U prvku mimo sadu se zobrazí informace o chybějících datech. [NIST · izotopová data](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl)
 
-V Chromu ověřeno offline česky na 320 a 390 px a anglicky na 390 a 1200 px. Prošla kontrola 118 unikátních prvků a vybraných pozic, dotykového posouvání, klávesnice, návratu z mapy a otevření původní karty uhlíku. Výchozím pohledem zůstává dosavadní 3D model.
+V Chromu ověřeno offline česky na 320 a 390 px a anglicky na 390 a 1200 px. Prošla kontrola 118 unikátních prvků a vybraných pozic, dotykového posouvání, klávesnice, návratu z mapy a otevření původní karty uhlíku. Oba pohledy se načetly také offline z cache PWA. Výchozím pohledem zůstává dosavadní 3D model.
 
 
 ### C7. Malý panel orbitalů vodíku
@@ -135,6 +135,16 @@ Z karty vodíku lze vedle elektronové konfigurace otevřít 2D řez hustotou pr
 
 Panel přidává přibližně 5,5 kB do samotného HTML. Kreslí se až po otevření, používá Canvas 2D a při práci nevyžaduje síť. V Chromu ověřeno offline česky na 320 a 390 px, anglicky na 390 a 1200 px, dotykem i klávesnicí. Kontrola řezu 2s měřila hodnoty pixelů před radiálním uzlem, v uzlu a za ním. Ověřen je návrat do detailu vodíku a načtení panelu offline z cache PWA.
 
+
+## Testovací vydání v71
+
+Testovací sestava je určená pro [GitHub Pages](https://siberius.github.io/new-elementa/) na samostatném původu. Obsahuje pracovní verzi po A, B, C1–C6 a malý panel vodíkových orbitalů z C7. Pokrok a offline cache se ukládají odděleně od ostrého školního webu. První otevření proveď s připojením k internetu.
+
+1. Na telefonu otevři železo přes hledání, přepni pohled a zavři detail. U chloru porovnej elipsy, kouli a Janetovu tabulku.
+2. V Dalších pohledech porovnej uhlík-12 a uhlík-14. Na kartě vodíku přepni mezi 1s a 2s.
+3. Potvrď odpověď v misi, znovu otevři aplikaci offline a zkontroluj uložený pokrok. Testovací upozornění ověř v izolovaném profilu prohlížeče.
+
+Výsledky místních průchodů jsou popsané u jednotlivých kroků. Pilot se žáky a kompilace balíčku pro Google Play zatím nebyly součástí tohoto vydání.
 
 ## Kontrola před předáním každého vydání
 
