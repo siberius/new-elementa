@@ -370,18 +370,40 @@ body.wfb-on #loader{display:none!important}
 .projection-picker{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-block:8px}
 .projection-picker select{max-width:100%}
 .projection-scroll{overflow:auto;overscroll-behavior-inline:contain}
-.janet-grid,.nuclide-grid{display:grid;width:max-content;gap:3px;padding:4px}
+.janet-grid,.classic-grid,.nuclide-grid{display:grid;width:max-content;gap:3px;padding:4px}
 .janet-grid{grid-template-columns:repeat(32,34px);grid-template-rows:24px repeat(8,40px)}
+.classic-grid{grid-template-columns:repeat(18,34px);grid-template-rows:24px repeat(9,40px)}
 .nuclide-grid{width:100%;min-width:316px;grid-template-columns:22px repeat(11,minmax(24px,1fr));grid-template-rows:repeat(8,29px) 20px;gap:2px}
 .projection-cell{display:grid;place-content:center;min-height:0;padding:0;border:1px solid #435975;border-radius:6px;color:#eff8ff;background:#172b44;font-family:inherit;font-size:13px;font-weight:650;line-height:1.1;cursor:pointer;touch-action:manipulation}
 .projection-cell small{font-size:10px;font-weight:400;color:#c5d8ed}
 .projection-cell[aria-pressed=true]{border:2px solid #beeaff;background:#285174}
 .projection-axis{display:grid;place-items:center;font-size:11px;color:#c5d8ed;text-align:center;border-bottom:1px solid #435975}
-.janet-grid .projection-cell[data-column-block="f"]{background:#2b224c}
-.janet-grid .projection-cell[data-column-block="d"]{background:#26364b}
-.janet-grid .projection-cell[data-column-block="p"]{background:#183c43}
-.janet-grid .projection-cell[aria-pressed=true]{background:#285174}
+.projection-cell[data-column-block="f"]{background:#2b224c}
+.projection-cell[data-column-block="d"]{background:#26364b}
+.projection-cell[data-column-block="p"]{background:#183c43}
+.projection-cell[aria-pressed=true]{background:#285174}
 .nuclide-space{border:1px solid #243952;border-radius:4px}
+
+@media (forced-colors: none) {
+  :root {
+    --button-raised: inset 0 1px 0 #e7f6ff21, inset 0 -1px 0 #02091470, 0 2px 3px #02091460;
+    --button-pressed: inset 0 1px 3px #02091499, inset 0 -1px 0 #e7f6ff14;
+  }
+
+  :is(.iconbtn,.sphere-nav-btn,.table-nav-btn,.study-btn,.teach-action-btn,
+      .detail button.iconbtn,.teach-head-actions button.iconbtn):not(:disabled) {
+    box-shadow: var(--button-raised);
+  }
+
+  :is(.view-mode-btn,.thumb-btn):is(:hover,.is-active) {
+    box-shadow: var(--button-raised);
+  }
+
+  button:is(.iconbtn,.sphere-nav-btn,.table-nav-btn,.study-btn,.teach-action-btn,
+      .view-mode-btn,.thumb-btn):not(:disabled):is(:active,[aria-pressed="true"],.is-active) {
+    box-shadow: var(--button-pressed);
+  }
+}
 </style>
 
 <!-- Embedded Three.js r180 and OrbitControls: The MIT License
@@ -445,17 +467,21 @@ THE SOFTWARE.
   </section>
   <section id="studyProjections" hidden>
     <div class="study-actions" id="projectionNav" role="group" aria-labelledby="studyTitle">
-      <button type="button" class="study-btn" data-projection="janet" aria-pressed="true" data-cs="Janetova tabulka" data-en="Janet table">Janetova tabulka</button>
-      <button type="button" class="study-btn" data-projection="nuclides" aria-pressed="false" data-cs="Mapa nuklidů" data-en="Chart of nuclides">Mapa nuklidů</button>
+      <button type="button" class="study-btn" data-projection="janet" aria-pressed="true" aria-controls="janetGrid" data-cs="Janetova tabulka" data-en="Janet table">Janetova tabulka</button>
+      <button type="button" class="study-btn" data-projection="classic" aria-pressed="false" aria-controls="classicGrid" data-cs="Klasická tabulka" data-en="Standard table">Klasická tabulka</button>
+      <button type="button" class="study-btn" data-projection="nuclides" aria-pressed="false" aria-controls="projectionNuclides" data-cs="Mapa nuklidů" data-en="Chart of nuclides">Mapa nuklidů</button>
     </div>
     <p class="study-result" id="projectionResult" role="status"></p>
     <button type="button" class="study-btn" id="projectionDetail" data-cs="Otevřít kartu prvku" data-en="Open element details">Otevřít kartu prvku</button>
-    <section id="projectionJanet">
-      <p data-cs="Janetova tabulka řadí prvky do osmi řádků podle idealizovaného pořadí zaplňování podslupek. Podívejte se, kam se přesunulo helium a co se stalo s jeho protonovým číslem." data-en="The Janet table arranges elements into eight rows using an idealized subshell filling order. Find helium and check what happened to its atomic number.">Janetova tabulka řadí prvky do osmi řádků podle idealizovaného pořadí zaplňování podslupek. Podívejte se, kam se přesunulo helium a co se stalo s jeho protonovým číslem.</p>
+    <section id="projectionTables">
+      <p data-cs="Janetova tabulka řadí prvky podle idealizovaného pořadí zaplňování podslupek. Vyberte helium a přepněte tabulku. Co se změní na jeho poloze a co na protonovém čísle?" data-en="The Janet table uses an idealized order of subshell filling. Select helium and switch tables. What changes about its position and its atomic number?">Janetova tabulka řadí prvky podle idealizovaného pořadí zaplňování podslupek. Vyberte helium a přepněte tabulku. Co se změní na jeho poloze a co na protonovém čísle?</p>
       <label class="projection-picker"><span data-cs="Vybrat prvek" data-en="Choose an element">Vybrat prvek</span> <select id="projectionElement"></select></label>
       <p class="fine" data-cs="Tabulkou lze posouvat do stran." data-en="Scroll sideways to see the rest of the table.">Tabulkou lze posouvat do stran.</p>
       <div class="projection-scroll" id="janetScroll">
         <div class="janet-grid" id="janetGrid" role="group"></div>
+      </div>
+      <div class="projection-scroll" id="classicScroll" hidden>
+        <div class="classic-grid" id="classicGrid" role="group"></div>
       </div>
       <p class="fine"><a href="https://publications.iupac.org/ci/2007/2902/mar07.pdf#page=24" target="_blank" rel="noopener" data-cs="Chemistry International · Janetova tabulka" data-en="Chemistry International · Janet table">Chemistry International · Janetova tabulka</a></p>
     </section>
@@ -4728,14 +4754,15 @@ function calcSphereCoords(element) {
   const pos = new A(radius*Math.sin(theta)*Math.cos(phi), radius*Math.cos(theta), radius*Math.sin(theta)*Math.sin(phi));
   return {pos, norm:pos.clone().normalize()};
 }
-function calcTableCoords(el){
-var p=el.period,g=el.group,n=el.number,b=el.block,col=1,row=p;
-if(b==="f"||(p===6&&n>=57&&n<=70)||(p===7&&n>=89&&n<=102)){
-if(p===6){row=8;col=3+(n-57)}
-else{row=9;col=3+(n-89)}
-}else{
-col=g;row=p;
+function classicTableCell(el){
+  const {period,group,number,block}=el;
+  if(block==="f"||(period===6&&number>=57&&number<=70)||(period===7&&number>=89&&number<=102)){
+    return period===6?{col:3+number-57,row:8}:{col:3+number-89,row:9};
+  }
+  return {col:group,row:period};
 }
+function calcTableCoords(el){
+var {col,row}=classicTableCell(el);
 var colSpacing=.82,rowSpacing=.86;
 var x=(col-9.5)*colSpacing;
 var y=(4.0-row)*rowSpacing;
@@ -5694,6 +5721,7 @@ function renderHydrogenSlice(){
 // Poslední dva sloupce 8. řádku vycházejí na Z 119 a 120, mimo databázi.
 const janetRows=[[1,2],[3,2],[5,8],[13,8],[21,18],[39,18],[57,32],[89,32]];
 const mappedIsotopes={1:[1,2,3],2:[3,4],6:[12,13,14],7:[14,15],8:[16,17,18]};
+const projectionGridIds={janet:"janetGrid",classic:"classicGrid",nuclides:"nuclideGrid"};
 const projectionState={view:"janet",z:6,a:null};
 
 function currentMappedIsotope(){
@@ -5712,8 +5740,8 @@ function projectionAxis(text,row,column,span=1){
   axis.setAttribute("aria-hidden","true");
   return axis;
 }
-function projectionCell(z,row,column,a){
-  const element=studyElement(z),isotope=a!==undefined;
+function projectionCell(z,row,column,{mass,block}={}){
+  const element=studyElement(z),isotope=mass!==undefined;
   const cell=document.createElement("button"),small=document.createElement("small");
   cell.type="button";
   cell.className="projection-cell";
@@ -5721,25 +5749,34 @@ function projectionCell(z,row,column,a){
   cell.dataset.projectionZ=String(z);
   cell.dataset.projectionRow=String(row);
   cell.dataset.projectionColumn=String(column);
-  if(isotope)cell.dataset.projectionA=String(a);
-  else cell.dataset.columnBlock=column<=14?"f":column<=24?"d":column<=30?"p":"s";
+  if(isotope)cell.dataset.projectionA=String(mass);
+  if(block)cell.dataset.columnBlock=block;
   const label=Gr(element)+" ("+element.symbol+")";
   cell.setAttribute("aria-label",isotope
-    ? label+" · A = "+a+" · Z = "+z+" · N = "+(a-z)
+    ? label+" · A = "+mass+" · Z = "+z+" · N = "+(mass-z)
     : label+" · Z = "+z);
-  small.textContent=String(isotope?a:z);
+  small.textContent=String(isotope?mass:z);
   cell.append(small,document.createTextNode(element.symbol));
   return cell;
 }
 function buildProjections(){
-  const janet=ie("janetGrid"),nuclides=ie("nuclideGrid");
+  const janet=ie("janetGrid"),classic=ie("classicGrid"),nuclides=ie("nuclideGrid");
   janet.replaceChildren(projectionAxis("f",1,1,14),projectionAxis("d",1,15,10),projectionAxis("p",1,25,6),projectionAxis("s",1,31,2));
   for(const [index,[first,width]] of janetRows.entries()){
     for(let i=0;i<width&&first+i<=118;i++){
-      janet.append(projectionCell(first+i,index+2,33-width+i));
+      const column=33-width+i;
+      const block=column<=14?"f":column<=24?"d":column<=30?"p":"s";
+      janet.append(projectionCell(first+i,index+2,column,{block}));
     }
   }
   janet.setAttribute("aria-label",Xe("Janetova tabulka, osm řádků a 32 sloupců","Janet table, eight rows and 32 columns"));
+  classic.replaceChildren();
+  for(let group=1;group<=18;group++)classic.append(projectionAxis(group,1,group));
+  for(const element of en){
+    const {row,col}=classicTableCell(element);
+    classic.append(projectionCell(element.number,row+1,col,{block:element.block}));
+  }
+  classic.setAttribute("aria-label",Xe("Klasická tabulka, 18 skupin","Standard table, 18 groups"));
   const elements=ie("projectionElement"),isotopes=ie("projectionIsotope");
   elements.replaceChildren();
   isotopes.replaceChildren(new Option(Xe("Vyberte nuklid","Choose a nuclide"),""));
@@ -5763,22 +5800,24 @@ function buildProjections(){
   for(const [key,masses] of Object.entries(mappedIsotopes)){
     const z=Number(key),element=studyElement(z);
     for(const a of masses){
-      nuclides.append(projectionCell(z,9-z,a-z+2,a));
+      nuclides.append(projectionCell(z,9-z,a-z+2,{mass:a}));
       isotopes.add(new Option(Gr(element)+"-"+a+" ("+element.symbol+")",z+"/"+a));
     }
   }
 }
 function renderProjectionSelection({reveal=false,focus=false}={}){
-  const {view,z}=projectionState,janet=view==="janet",a=currentMappedIsotope();
+  const {view,z}=projectionState,nuclides=view==="nuclides",a=currentMappedIsotope();
   const element=studyElement(z),name=Gr(element)+" ("+element.symbol+")";
-  ie("projectionJanet").hidden=!janet;
-  ie("projectionNuclides").hidden=janet;
+  ie("projectionTables").hidden=nuclides;
+  ie("janetScroll").hidden=view!=="janet";
+  ie("classicScroll").hidden=view!=="classic";
+  ie("projectionNuclides").hidden=!nuclides;
   for(const button of ie("projectionNav").querySelectorAll("[data-projection]")){
     button.setAttribute("aria-pressed",String(button.dataset.projection===view));
   }
-  const grid=ie(janet?"janetGrid":"nuclideGrid");
+  const grid=ie(projectionGridIds[view]);
   const cells=Array.from(grid.querySelectorAll(".projection-cell"));
-  const selected=cells.find(cell=>Number(cell.dataset.projectionZ)===z&&(janet||Number(cell.dataset.projectionA)===a));
+  const selected=cells.find(cell=>Number(cell.dataset.projectionZ)===z&&(!nuclides||Number(cell.dataset.projectionA)===a));
   for(const cell of cells){
     cell.setAttribute("aria-pressed",String(cell===selected));
     cell.tabIndex=cell===(selected??cells[0])?0:-1;
@@ -5786,10 +5825,14 @@ function renderProjectionSelection({reveal=false,focus=false}={}){
   ie("projectionElement").value=String(z);
   ie("projectionIsotope").value=a?z+"/"+a:"";
   let summary=name+" · Z = "+z;
-  if(!janet){
+  if(nuclides){
     if(a)summary=Gr(element)+"-"+a+" · Z = "+z+" · N = "+(a-z)+" · A = "+a;
     else if(mappedIsotopes[z])summary+=". "+Xe("Vyberte konkrétní izotop.","Choose an isotope.");
     else summary+=". "+Xe("Pro tento prvek ukázková mapa nuklidy neobsahuje.","This sample chart has no nuclides for this element.");
+  }else if(z===2){
+    summary+=view==="janet"
+      ? " · "+Xe("Nad berylliem v bloku s (1s²)","Above beryllium in the s block (1s²)")
+      : " · "+Xe("Skupina 18, vzácné plyny","Group 18, noble gases");
   }
   ie("projectionResult").textContent=summary;
   if(reveal&&selected){
@@ -5833,7 +5876,7 @@ function setupProjections(){
     else if(!currentMappedIsotope())projectionState.a=mappedIsotopes[projectionState.z]?.[0]??null;
     renderProjectionSelection({reveal:true,focus});
   }
-  for(const id of ["janetGrid","nuclideGrid"]){
+  for(const id of Object.values(projectionGridIds)){
     const grid=ie(id);
     grid.onclick=event=>{
       const cell=event.target.closest(".projection-cell");
