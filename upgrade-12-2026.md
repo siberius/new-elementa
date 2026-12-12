@@ -82,6 +82,22 @@ Jedna položka představuje samostatně předveditelný přírůstek. Nejdřív 
 | C7. Kvantové laboratoře | Začni jedním vodíkovým orbitalem s popisem hustoty pravděpodobnosti. Pro spektra použij ověřené čáry NIST s jednotkou a ionizačním stupněm. Pro relativistické jevy nabídni pouze zdrojovanou dvojici výpočtů za stejných podmínek. | Žák rozliší orbital od dráhy, emisní čáru od celkové barvy plamene a modelový výpočet od naměřené vlastnosti. |
 | C8. Příprava hodiny | Učitel zvolí 5–10 misí, výchozí pohled a skrytí značek. Do odkazu a místně generovaného QR kódu vlož verzi formátu a povolená ID. Projektor zvětší popisky, vypne rotaci a umožní srovnat dva až tři prvky. | Odkaz otevřený v čistém prohlížeči reprodukuje zadání bez účtu. Chybný odkaz vrátí použitelný výchozí pohled. Sdílené zadání neobsahuje jména ani osobní pokrok. |
 
+
+### Pilot C1–C3 v pracovní kopii
+
+| Krok | Co je v aplikaci | Co prošlo funkční kontrolou |
+|---|---|---|
+| C1. Čtení modelu | Tlačítko s informacemi vedle přepínače pohledů vysvětluje aktuální geometrii i význam zvolené barvy. Příklad zvýrazní chlor a jeho skupinu. | Po přepnutí Elipsy → Koule → Tabulka zůstalo vybrané Z = 17 a všech šest členů skupiny 17 v konvenci aplikace. Opětovné spuštění příkladu zvýraznění zachovalo. |
+| C2. Ionizační energie | Graf s jednotnou stupnicí 0–25 eV. Volitelně zvýrazní pokles proti sousednímu prvku téže periody. Text u Be a B vysvětluje rozdíl mezi podslupkami 2s a 2p. | Be 9,322699 eV, B 8,298019 eV a rozdíl −1,025 eV po zaokrouhlení. Chybějící hodnota u Og má textové vysvětlení a prázdné místo v grafu. |
+| C3. Skupenství | Rozsah 0–6500 K při 101 325 Pa. Doložené příklady Ga, Hg, He a grafitu. Samostatné stavy pro přechod nebo rozmezí přechodu a nedostatek podkladů. | Při 293 K je v modelu Ga pevné a Hg kapalná. Při 310 K jsou oba prvky kapalné. Ověřeno tání Ga, var He, rozmezí sublimace grafitu a chování při neplatné teplotě. |
+
+Graf obsahuje 108 hodnot NIST pro neutrální atomy. Odhady a teoretické hodnoty mají označení v detailu grafu. Zbylých deset prvků je v grafu dostupných k výběru a uvádí chybějící hodnotu. [NIST Atomic Spectra Database](https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html)
+
+Teplotní laboratoř zachycuje rovnovážné skupenství v uvedeném tlaku. U rozporu zdrojů pro var gallia a sublimaci grafitu zobrazuje rozpětí. Odkazy u vzorků vedou k hodnotám a fázovému diagramu. [RSC gallium](https://periodic-table.rsc.org/element/31/gallium), [PubChem gallium](https://pubchem.ncbi.nlm.nih.gov/element/31), [RSC mercury](https://periodic-table.rsc.org/element/80/mercury), [PubChem helium](https://pubchem.ncbi.nlm.nih.gov/element/He), [OpenStax fázový diagram uhlíku](https://openstax.org/books/chemistry/pages/10-exercises), [RSC carbon](https://periodic-table.rsc.org/element/6/carbon)
+
+Chrome pokryl češtinu na 390 px, angličtinu na 1200 px, dostupnost hlavičky na 320 px a omezený pohyb. Ověřeno také offline z místního souboru i po obnovení z cache PWA. Regresní kontrola prošla pro náhradní tabulku se 118 prvky, konfigurace, kalendář a šest výročních upozornění se simulovaným příjemcem. Ověření porozumění se žáky zbývá. C4–C8 jsou samostatná navazující zadání.
+
+
 ## Kontrola před předáním každého vydání
 
 - Otevři kopii samotného `index.html` z disku s vypnutou sítí. Najdi Fe, otevři kartu dne a spusť misi. Samostatně na lokálním HTTP serveru ověř instalovanou PWA po prvním načtení, přechod ze staré cache a opětovné spuštění offline.
