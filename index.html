@@ -309,6 +309,20 @@ body.wfb-on #loader{display:none!important}
 .study-phase-entry p{margin:5px 0}
 .study-phase-entry h4{margin:0}
 .study-phase-entry .study-btn{max-width:100%;text-align:left;margin:2px 4px 2px 0;font-size:12px}
+.study-bond-figure{margin:12px 0}
+.study-bond-result{font-variant-numeric:tabular-nums}
+.study-bond-figure figcaption{font-size:13px;font-weight:650;margin-bottom:8px;color:#cdeaff}
+.study-bond-plot{position:relative;width:min(100%,500px);height:clamp(124px,24dvh,190px);margin:18px auto 24px}
+.study-bond-triangle{position:absolute;inset:0;clip-path:polygon(0 100%,47.6923% 0,100% 100%);background:conic-gradient(from 180deg at 48% 66%,#36688c,#685128,#436951,#36688c);border-bottom:1px solid #afc8dc}
+.study-bond-axis{font-size:12px;text-align:center;color:#c6def2}
+.study-bond-corner{position:absolute;font-size:12px;color:#e3effc;white-space:nowrap}
+.study-bond-ionic{left:47.6923%;top:0;transform:translate(-50%,-100%)}
+.study-bond-metallic{left:0;top:calc(100% + 3px)}
+.study-bond-covalent{right:0;top:calc(100% + 3px)}
+.study-bond-point{position:absolute;left:var(--bond-x);top:var(--bond-y);width:10px;height:10px;border:2px solid #081223;border-radius:100%;background:#c5efff;transform:translate(-50%,-50%)}
+.study-bond-point.is-active{outline:2px solid #fff;background:#fbc98b}
+.study-bond-point span{position:absolute;left:13px;top:-15px;font-weight:750;color:#fff;text-shadow:0 1px 3px #000}
+#studyOrigins .study-answer{padding:0 10px 4px;border:1px solid #415774;border-radius:9px}
 </style>
 
 <!-- Embedded Three.js r180 and OrbitControls: The MIT License
@@ -367,8 +381,10 @@ THE SOFTWARE.
   </section>
   <section id="studyLabs" hidden>
     <div class="study-actions" role="group" id="studyLabNav" aria-label="Výukové laboratoře">
-      <button class="study-btn" id="studyTrendTab" data-cs="Ionizační energie" data-en="Ionization energy">Ionizační energie</button>
-      <button class="study-btn" id="studyPhaseTab" data-cs="Skupenství" data-en="States of matter">Skupenství</button>
+      <button class="study-btn" id="studyTrendTab" data-study-lab="trend" data-cs="Ionizační energie" data-en="Ionization energy">Ionizační energie</button>
+      <button class="study-btn" id="studyPhaseTab" data-study-lab="phase" data-cs="Skupenství" data-en="States of matter">Skupenství</button>
+      <button type="button" class="study-btn" id="studyBondsTab" data-study-lab="bonds" data-cs="Vazby" data-en="Bonds">Vazby</button>
+      <button type="button" class="study-btn" id="studyOriginsTab" data-study-lab="origins" data-cs="Vznik prvků" data-en="Origins of elements">Vznik prvků</button>
     </div>
     <section id="studyTrend">
       <h3 data-cs="První ionizační energie" data-en="First ionization energy">První ionizační energie</h3>
@@ -398,6 +414,64 @@ THE SOFTWARE.
       </div>
       <p class="study-result" id="studyPhaseSummary" role="status"></p>
       <div id="studyPhaseResults" class="study-phase-results"></div>
+    </section>
+    <section id="studyBonds" hidden>
+      <h3 data-cs="Charakter chemické vazby" data-en="Bond character">Charakter chemické vazby</h3>
+      <p data-cs="Která dvojice má větší rozdíl elektronegativit? Odhadněte odpověď a potom porovnejte body v trojúhelníku." data-en="Which pair has the larger electronegativity difference? Make a prediction, then compare the points in the triangle.">Která dvojice má větší rozdíl elektronegativit? Odhadněte odpověď a potom porovnejte body v trojúhelníku.</p>
+      <div class="study-actions">
+        <button type="button" class="study-btn" data-bond-pair="nacl" aria-pressed="false">Na–Cl</button>
+        <button type="button" class="study-btn" data-bond-pair="cl2" aria-pressed="false">Cl–Cl</button>
+      </div>
+      <p class="study-result study-bond-result" id="studyBondResult" role="status"></p>
+      <figure class="study-bond-figure">
+        <figcaption data-cs="Van Arkelův–Ketelaarův trojúhelník, Paulingova škála" data-en="Van Arkel–Ketelaar triangle, Pauling scale">Van Arkelův–Ketelaarův trojúhelník, Paulingova škála</figcaption>
+        <div class="study-bond-axis" data-cs="Rozdíl elektronegativit |Δχ|" data-en="Electronegativity difference |Δχ|">Rozdíl elektronegativit |Δχ|</div>
+        <div class="study-bond-plot" aria-hidden="true">
+          <div class="study-bond-triangle"></div>
+          <div class="study-bond-corner study-bond-ionic" data-cs="Iontová" data-en="Ionic">Iontová</div>
+          <div class="study-bond-corner study-bond-metallic" data-cs="Kovová" data-en="Metallic">Kovová</div>
+          <div class="study-bond-corner study-bond-covalent" data-cs="Kovalentní" data-en="Covalent">Kovalentní</div>
+          <span class="study-bond-point" data-bond-point="nacl"><span>NaCl</span></span>
+          <span class="study-bond-point" data-bond-point="cl2"><span>Cl₂</span></span>
+        </div>
+        <div class="study-bond-axis" data-cs="Průměr elektronegativit χ̄" data-en="Mean electronegativity χ̄">Průměr elektronegativit χ̄</div>
+      </figure>
+      <p data-cs="Vrcholy představují krajní typy vazby. Poloha bodu pomáhá určit převládající charakter vazby." data-en="The corners represent ideal bond types. Use the point’s position to infer the predominant bond character.">Vrcholy představují krajní typy vazby. Poloha bodu pomáhá určit převládající charakter vazby.</p>
+      <p><a href="https://wiki.aalto.fi/spaces/SSC/pages/206570359/Van%2BArkel-Ketelaar%2BTriangles" target="_blank" rel="noopener" data-cs="Aalto University · princip trojúhelníku a hodnoty" data-en="Aalto University · triangle method and values">Aalto University · princip trojúhelníku a hodnoty</a></p>
+    </section>
+    <section id="studyOrigins" hidden>
+      <h3 data-cs="Jak vznikají jádra prvků" data-en="How atomic nuclei form">Jak vznikají jádra prvků</h3>
+      <p data-cs="Vyberte prvek. Zkuste uvést dva způsoby vzniku jeho jader a pak rozbalte obě vysvětlení." data-en="Choose an element. Try to name two ways its nuclei can form, then expand both explanations.">Vyberte prvek. Zkuste uvést dva způsoby vzniku jeho jader a pak rozbalte obě vysvětlení.</p>
+      <label class="study-check"><span data-cs="Prvek" data-en="Element">Prvek</span>
+        <select id="studyOriginElement">
+          <option value="he" data-cs="Helium (He)" data-en="Helium (He)">Helium (He)</option>
+          <option value="fe" data-cs="Železo (Fe)" data-en="Iron (Fe)">Železo (Fe)</option>
+        </select>
+      </label>
+      <div data-origin-example="he">
+        <details class="study-answer">
+          <summary data-cs="Raný vesmír" data-en="Early universe">Raný vesmír</summary>
+          <p data-cs="V prvních minutách po velkém třesku se protony a neutrony spojovaly do lehkých jader. V této době vznikla většina helia ve vesmíru." data-en="In the first few minutes after the Big Bang, protons and neutrons combined into light nuclei. Most of the universe’s helium formed during this time.">V prvních minutách po velkém třesku se protony a neutrony spojovaly do lehkých jader. V této době vznikla většina helia ve vesmíru.</p>
+          <p><a href="https://science.nasa.gov/astrobiology/learning-resources/alp/are-we-really-made-of-star-stuff/" target="_blank" rel="noopener" data-cs="NASA · vznik helia po velkém třesku" data-en="NASA · helium formation after the Big Bang">NASA · vznik helia po velkém třesku</a></p>
+        </details>
+        <details class="study-answer">
+          <summary data-cs="Fúze ve hvězdách" data-en="Fusion in stars">Fúze ve hvězdách</summary>
+          <p data-cs="V nitru hvězd, jako je Slunce, vznikají další jádra helia fúzí jader vodíku." data-en="In the cores of stars such as the Sun, hydrogen nuclei fuse to form more helium nuclei.">V nitru hvězd, jako je Slunce, vznikají další jádra helia fúzí jader vodíku.</p>
+          <p><a href="https://science.nasa.gov/universe/stars/" target="_blank" rel="noopener" data-cs="NASA · fúze ve hvězdách" data-en="NASA · fusion in stars">NASA · fúze ve hvězdách</a></p>
+        </details>
+      </div>
+      <div data-origin-example="fe" hidden>
+        <details class="study-answer">
+          <summary data-cs="Supernova po kolapsu jádra hvězdy" data-en="Core-collapse supernova">Supernova po kolapsu jádra hvězdy</summary>
+          <p data-cs="Po kolapsu jádra hmotné hvězdy může výbuch vytvořit a vyvrhnout jádra niklu-56. Část železa ve vyvržené látce vzniká jejich následným rozpadem přes kobalt-56 na železo-56." data-en="After the core of a massive star collapses, the explosion can produce and eject nickel-56 nuclei. Some iron in the ejecta forms as this nickel decays through cobalt-56 to iron-56.">Po kolapsu jádra hmotné hvězdy může výbuch vytvořit a vyvrhnout jádra niklu-56. Část železa ve vyvržené látce vzniká jejich následným rozpadem přes kobalt-56 na železo-56.</p>
+          <p><a href="https://arxiv.org/abs/2209.05552" target="_blank" rel="noopener" data-cs="The Astrophysical Journal · výtěžky železa" data-en="The Astrophysical Journal · iron yields">The Astrophysical Journal · výtěžky železa</a></p>
+        </details>
+        <details class="study-answer">
+          <summary data-cs="Supernova typu Ia" data-en="Type Ia supernova">Supernova typu Ia</summary>
+          <p data-cs="Při termonukleárním výbuchu bílého trpaslíka může vzniknout nikl-56. Také zde se může rozpadnout přes kobalt-56 na železo-56. Stejná cesta rozpadu tedy přispívá k železu ve dvou odlišných typech výbuchu." data-en="The thermonuclear explosion of a white dwarf can produce nickel-56. Here too, it can decay through cobalt-56 to iron-56. The same decay path contributes iron in two different types of explosion.">Při termonukleárním výbuchu bílého trpaslíka může vzniknout nikl-56. Také zde se může rozpadnout přes kobalt-56 na železo-56. Stejná cesta rozpadu tedy přispívá k železu ve dvou odlišných typech výbuchu.</p>
+          <p><a href="https://arxiv.org/abs/2306.12885" target="_blank" rel="noopener" data-cs="The Astrophysical Journal Supplement Series · výtěžky supernov Ia" data-en="The Astrophysical Journal Supplement Series · Type Ia yields">The Astrophysical Journal Supplement Series · výtěžky supernov Ia</a></p>
+        </details>
+      </div>
     </section>
   </section>
 </dialog>
@@ -5364,7 +5438,50 @@ if(navigator.serviceWorker){
   });
 }
 const studyDialog=ie("studyDialog");
-const studyState={screen:"guide",lab:"trend",trendZ:4};
+const studyState={screen:"guide",lab:"trend",trendZ:4,bond:null};
+const studyLabPanels={trend:"studyTrend",phase:"studyPhase",bonds:"studyBonds",origins:"studyOrigins"};
+
+const bondExamples={
+  nacl:{numbers:[11,17],formula:"NaCl",interpretation:[
+    "V krystalu NaCl se přitahují ionty Na⁺ a Cl⁻. Bod leží směrem k iontovému vrcholu.",
+    "In the NaCl crystal, Na⁺ and Cl⁻ ions attract. The point lies towards the ionic corner."
+  ]},
+  cl2:{numbers:[17,17],formula:"Cl₂",interpretation:[
+    "Oba atomy chloru přitahují sdílený elektronový pár stejně. V Cl₂ je vazba nepolární kovalentní.",
+    "The two chlorine atoms attract the shared electron pair equally. Cl₂ has a nonpolar covalent bond."
+  ]}
+};
+function renderStudyBonds(){
+  const output=ie("studyBondResult");
+  const section=ie("studyBonds");
+  for(const [id,example] of Object.entries(bondExamples)){
+    const [a,b]=example.numbers.map(z=>studyElement(z).electronegativity_pauling);
+    const known=Number.isFinite(a)&&Number.isFinite(b);
+    const point=section.querySelector('[data-bond-point="'+id+'"]');
+    const button=section.querySelector('[data-bond-pair="'+id+'"]');
+    const active=studyState.bond===id;
+    const mean=(a+b)/2,difference=Math.abs(a-b);
+    point.hidden=!known;
+    if(known){
+      // Osy diagramu jsou 0,75–4 na vodorovné a 0–3,25 na svislé.
+      point.style.setProperty("--bond-x",(mean-.75)/3.25*100+"%");
+      point.style.setProperty("--bond-y",(1-difference/3.25)*100+"%");
+    }
+    point.classList.toggle("is-active",active);
+    button.setAttribute("aria-pressed",String(active));
+    if(!active)continue;
+    if(!known){
+      output.textContent=Xe("Pro výpočet chybí elektronegativita na Paulingově škále.","A Pauling electronegativity value is missing.");
+      continue;
+    }
+    const inputs=example.numbers[0]===example.numbers[1]
+      ? "χ(Cl) = "+studyNumber(a,3)
+      : "χ(Na) = "+studyNumber(a,3)+" · χ(Cl) = "+studyNumber(b,3);
+    output.textContent=example.formula+" · "+inputs+" · χ̄ = "+studyNumber(mean,3)+" · |Δχ| = "+studyNumber(difference,3)+". "+Xe(...example.interpretation);
+  }
+  if(!studyState.bond)output.textContent=Xe("Zvolte dvojici pro výpočet a vysvětlení.","Choose a pair for its values and explanation.");
+}
+
 const studyTitles={
   guide:["Jak číst model","How to read the model"],
   labs:["Výukové laboratoře","Learning labs"]
@@ -5423,14 +5540,16 @@ function renderStudy(){
     ie("studyGuideColour").textContent=Xe(...(studyColour[qc]||studyColour.family));
     return;
   }
-  const trend=studyState.lab==="trend";
-  ie("studyLabNav").setAttribute("aria-label",Xe("Výukové laboratoře","Learning labs"));
-  ie("studyTrendTab").setAttribute("aria-pressed",String(trend));
-  ie("studyPhaseTab").setAttribute("aria-pressed",String(!trend));
-  ie("studyTrend").hidden=!trend;
-  ie("studyPhase").hidden=trend;
-  if(trend)renderStudyTrend();
-  else renderStudyPhases(true);
+  const nav=ie("studyLabNav"),lab=studyState.lab;
+  nav.setAttribute("aria-label",Xe("Výukové laboratoře","Learning labs"));
+  for(const button of nav.querySelectorAll("[data-study-lab]")){
+    const active=button.dataset.studyLab===lab;
+    button.setAttribute("aria-pressed",String(active));
+    ie(studyLabPanels[button.dataset.studyLab]).hidden=!active;
+  }
+  if(lab==="trend")renderStudyTrend();
+  if(lab==="phase")renderStudyPhases(true);
+  if(lab==="bonds")renderStudyBonds();
 }
 function renderStudyTrend(){
   const period=Number(ie("studyPeriod").value);
@@ -5574,8 +5693,23 @@ function setupStudy(){
     if(vn!=="group")document.querySelector('[data-learn="group"]').click();
     ie("elementName").focus({preventScroll:true});
   };
-  ie("studyTrendTab").onclick=()=>{studyState.lab="trend";renderStudy()};
-  ie("studyPhaseTab").onclick=()=>{studyState.lab="phase";renderStudy()};
+  ie("studyLabNav").onclick=event=>{
+    const button=event.target.closest("[data-study-lab]");
+    if(!button)return;
+    studyState.lab=button.dataset.studyLab;
+    renderStudy();
+  };
+  ie("studyBonds").onclick=event=>{
+    const button=event.target.closest("[data-bond-pair]");
+    if(!button)return;
+    studyState.bond=button.dataset.bondPair;
+    renderStudyBonds();
+  };
+  ie("studyOriginElement").onchange=event=>{
+    for(const example of ie("studyOrigins").querySelectorAll("[data-origin-example]")){
+      example.hidden=example.dataset.originExample!==event.target.value;
+    }
+  };
   const period=ie("studyPeriod");
   for(let n=1;n<=7;n++)period.add(new Option(String(n),String(n)));
   period.value="2";

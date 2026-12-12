@@ -95,7 +95,16 @@ Graf obsahuje 108 hodnot NIST pro neutrální atomy. Odhady a teoretické hodnot
 
 Teplotní laboratoř zachycuje rovnovážné skupenství v uvedeném tlaku. U rozporu zdrojů pro var gallia a sublimaci grafitu zobrazuje rozpětí. Odkazy u vzorků vedou k hodnotám a fázovému diagramu. [RSC gallium](https://periodic-table.rsc.org/element/31/gallium), [PubChem gallium](https://pubchem.ncbi.nlm.nih.gov/element/31), [RSC mercury](https://periodic-table.rsc.org/element/80/mercury), [PubChem helium](https://pubchem.ncbi.nlm.nih.gov/element/He), [OpenStax fázový diagram uhlíku](https://openstax.org/books/chemistry/pages/10-exercises), [RSC carbon](https://periodic-table.rsc.org/element/6/carbon)
 
-Chrome pokryl češtinu na 390 px, angličtinu na 1200 px, dostupnost hlavičky na 320 px a omezený pohyb. Ověřeno také offline z místního souboru i po obnovení z cache PWA. Regresní kontrola prošla pro náhradní tabulku se 118 prvky, konfigurace, kalendář a šest výročních upozornění se simulovaným příjemcem. Ověření porozumění se žáky zbývá. C4–C8 jsou samostatná navazující zadání.
+Chrome pokryl češtinu na 390 px, angličtinu na 1200 px, dostupnost hlavičky na 320 px a omezený pohyb. Ověřeno také offline z místního souboru i po obnovení z cache PWA. Regresní kontrola prošla pro náhradní tabulku se 118 prvky, konfigurace, kalendář a šest výročních upozornění se simulovaným příjemcem. Ověření porozumění se žáky zbývá. C5–C8 jsou samostatná navazující zadání.
+
+
+
+### C4. Vazby a vznik prvků
+
+- **Vazby.** Trojúhelník vypočítá z Paulingových elektronegativit průměr na vodorovné ose a absolutní rozdíl na svislé. Na–Cl má souřadnice (2,045 a 2,23), Cl–Cl (3,16 a 0). Obě dvojice mají vysvětlení přístupné i jako text. Vrcholy označují krajní typy a model slouží k posouzení převládajícího charakteru vazby. [Aalto University](https://wiki.aalto.fi/spaces/SSC/pages/206570359/Van%2BArkel-Ketelaar%2BTriangles)
+- **Vznik prvků.** U helia lze porovnat nukleosyntézu v raném vesmíru s fúzí vodíku ve hvězdách. U železa aplikace odděluje supernovu po kolapsu jádra hmotné hvězdy od supernovy typu Ia a vysvětluje, proč v obou případech může stejný rozpadový řetězec přispět ke vzniku železa-56. [NASA o raném vzniku prvků](https://science.nasa.gov/astrobiology/learning-resources/alp/are-we-really-made-of-star-stuff/), [NASA o hvězdné fúzi](https://science.nasa.gov/universe/stars/), [Rodríguez a kol.](https://arxiv.org/abs/2209.05552), [Keegans a kol.](https://arxiv.org/abs/2306.12885)
+
+V Chromu ověřeno offline v češtině při šířce 320 a 390 px a v angličtině na desktopu. Kontrola zahrnovala dotyk, klávesnici, vypočtené i vykreslené souřadnice, dvě rozbalitelné cesty u každého prvku, zachování volby při přepnutí laboratoře a návrat fokusu po zavření. Prošly také průchody C1–C3 a kontrola 732 kombinací jazyka a dne. Porozumění žáků zatím nebylo ověřeno ve výuce.
 
 
 ## Kontrola před předáním každého vydání
