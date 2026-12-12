@@ -46,6 +46,27 @@ Pro opravy hodnot vycházej z primárního zdroje konkrétní veličiny. Položk
 
 Před odstraněním skrytého `#flat` ověř volající `TeGrid()`, výukové záložky a nouzový `#webglFallback`. Jde o různé části aplikace. Každé odstranění má vlastní kontrolu spuštění bez WebGL. Grafický materiál, jehož vlastnosti mají nést odborný význam, dostane legendu. Dekorativní lesk nevstupuje do vyhodnocování úloh.
 
+
+### Ověření implementace B
+
+- **Kolmé bloky.** Model dál používá tři roviny se společným středem. Maximální absolutní skalární součin dvou normál je \(3{,}33	imes10^{-16}\). Přiřazení všech 118 prvků k rovinám a periodám souhlasí s výchozí verzí. V obou směrech společné osy X byly u hranic period 4/5, 5/6 a 6/7 při minimálním rozestupu naměřeny mezery přibližně 0,048, 0,047 a 0,045 jednotky. Kontrola promítla vrcholy u osy včetně zkosených hran. Ověřeno 118 zásahů do vlastního středu dlaždice. H a Li i He a Ne mají společné směry.
+- **Koule a tabulka.** Fe a Os, Sc a Lu, La a Ac, Yb a No i He a Og sdílejí očekávaný azimut. V mobilním Chromu šlo jednotlivě klepnout na H i He poblíž pólu. Dotazy `Fe`, `železo`, `iron` a `26` vybraly železo. Escape obnovil zvýraznění, Enter otevřel detail a zavření vrátilo fokus do vyhledávání. V perspektivním pohledu spojnice přiřadily řady f k periodám 6 a 7 a reagovaly na filtr period.
+- **Ovládání a jazyky.** Jedním prstem lze otáčet, roztažením dvou přibližovat a tahem dvěma posouvat model. Tažení ani gesto více prsty neotevírá detail. Výšku detailu lze měnit za madlo, jeho obsah lze samostatně rolovat. Přepnutí CZ → EN → CZ v otevřené misi zachovalo odpověď, vysvětlení i pokrok. Zrušení potvrzovacího dialogu zachovalo data. V Chrome prošel také test hlavního vyhledávání a návratu fokusu a všech 732 kombinací jazyka a dne v kalendáři.
+- **Životnost objektů.** Posuvník mění transformace stávajících pásů, hran a kotev. Po zahřátí, po 10 a po 100 cyklech obsahovala základní scéna 238 geometrií načtených do GPU, 118 textur a 725 materiálů ve scéně. Identifikátory pásů a jejich materiálů zůstaly stejné. Vlastní geometrie a materiály zanikajících dlaždic se při změně barev uvolní. Sdílené geometrie, sférické vodicí prvky a spojnice vztahů patří celé scéně.
+
+#### Měření plynulosti
+
+Chrome 158, AMD Radeon 680M, 390 × 650 px, DPR 1, všechny periody, popisky zapnuté, samovolná rotace vypnutá. Tři série po 60 snímcích pro každou situaci. Tabulka uvádí prostřední hodnotu ze tří sérií a nejvyšší naměřené p95. U klidové scény se měří interval časovače prohlížeče, který ověřuje, že kreslení skutečně ustalo.
+
+| Scénář | Původní stav, medián / nejhorší p95 | Po úpravě, medián / nejhorší p95 | Volání vykreslení na snímek před úpravou → po úpravě |
+|---|---:|---:|---:|
+| Klid | 40,0 / 55,7 ms | 16,7 / 17,0 ms | 826 → 0 |
+| Otáčení | 40,7 / 51,5 ms | 17,0 / 22,4 ms | 826 → 590 |
+| Přechod z elips do koule | 16,5 / 20,4 ms | 16,6 / 18,4 ms | 163 → 170 |
+
+Po dočasném obnovení materiálu s vlastností `transmission` v upravené verzi stoupl při otáčení medián na 27,8 ms a počet volání na 826. Materiál bez `transmission` proto zůstal v aplikaci. Sdílený atlas popisků a dávkové vykreslování dlaždic zůstávají k posouzení podle měření na skutečném telefonu. Testy gest proběhly v mobilní emulaci Chromu a údaje o výkonu pocházejí z počítače.
+
+
 ## C. Rozšíření po stabilizaci
 
 Jedna položka představuje samostatně předveditelný přírůstek. Nejdřív dodělej jeden úplný příklad včetně vysvětlení, CZ/EN a chybějících dat. Teprve potom rozšiřuj datový rozsah.
