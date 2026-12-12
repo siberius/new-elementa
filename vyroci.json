@@ -388,12 +388,15 @@
     "day": 5,
     "month": 2,
     "kat": "Chemik / Chemie",
-    "kdo": "* R. Hofstadter (1915)",
+    "kdo": "Robert Hofstadter (1915)",
     "rok": "1915",
     "prvek": "Proton (p⁺), neutron (n⁰)",
-    "txt": "Nositel Nobelovy ceny (1961) za měření struktury protonů a neutronů pomocí rozptylu elektronů.",
-    "kdo_en": "* R. Hofstadter (1915)",
-    "txt_en": "Winner of the Nobel Prize (1961) for measuring the structure of protons and neutrons using electron scattering."
+    "txt": "Roku 1915 se narodil Robert Hofstadter. Rozptyl elektronů pomohl odhalit, jak je elektrický náboj rozložen uvnitř protonů a neutronů.",
+    "kdo_en": "Robert Hofstadter (1915)",
+    "txt_en": "Born in 1915, Robert Hofstadter was a physicist. Electron scattering helped reveal how electric charge is distributed within protons and neutrons.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1961/hofstadter/facts/"
+    ]
   },
   "02-06": {
     "day": 6,
@@ -410,12 +413,15 @@
     "day": 7,
     "month": 2,
     "kat": "Svátek / Den",
-    "kdo": "Den periodické tabulky (National Periodic Table Day)",
+    "kdo": "Den periodické tabulky",
     "rok": "",
     "prvek": "PSP",
-    "txt": "Od r. 2016 připomíná 1. tabulku 56 prvků Johna Newlandse publikovanou 7. 2. 1863 v předvečer narozenin Mendělejeva.",
-    "kdo_en": "National Periodic Table Day",
-    "txt_en": "Since 2016, it has been commemorating the 1st table of 56 elements by John Newlands published on February 7, 1863, on the eve of Mendeleev's birthday."
+    "txt": "V dopise otištěném 7. února 1863 porovnal John Newlands chemické ekvivalenty příbuzných prvků. Byla to jedna z jeho raných prací o pravidelnostech mezi prvky.",
+    "kdo_en": "Periodic Table Day",
+    "txt_en": "In a letter printed on 7 February 1863, John Newlands compared the chemical equivalents of related elements. It was one of his early studies of patterns among the elements.",
+    "sources": [
+      "https://web2.lemoyne.edu/~giunta/EA/NEWLANDSann.HTML"
+    ]
   },
   "02-08": {
     "day": 8,
@@ -864,12 +870,15 @@
     "day": 19,
     "month": 3,
     "kat": "Chemik / Chemie",
-    "kdo": "* F. Joliot-Curie (1900)",
+    "kdo": "Frédéric Joliot (1900)",
     "rok": "1900",
     "prvek": "Umělá radioaktivita, n⁰",
-    "txt": "Spolu s Irène Joliot-Curieov ou objevil umělou radioaktivitu a experimentálně dokázal uvolňování neutronů při jaderném štěpení.",
-    "kdo_en": "* F. Joliot-Curie (1900)",
-    "txt_en": "Together with Irène Joliot-Curie, he discovered artificial radioactivity and experimentally proved the release of neutrons during nuclear fission."
+    "txt": "Roku 1900 se narodil Frédéric Joliot. S Irène Joliot-Curieovou připravili umělé radioaktivní izotopy.",
+    "kdo_en": "Frédéric Joliot (1900)",
+    "txt_en": "Born in 1900, Frédéric Joliot was a chemist. He and Irène Joliot-Curie produced artificial radioactive isotopes.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1935/joliot-fred/facts/"
+    ]
   },
   "03-20": {
     "day": 20,
@@ -952,12 +961,15 @@
     "day": 27,
     "month": 3,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* W. C. Röntgen (1845)",
+    "kdo": "Wilhelm Conrad Röntgen (1845)",
     "rok": "1845",
     "prvek": "Paprsky X, Rg (111)",
-    "txt": "Objevitel rentgenového záření a historicky první nositel Nobelovy ceny za fyziku (1901); po něm nese jméno roentgenium.",
-    "kdo_en": "* W. C. Roentgen (1845)",
-    "txt_en": "Discoverer of X-rays and first-ever winner of the Nobel Prize in Physics (1901); roentgenium is named after him."
+    "txt": "Roku 1845 se narodil Wilhelm Conrad Röntgen. Objevil rentgenové záření. V roce 1901 získal první Nobelovu cenu za fyziku.",
+    "kdo_en": "Wilhelm Conrad Röntgen (1845)",
+    "txt_en": "Born in 1845, Wilhelm Conrad Röntgen was a physicist. He discovered X-rays and received the first Nobel Prize in Physics in 1901.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/"
+    ]
   },
   "03-28": {
     "day": 28,
@@ -974,23 +986,30 @@
     "day": 29,
     "month": 3,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* J. H. Taylor Jr.",
-    "rok": "",
+    "kdo": "Joseph H. Taylor Jr. (1941)",
+    "rok": "1941",
     "prvek": "Gravitační vlny",
-    "txt": "Astrofyzik, spoluobjevitel binárního pulsaru potvrzujícího existenci gravitačních vln (Nobelova 1993)2. cena",
-    "kdo_en": "* J.H. Taylor Jr.",
-    "txt_en": "Astrophysicist, co-discoverer of the binary pulsar confirming the existence of gravitational waves (Nobelova 1993)2. price"
+    "txt": "Roku 1941 se narodil Joseph H. Taylor Jr.. S Russellem Hulsem objevil pulsar v dvojhvězdě. Změny oběžné doby této soustavy poskytly nepřímý důkaz gravitačních vln.",
+    "kdo_en": "Joseph H. Taylor Jr. (1941)",
+    "txt_en": "Born in 1941, Joseph H. Taylor Jr. was a physicist. With Russell Hulse, he discovered a pulsar in a binary system. Changes in its orbital period provided indirect evidence for gravitational waves.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1993/taylor/facts/"
+    ]
   },
   "03-30": {
     "day": 30,
     "month": 3,
     "kat": "Chemik / Chemie",
-    "kdo": "* R. W. Bunsen (1811)",
+    "kdo": "Narození Roberta Bunsena",
     "rok": "1811",
     "prvek": "Cs (55), Rb (37)",
-    "txt": "Spolutvůrce spektrální analýzy s G. Kirchhoffem a spoluobjevitel cesia a rubidia (část pramenů 3.)2. uvádí 31.",
-    "kdo_en": "* R.W. Bunsen (1811)",
-    "txt_en": "Co-inventor of spectral analysis with G. Kirchhoff and co-discoverer of cesium and rubidium (part of sources 3.)2. states 31."
+    "txt": "Robert Bunsen se narodil v Göttingenu 30. března 1811. S Gustavem Kirchhoffem využil spektrální analýzu k objevu cesia a rubidia. Datum narození potvrzuje dobový matriční záznam.",
+    "kdo_en": "Birth of Robert Bunsen",
+    "txt_en": "Robert Bunsen was born in Göttingen on 30 March 1811, as recorded in the birth register. With Gustav Kirchhoff, he used spectral analysis to discover caesium and rubidium.",
+    "sources": [
+      "https://archiv.gdch.de/fileadmin/downloads/GDCh/historische_staetten/bunsen.pdf",
+      "https://www.ir.ethz.ch/History/MQ%20430%20Bunsen%20125%20%20Nachrichten%20Dezember%202019%20%2012%20%282%29.pdf"
+    ]
   },
   "03-31": {
     "day": 31,
@@ -1249,12 +1268,15 @@
     "day": 23,
     "month": 4,
     "kat": "Chemik / Chemie",
-    "kdo": "* M. Planck (1858)",
+    "kdo": "Max Planck (1858)",
     "rok": "1858",
     "prvek": "Kvantum energie, h",
-    "txt": "Zakladatel kvantové teorie, autor Planckova vyzařovacího zákona a Planckovy konstanty h (Nobelova 1918)2. cena",
-    "kdo_en": "* M. Planck (1858)",
-    "txt_en": "Founder of quantum theory, author of Planck's radiation law and Planck's constant h (Nobel's 1918)2. price"
+    "txt": "Roku 1858 se narodil Max Planck. Při vysvětlení spektra záření zahřátých těles zavedl představu energetických kvant.",
+    "kdo_en": "Max Planck (1858)",
+    "txt_en": "Born in 1858, Max Planck was a physicist. He introduced energy quanta while working on the spectrum of radiation from heated bodies.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1918/planck/facts/"
+    ]
   },
   "04-24": {
     "day": 24,
@@ -1271,12 +1293,15 @@
     "day": 25,
     "month": 4,
     "kat": "Chemik / Chemie",
-    "kdo": "* W. Pauli (1900)",
+    "kdo": "Wolfgang Pauli (1900)",
     "rok": "1900",
     "prvek": "PSP (orbitaly), neutrino",
-    "txt": "Autor Pauliho vylučovacího principu (vysvětluje výstavbu PSP) a předpovědi neutrina.",
-    "kdo_en": "* W. Pauli (1900)",
-    "txt_en": "Author of the Pauli exclusion principle (explains the construction of the PSP) and neutrino predictions."
+    "txt": "Roku 1900 se narodil Wolfgang Pauli. Jeho vylučovací princip vysvětluje, proč mohou jeden atomový orbital obsadit nejvýše dva elektrony s opačnými spiny.",
+    "kdo_en": "Wolfgang Pauli (1900)",
+    "txt_en": "Born in 1900, Wolfgang Pauli was a physicist. His exclusion principle explains why a single atomic orbital can hold at most two electrons with opposite spins.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1945/pauli/facts/"
+    ]
   },
   "04-26": {
     "day": 26,
@@ -1308,23 +1333,30 @@
     "day": 28,
     "month": 4,
     "kat": "Chemik / Chemie",
-    "kdo": "* K. B. Sharpless (1941)",
+    "kdo": "K. Barry Sharpless (1941)",
     "rok": "1941",
     "prvek": "Katalýza, click chemie",
-    "txt": "Dvojnásobný nositel Nobelovy ceny za chemii (2001 chirální katalýza, 2022 „click“ chemie)2.",
-    "kdo_en": "* K.B. Sharpless (1941)",
-    "txt_en": "Two-time winner of the Nobel Prize in Chemistry (2001 chiral catalysis, 2022 \"click\" chemistry)2."
+    "txt": "Roku 1941 se narodil K. Barry Sharpless. Nobelovu cenu za chemii získal dvakrát. V roce 2001 za práci na chirálně katalyzovaných oxidacích a v roce 2022 za vývoj klik chemie.",
+    "kdo_en": "K. Barry Sharpless (1941)",
+    "txt_en": "Born in 1941, K. Barry Sharpless was a chemist. He received two Nobel Prizes in Chemistry, in 2001 for work on chirally catalysed oxidations and in 2022 for the development of click chemistry.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/2001/sharpless/facts/",
+      "https://www.nobelprize.org/prizes/chemistry/2022/sharpless/facts/"
+    ]
   },
   "04-29": {
     "day": 29,
     "month": 4,
     "kat": "Chemik / Chemie",
-    "kdo": "* H. C. Urey (1893)",
+    "kdo": "Harold C. Urey (1893)",
     "rok": "1893",
     "prvek": "Deuterium (²H), D₂O",
-    "txt": "Spoluobjevitel deuteria (těžkého vodíku) a izolátor těžké vody (Nobelova cena za chemii 1934)2.",
-    "kdo_en": "* H.C. Urey (1893)",
-    "txt_en": "Co-discoverer of deuterium (heavy hydrogen) and insulator of heavy water (Nobel Prize for Chemistry 1934)2."
+    "txt": "Roku 1893 se narodil Harold C. Urey. Objevil deuterium. Jádro tohoto izotopu vodíku obsahuje jeden proton a jeden neutron.",
+    "kdo_en": "Harold C. Urey (1893)",
+    "txt_en": "Born in 1893, Harold C. Urey was a chemist. He discovered deuterium, a hydrogen isotope whose nucleus contains one proton and one neutron.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1934/urey/facts/"
+    ]
   },
   "04-30": {
     "day": 30,
@@ -1429,12 +1461,15 @@
     "day": 9,
     "month": 5,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* M. Eigen",
-    "rok": "1967",
+    "kdo": "Manfred Eigen (1927)",
+    "rok": "1927",
     "prvek": "Kinetika reakcí",
-    "txt": "Fyzikální chemik, nositel Nobelovy ceny (1967) za relaxační metody studia extrémně rychlých chemických reakcí.",
-    "kdo_en": "* M. Eigen",
-    "txt_en": "Physical chemist, winner of the Nobel Prize (1967) for relaxation methods of studying extremely fast chemical reactions."
+    "txt": "Roku 1927 se narodil Manfred Eigen. Zkoumal velmi rychlé chemické reakce tak, že krátkým impulzem narušil rovnováhu a sledoval, jak se obnovuje.",
+    "kdo_en": "Manfred Eigen (1927)",
+    "txt_en": "Born in 1927, Manfred Eigen was a chemist. He studied very fast chemical reactions by disturbing equilibrium with a short pulse and observing how it was restored.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1967/eigen/facts/"
+    ]
   },
   "05-10": {
     "day": 10,
@@ -1451,12 +1486,15 @@
     "day": 11,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* R. P. Feynman (1918)",
+    "kdo": "Richard P. Feynman (1918)",
     "rok": "1918",
     "prvek": "QED, partony (kvarky)",
-    "txt": "Spolutvůrce kvantové elektrodynami ky, autor Feynmanových diagramů a partonového modelu protonu.",
-    "kdo_en": "* R.P. Feynman (1918)",
-    "txt_en": "Co-creator of quantum electrodynamics, author of Feynman diagrams and the parton model of the proton."
+    "txt": "Roku 1918 se narodil Richard P. Feynman. Rozvinul kvantovou elektrodynamiku. Jeho diagramy pomáhají zapisovat výpočty interakcí mezi částicemi.",
+    "kdo_en": "Richard P. Feynman (1918)",
+    "txt_en": "Born in 1918, Richard P. Feynman was a physicist. He helped develop quantum electrodynamics. His diagrams help physicists organise calculations of particle interactions.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/"
+    ]
   },
   "05-12": {
     "day": 12,
@@ -1539,12 +1577,15 @@
     "day": 19,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* M. F. Perutz (1914)",
+    "kdo": "Max F. Perutz (1914)",
     "rok": "1914",
     "prvek": "Rentgenová difrakce",
-    "txt": "Pomocí rentgenové difrakce rozluštil prostorovou strukturu hemoglobinu (Nobelova cena za chemii 1962)2.",
-    "kdo_en": "* M.F. Perutz (1914)",
-    "txt_en": "Using X-ray diffraction, he deciphered the spatial structure of hemoglobin (Nobel Prize for Chemistry 1962)2."
+    "txt": "Roku 1914 se narodil Max F. Perutz. Pomocí rentgenové difrakce určil prostorovou strukturu hemoglobinu, bílkoviny přenášející kyslík v krvi.",
+    "kdo_en": "Max F. Perutz (1914)",
+    "txt_en": "Born in 1914, Max F. Perutz was a chemist. He used X-ray diffraction to determine the three-dimensional structure of haemoglobin, the protein that carries oxygen in blood.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1962/perutz/facts/"
+    ]
   },
   "05-20": {
     "day": 20,
@@ -1561,12 +1602,15 @@
     "day": 21,
     "month": 5,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* A. D. Sacharov (1921)",
+    "kdo": "Andrej Sacharov (1921)",
     "rok": "1921",
     "prvek": "Baryonová asymetrie, fúze",
-    "txt": "Teoretický fyzik; zabýval se baryonovou asymetrií vesmíru a koncepcí tokamaku.",
-    "kdo_en": "* A. D. Sakharov (1921)",
-    "txt_en": "Theoretical physicist; he dealt with the baryonic asymmetry of the universe and the tokamak concept."
+    "txt": "Roku 1921 se narodil Andrej Sacharov. Sovětský fyzik se zasazoval o lidská práva a odzbrojení. V roce 1975 získal Nobelovu cenu za mír.",
+    "kdo_en": "Andrei Sakharov (1921)",
+    "txt_en": "Born in 1921, Andrei Sakharov was a physicist. The Soviet physicist advocated human rights and disarmament and received the Nobel Peace Prize in 1975.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/peace/1975/sakharov/facts/"
+    ]
   },
   "05-22": {
     "day": 22,
@@ -1583,12 +1627,16 @@
     "day": 23,
     "month": 5,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* J. Bardeen (1908)",
+    "kdo": "John Bardeen (1908)",
     "rok": "1908",
     "prvek": "Tranzistor, supravodivost",
-    "txt": "Jediný dvojnásobný laureát Nobelovy ceny za fyziku (1956 tranzistor, 1972 BCS teorie supravodivosti) 2.",
-    "kdo_en": "* J. Bardeen (1908)",
-    "txt_en": "Only two-time Nobel laureate in physics (1956 transistor, 1972 BCS theory of superconductivity) 2."
+    "txt": "Roku 1908 se narodil John Bardeen. Nobelovu cenu za fyziku získal dvakrát. Poprvé za výzkum polovodičů a tranzistorového jevu, podruhé za teorii supravodivosti.",
+    "kdo_en": "John Bardeen (1908)",
+    "txt_en": "Born in 1908, John Bardeen was a physicist. He received two Nobel Prizes in Physics, first for work on semiconductors and the transistor effect, then for the theory of superconductivity.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1956/bardeen/facts/",
+      "https://www.nobelprize.org/prizes/physics/1972/bardeen/facts/"
+    ]
   },
   "05-24": {
     "day": 24,
@@ -1748,12 +1796,15 @@
     "day": 7,
     "month": 6,
     "kat": "Chemik / Chemie",
-    "kdo": "* R. S. Mulliken",
-    "rok": "",
+    "kdo": "Robert S. Mulliken (1896)",
+    "rok": "1896",
     "prvek": "Molekulové orbitaly",
-    "txt": "Zakladatel teorie molekulových orbitalů (MO) a autor Mullikenovy stupnice elektronegativi ty (Nobelova 1966)2. cena",
-    "kdo_en": "* R.S. Mulliken",
-    "txt_en": "Founder of the theory of molecular orbitals (MO) and author of the Mulliken electronegativity scale (Nobelova 1966)2. price"
+    "txt": "Roku 1896 se narodil Robert S. Mulliken. Chemickou vazbu popisoval pomocí molekulových orbitalů, které mohou zasahovat přes několik atomů.",
+    "kdo_en": "Robert S. Mulliken (1896)",
+    "txt_en": "Born in 1896, Robert S. Mulliken was a chemist. He described chemical bonding using molecular orbitals, which can extend over several atoms.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1966/mulliken/facts/"
+    ]
   },
   "06-08": {
     "day": 8,
@@ -1968,12 +2019,15 @@
     "day": 27,
     "month": 6,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* M. J. G. Veltman (1931)",
+    "kdo": "Martinus J.G. Veltman (1931)",
     "rok": "1931",
     "prvek": "Elektroslabé kalibrace",
-    "txt": "Nizozemský teoretický částicový fyzik, nositel Nobelovy ceny (1999) za důkaz renormalizovat elnosti elektroslabých kalibračních teorií.",
-    "kdo_en": "* M.J.G. Veltman (1931)",
-    "txt_en": "Dutch theoretical particle physicist, winner of the Nobel Prize (1999) for his proof of the renormalizability of electroweak gauge theories."
+    "txt": "Roku 1931 se narodil Martinus J.G. Veltman. S Gerardem ’t Hooftem objasnil kvantovou strukturu elektroslabé interakce.",
+    "kdo_en": "Martinus J.G. Veltman (1931)",
+    "txt_en": "Born in 1931, Martinus J.G. Veltman was a physicist. With Gerard ’t Hooft, he clarified the quantum structure of the electroweak interaction.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1999/veltman/facts/"
+    ]
   },
   "06-28": {
     "day": 28,
@@ -2221,12 +2275,15 @@
     "day": 20,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* G. Binnig (1947)",
+    "kdo": "Gerd Binnig (1947)",
     "rok": "1947",
     "prvek": "Jednotlivé atomy (STM)",
-    "txt": "Spoluvynálezc e řádkovacího tunelového mikroskopu (STM), který umožňuje zobrazovat jednotlivé atomy.",
-    "kdo_en": "* G. Binnig (1947)",
-    "txt_en": "Co-inventor of the scanning tunneling microscope (STM), which enables imaging of individual atoms."
+    "txt": "Roku 1947 se narodil Gerd Binnig. S Heinrichem Rohrerem vyvinul řádkovací tunelový mikroskop, který umožňuje studovat povrchy s atomovým rozlišením.",
+    "kdo_en": "Gerd Binnig (1947)",
+    "txt_en": "Born in 1947, Gerd Binnig was a physicist. With Heinrich Rohrer, he developed the scanning tunnelling microscope, which can resolve individual atoms on surfaces.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1986/binnig/facts/"
+    ]
   },
   "07-21": {
     "day": 21,
@@ -2243,12 +2300,15 @@
     "day": 22,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* G. L. Hertz (1887)",
+    "kdo": "Gustav Hertz (1887)",
     "rok": "1887",
     "prvek": "Kvantové hladiny atomů",
-    "txt": "Spolu s J. Franckem provedl Franckův-Hert zův pokus přímo prokazující kvantování energetických atomů. hladin",
-    "kdo_en": "* G. L. Hertz (1887)",
-    "txt_en": "Together with J. Franck, he performed the Franck-Hert experiment directly proving the quantization of energetic atoms. levels"
+    "txt": "Roku 1887 se narodil Gustav Hertz. S Jamesem Franckem ukázal, že atomy při srážkách s elektrony přijímají energii v určitých dávkách.",
+    "kdo_en": "Gustav Hertz (1887)",
+    "txt_en": "Born in 1887, Gustav Hertz was a physicist. With James Franck, he showed that atoms accept discrete amounts of energy in collisions with electrons.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1925/hertz/facts/"
+    ]
   },
   "07-23": {
     "day": 23,
@@ -2324,12 +2384,15 @@
     "day": 29,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* I. I. Rabi (1898)",
+    "kdo": "Isidor Isaac Rabi (1898)",
     "rok": "1898",
     "prvek": "NMR spektroskopie",
-    "txt": "Objevitel jaderné magnetické rezonance v molekulových svazcích, základu NMR a MRI (Nobelova 1944)2. cena",
-    "kdo_en": "* I.I. Rabi (1898)",
-    "txt_en": "Discoverer of nuclear magnetic resonance in molecular beams, the basis of NMR and MRI (Nobelova 1944)2. price"
+    "txt": "Roku 1898 se narodil Isidor Isaac Rabi. Vyvinul rezonanční metodu pro měření magnetických vlastností atomových jader v molekulových svazcích.",
+    "kdo_en": "Isidor Isaac Rabi (1898)",
+    "txt_en": "Born in 1898, Isidor Isaac Rabi was a physicist. He developed a resonance method for measuring the magnetic properties of atomic nuclei in molecular beams.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1944/rabi/facts/"
+    ]
   },
   "07-30": {
     "day": 30,
@@ -2489,12 +2552,16 @@
     "day": 13,
     "month": 8,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu argonu (1894) & * A. J. Ångström (1814)",
+    "kdo": "Oznámení objevu argonu",
     "rok": "1894",
     "prvek": "Ar (18), jednotka Å",
-    "txt": "Lord Rayleigh a W. Ramsay oznámili v Oxfordu první plyn; vzácný Ångström položil základy atomové spektroskopie (1 Å = 10⁻¹⁰ m)64.",
-    "kdo_en": "Announcement of the discovery of argon (1894) & * A. J. Ångström (1814)",
-    "txt_en": "Lord Rayleigh and W. Ramsay announced the first gas at Oxford; rare Ångström laid the foundations of atomic spectroscopy (1 Å = 10⁻¹⁰ m)64."
+    "txt": "V roce 1894 oznámili Lord Rayleigh a William Ramsay v Oxfordu objev argonu. Na tento den připadá také narození Anderse Jonase Ångströma (1814), který studoval spektra prvků. Jednotka délky pojmenovaná na jeho počest odpovídá 10⁻¹⁰ m.",
+    "kdo_en": "Discovery of argon announced",
+    "txt_en": "In 1894, Lord Rayleigh and William Ramsay announced the discovery of argon in Oxford. Anders Jonas Ångström, who studied the spectra of elements, was born on this date in 1814. The unit of length named after him equals 10⁻¹⁰ m.",
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/August.html#13",
+      "https://edu.rsc.org/resources/on-this-day-aug-13--discovery-of-argon/10813.article"
+    ]
   },
   "08-14": {
     "day": 14,
@@ -2511,12 +2578,15 @@
     "day": 15,
     "month": 8,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* L. de Broglie (1892)",
+    "kdo": "Louis de Broglie (1892)",
     "rok": "1892",
     "prvek": "Vlnové vlastnosti částic",
-    "txt": "Předpověděl vlnovou povahu elektronů a částic (λ = h/p, Nobelova cena za fyziku 1929)2.",
-    "kdo_en": "* L. de Broglie (1892)",
-    "txt_en": "He predicted the wave nature of electrons and particles (λ = h/p, Nobel Prize in Physics 1929)2."
+    "txt": "Roku 1892 se narodil Louis de Broglie. Spojil hybnost částice p s její vlnovou délkou λ vztahem λ = h/p, kde h je Planckova konstanta.",
+    "kdo_en": "Louis de Broglie (1892)",
+    "txt_en": "Born in 1892, Louis de Broglie was a physicist. He related a particle’s momentum p to its wavelength λ by λ = h/p, where h is Planck’s constant.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/"
+    ]
   },
   "08-16": {
     "day": 16,
@@ -2544,12 +2614,16 @@
     "day": 18,
     "month": 8,
     "kat": "Objev prvku",
-    "kdo": "Spektrální detekce helia ve Slunci (P. Janssen, 1868)",
+    "kdo": "Spektrální čára helia ve světle Slunce",
     "rok": "",
     "prvek": "He (2)",
-    "txt": "Při zatmění Slunce zachytil Janssen žlutou spektrální čáru nového prvku helia. –",
-    "kdo_en": "Spectral detection of helium in the Sun (P. Janssen, 1868)",
-    "txt_en": "During a solar eclipse, Janssen caught the yellow spectral line of the new element helium. –"
+    "txt": "Při zatmění Slunce v roce 1868 zaznamenal Pierre Janssen ve slunečním spektru žlutou čáru. Později ji vědci přiřadili heliu.",
+    "kdo_en": "Helium line in the solar spectrum",
+    "txt_en": "During the solar eclipse of 1868, Pierre Janssen observed a yellow line in the solar spectrum. Researchers later identified it as a helium line.",
+    "sources": [
+      "https://www.aps.org/apsnews/2014/08/discovery-of-helium-1868",
+      "https://webserver.lemoyne.edu/giunta/August.html#18"
+    ]
   },
   "08-19": {
     "day": 19,
@@ -2621,12 +2695,15 @@
     "day": 25,
     "month": 8,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* H. Kroemer (1928)",
+    "kdo": "Herbert Kroemer (1928)",
     "rok": "1928",
     "prvek": "Polovodičové heterostruktur y",
-    "txt": "Fyzik, nositel Nobelovy ceny (2000) za výzkum polovodičovýc h heterostruktur .",
-    "kdo_en": "* H. Kroemer (1928)",
-    "txt_en": "Physicist, winner of the Nobel Prize (2000) for research into semiconductor heterostructures."
+    "txt": "Roku 1928 se narodil Herbert Kroemer. Zkoumal polovodičové heterostruktury tvořené vrstvami různých materiálů. Uplatňují se v rychlé elektronice a optoelektronice.",
+    "kdo_en": "Herbert Kroemer (1928)",
+    "txt_en": "Born in 1928, Herbert Kroemer was a physicist. He studied semiconductor heterostructures made of layers of different materials. They are used in high-speed electronics and optoelectronics.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/2000/kroemer/facts/"
+    ]
   },
   "08-26": {
     "day": 26,
@@ -2823,12 +2900,15 @@
     "day": 12,
     "month": 9,
     "kat": "Chemik / Chemie",
-    "kdo": "* I. Joliot-Curieová",
-    "rok": "",
+    "kdo": "Irène Joliot-Curie (1897)",
+    "rok": "1897",
     "prvek": "Umělé radioizotopy",
-    "txt": "Spoluobjevitelk a syntézy umělých radioizotopů (Nobelova cena za chemii 1935)2.",
-    "kdo_en": "* I. Joliot-Curie",
-    "txt_en": "Co-discoverer and synthesis of artificial radioisotopes (Nobel Prize for Chemistry 1935)2."
+    "txt": "Roku 1897 se narodila Irène Joliot-Curie. S Frédéricem Joliotem připravila umělé radioaktivní izotopy. Za tento objev společně získali Nobelovu cenu za chemii v roce 1935.",
+    "kdo_en": "Irène Joliot-Curie (1897)",
+    "txt_en": "Born in 1897, Irène Joliot-Curie was a chemist. She and Frédéric Joliot produced artificial radioactive isotopes. They shared the 1935 Nobel Prize in Chemistry for this discovery.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/facts/"
+    ]
   },
   "09-13": {
     "day": 13,
@@ -2889,12 +2969,15 @@
     "day": 18,
     "month": 9,
     "kat": "Chemik / Chemie",
-    "kdo": "* E. M. McMillan (1907)",
+    "kdo": "Edwin M. McMillan (1907)",
     "rok": "1907",
     "prvek": "Np (93), Pu (94), synchrotron",
-    "txt": "Spoluobjevitel neptunia a plutonia (Nobelova cena 1951) a spolutvůrce principu fázové stability v synchrotronec h2.",
-    "kdo_en": "* E.M. McMillan (1907)",
-    "txt_en": "Co-discoverer of neptunium and plutonium (Nobel Prize 1951) and co-creator of the principle of phase stability in the h2 synchrotron."
+    "txt": "Roku 1907 se narodil Edwin M. McMillan. Podílel se na objevu neptunia. Prvky těžší než uran se souhrnně nazývají transurany.",
+    "kdo_en": "Edwin M. McMillan (1907)",
+    "txt_en": "Born in 1907, Edwin M. McMillan was a chemist. He helped discover neptunium. Elements with atomic numbers greater than that of uranium are called transuranium elements.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1951/mcmillan/facts/"
+    ]
   },
   "09-19": {
     "day": 19,
@@ -2944,12 +3027,15 @@
     "day": 23,
     "month": 9,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* C. Shull (1915)",
+    "kdo": "Clifford G. Shull (1915)",
     "rok": "1915",
     "prvek": "Neutronová difrakce (n⁰)",
-    "txt": "Americký fyzik, nositel Nobelovy ceny za neutronovou difrakci ke zkoumání atomové a magnetické struktury hmoty.",
-    "kdo_en": "* C. Shull (1915)",
-    "txt_en": "American physicist, winner of the Nobel Prize for neutron diffraction to investigate the atomic and magnetic structure of matter."
+    "txt": "Roku 1915 se narodil Clifford G. Shull. Rozvinul neutronovou difrakci, metodu používanou ke studiu uspořádání atomů a magnetických struktur v látkách.",
+    "kdo_en": "Clifford G. Shull (1915)",
+    "txt_en": "Born in 1915, Clifford G. Shull was a physicist. He developed neutron diffraction as a method for studying atomic arrangements and magnetic structures in materials.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1994/shull/facts/"
+    ]
   },
   "09-24": {
     "day": 24,
@@ -3054,12 +3140,15 @@
     "day": 3,
     "month": 10,
     "kat": "Chemik / Chemie",
-    "kdo": "* Ch. J. Pedersen",
-    "rok": "",
+    "kdo": "Charles J. Pedersen (1904)",
+    "rok": "1904",
     "prvek": "Supramolekulá rní chemie",
-    "txt": "Objevitel crown-etherů a spoluzakladate l supramolekulá rní chemie (Nobelova 1987)2. cena",
-    "kdo_en": "*Ch. J. Pedersen",
-    "txt_en": "Discoverer of crown ethers and co-founder of supramolecular chemistry (Nobelova 1987)2. price"
+    "txt": "Roku 1904 se narodil Charles J. Pedersen. Objevil korunové ethery. Tyto kruhové molekuly mohou ve své dutině vázat ionty vhodné velikosti.",
+    "kdo_en": "Charles J. Pedersen (1904)",
+    "txt_en": "Born in 1904, Charles J. Pedersen was a chemist. He discovered crown ethers, ring-shaped molecules whose cavities can bind ions of suitable size.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1987/pedersen/facts/"
+    ]
   },
   "10-04": {
     "day": 4,
@@ -3098,23 +3187,30 @@
     "day": 7,
     "month": 10,
     "kat": "Chemik / Chemie",
-    "kdo": "* N. Bohr (1885)",
+    "kdo": "Niels Bohr (1885)",
     "rok": "1885",
     "prvek": "Kvantový atom, Bh (107)",
-    "txt": "Autor kvantového modelu atomu vysvětlujícího spektrum vodíku a kodaňské interpretace; po něm pojmenováno bohrium.",
-    "kdo_en": "* N. Bohr (1885)",
-    "txt_en": "Author of the quantum model of the atom explaining the spectrum of hydrogen and the Copenhagen interpretation; bohrium named after him."
+    "txt": "Roku 1885 se narodil Niels Bohr. Jeho model atomu spojuje čáry ve spektru vodíku s přechody mezi určitými energetickými hladinami.",
+    "kdo_en": "Niels Bohr (1885)",
+    "txt_en": "Born in 1885, Niels Bohr was a physicist. His atomic model relates the lines in the hydrogen spectrum to transitions between discrete energy levels.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/"
+    ]
   },
   "10-08": {
     "day": 8,
     "month": 10,
     "kat": "Svátek / Den",
-    "kdo": "Světový den vodíku & * H. L. Le Chatelier (1850)",
+    "kdo": "Den vodíku a palivových článků v USA",
     "rok": "1850",
     "prvek": "H (1), chemická rovnováha",
-    "txt": "Zápis 10/08 připomíná relativní atomovou hmotnost vodíku (1,008)2; Le Chatelier formuloval princip chemické rovnováhy.",
-    "kdo_en": "World Hydrogen Day & * H.L. Le Chatelier (1850)",
-    "txt_en": "The notation 10/08 recalls the relative atomic weight of hydrogen (1.008)2; Le Chatelier formulated the principle of chemical equilibrium."
+    "txt": "Americký zápis data 10/08 připomíná hodnotu 1,008, běžně používanou pro relativní atomovou hmotnost vodíku. V tento den se roku 1850 narodil Henri Le Chatelier, který zkoumal, jak chemická rovnováha reaguje na změny podmínek.",
+    "kdo_en": "US Hydrogen and Fuel Cell Day",
+    "txt_en": "The US date format 10/08 recalls 1.008, a commonly used value for the atomic weight of hydrogen. Henri Le Chatelier, who studied how chemical equilibria respond to changes in conditions, was born on this date in 1850.",
+    "sources": [
+      "https://www.energy.gov/cmei/fuels/articles/celebrate-hydrogen-day-all-week-long",
+      "https://webserver.lemoyne.edu/giunta/October.html#8"
+    ]
   },
   "10-09": {
     "day": 9,
@@ -3252,12 +3348,16 @@
     "day": 21,
     "month": 10,
     "kat": "Svátek / Den",
-    "kdo": "Světový den prevence nedostatku jodu & Daltonova tabulka (1803)",
+    "kdo": "Den prevence nedostatku jodu",
     "rok": "1803",
     "prvek": "I (53), PSP, No (102)",
-    "txt": "Osvětový den k významu jodu; J. Dalton představil 1. seznam atomových hmotností prvků; * A. Nobel (1833, po něm nobelium)268.",
-    "kdo_en": "World Iodine Deficiency Prevention Day & Dalton Chart (1803)",
-    "txt_en": "Iodine Awareness Day; J. Dalton introduced the 1st list of atomic weights of elements; * A. Nobel (1833, after him Nobel)268."
+    "txt": "Tento den připomíná význam dostatečného příjmu jodu. V roce 1803 představil John Dalton v Manchesteru svůj první seznam atomových hmotností. Na stejný den připadá narození Alfreda Nobela (1833), po němž dostalo jméno nobelium.",
+    "kdo_en": "Iodine Deficiency Prevention Day",
+    "txt_en": "This observance highlights the importance of adequate iodine intake. In 1803, John Dalton presented his first list of atomic weights in Manchester. Alfred Nobel, after whom nobelium is named, was born on this date in 1833.",
+    "sources": [
+      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241020419801.pdf",
+      "https://webserver.lemoyne.edu/giunta/October.html#21"
+    ]
   },
   "10-22": {
     "day": 22,
@@ -3274,12 +3374,17 @@
     "day": 23,
     "month": 10,
     "kat": "Svátek / Den",
-    "kdo": "Den molu (Mole Day) & * G. N. Lewis (1875) & * F. Bloch (1905)",
+    "kdo": "Den molu",
     "rok": "1875",
     "prvek": "Mol (N_A), foton, NMR",
-    "txt": "Slaví se 10/23 od 6:02 na počest Avogadrovy konstanty 6,022 × 10²³ mol⁻¹2; Lewis zavedl elektronové páry a pojem foton; Bloch NMR (také * I. 1908)268. Frank",
-    "kdo_en": "Mole Day (Mole Day) & * G. N. Lewis (1875) & * F. Bloch (1905)",
-    "txt_en": "Celebrated on 10/23 from 6:02 a.m. in honor of Avogadro's constant 6.022 × 10²³ mol⁻¹2; Lewis introduced electron pairs and the concept of the photon; Bloch NMR (also * I. 1908)268. Franc"
+    "txt": "Americký zápis 6:02 a 10/23 připomíná číslo 6,02 × 10²³, přibližný počet částic v jednom molu. V tento den se narodili také Gilbert N. Lewis (1875), který popsal vazbu pomocí elektronových párů, Felix Bloch (1905), který zkoumal jadernou magnetickou rezonanci, a Ilja Frank (1908), spoluautor výkladu Čerenkovova záření.",
+    "kdo_en": "Mole Day",
+    "txt_en": "The time 6:02 and the US date 10/23 recall 6.02 × 10²³, approximately the number of entities in one mole. Also born on this date were Gilbert N. Lewis (1875), who described bonding in terms of electron pairs, Felix Bloch (1905), who studied nuclear magnetic resonance, and Ilya Frank (1908), who helped explain Cherenkov radiation.",
+    "sources": [
+      "https://www.acs.org/education/students/highschool/chemistryclubs/mole-day.html",
+      "https://webserver.lemoyne.edu/giunta/October.html#23",
+      "https://www.nobelprize.org/prizes/physics/1958/frank/facts/"
+    ]
   },
   "10-24": {
     "day": 24,
@@ -3428,12 +3533,15 @@
     "day": 6,
     "month": 11,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* F. Englert (1932)",
+    "kdo": "François Englert (1932)",
     "rok": "1932",
     "prvek": "Higgsův boson (H⁰)",
-    "txt": "Belgický teoretický částicový fyzik, spoluautor Broutova-Engl ertova-Higgso va mechanismu vzniku hmotnosti částic (Nobelova 2013)169. cena",
-    "kdo_en": "* F. Englert (1932)",
-    "txt_en": "Belgian theoretical particle physicist, co-author of Broutova-Englertova-Higgso and the mechanism of formation of particle mass (Nobelova 2013)169. price"
+    "txt": "Roku 1932 se narodil François Englert. S Robertem Broutem navrhl mechanismus, který vysvětluje původ hmotnosti některých elementárních částic.",
+    "kdo_en": "François Englert (1932)",
+    "txt_en": "Born in 1932, François Englert was a physicist. With Robert Brout, he proposed a mechanism that explains the origin of the masses of certain elementary particles.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/2013/englert/facts/"
+    ]
   },
   "11-07": {
     "day": 7,
@@ -3626,12 +3734,15 @@
     "day": 24,
     "month": 11,
     "kat": "Chemik / Chemie",
-    "kdo": "* T.-D. Lee (1926)",
+    "kdo": "Tsung-Dao Lee (1926)",
     "rok": "1926",
     "prvek": "Narušení parity",
-    "txt": "Spolu s Ch.-N. Yangem teoreticky předpověděl narušení parity ve slabých interakcích (Nobelova 1957)2. cena",
-    "kdo_en": "* T.-D. Lee (1926)",
-    "txt_en": "Together with Ch.-N. Yangem theoretically predicted the violation of parity in weak interactions (Nobelova 1957)2. price"
+    "txt": "Roku 1926 se narodil Tsung-Dao Lee. S Čchen Ning Jangem zkoumal, zda slabá interakce rozlišuje mezi dějem a jeho zrcadlovým obrazem. Tento problém se označuje jako otázka zachování parity.",
+    "kdo_en": "Tsung-Dao Lee (1926)",
+    "txt_en": "Born in 1926, Tsung-Dao Lee was a physicist. With Chen Ning Yang, he investigated whether the weak interaction distinguishes a process from its mirror image. This is the question of parity conservation.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1957/lee/facts/"
+    ]
   },
   "11-25": {
     "day": 25,
@@ -3813,12 +3924,15 @@
     "day": 11,
     "month": 12,
     "kat": "Částicová fyzika",
-    "kdo": "* Max Born (1882)",
+    "kdo": "Max Born (1882)",
     "rok": "1882",
     "prvek": "Vlnová funkce |ψ|²",
-    "txt": "Zakladatel statistické interpretace vlnové funkce |ψ|² v kvantové mechanice a Bornova-Haberova cyklu v chemii.",
-    "kdo_en": "* Max Born (1882)",
-    "txt_en": "Founder of the statistical interpretation of the wave function |ψ|² in quantum mechanics and the Born-Haber cycle in chemistry."
+    "txt": "Roku 1882 se narodil Max Born. Podal statistický výklad vlnové funkce. Hodnota |ψ|² udává hustotu pravděpodobnosti nalezení částice v daném místě.",
+    "kdo_en": "Max Born (1882)",
+    "txt_en": "Born in 1882, Max Born was a physicist. He gave the wavefunction a statistical interpretation. The value |ψ|² gives the probability density for finding a particle at a given position.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1954/born/facts/"
+    ]
   },
   "12-12": {
     "day": 12,
@@ -3899,12 +4013,15 @@
     "day": 18,
     "month": 12,
     "kat": "Chemik / Chemie",
-    "kdo": "* J. J. Thomson (1856)",
+    "kdo": "J. J. Thomson (1856)",
     "rok": "1856",
     "prvek": "Elektron (e⁻), izotopy Ne",
-    "txt": "Objevitel elektronu, prvních izotopů stabilních prvků (neon) a zakladatel hmotnostní spektrometrie (Nobelova 1906)2. cena",
-    "kdo_en": "* J. J. Thomson (1856)",
-    "txt_en": "Discoverer of the electron, the first isotopes of stable elements (neon) and the founder of mass spectrometry (Nobelova 1906)2. price"
+    "txt": "Roku 1856 se narodil J. J. Thomson. Při studiu katodových paprsků ukázal, že je tvoří záporně nabité částice, které dnes nazýváme elektrony.",
+    "kdo_en": "J. J. Thomson (1856)",
+    "txt_en": "Born in 1856, J. J. Thomson was a physicist. In his studies of cathode rays, he showed that they consist of negatively charged particles now called electrons.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1906/thomson/facts/"
+    ]
   },
   "12-19": {
     "day": 19,
