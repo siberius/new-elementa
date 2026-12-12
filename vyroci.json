@@ -1588,7 +1588,7 @@
     "txt_en": "Arnold Beckman was born in 1900. He developed a meter for measuring pH, which expresses the activity of hydrogen ions in a solution. Robert Burns Woodward, who devised ways to synthesise complex organic compounds, was born on the same date in 1917.",
     "elementNumber": 1,
     "sources": [
-      "https://www.acs.org/education/whatischemistry/landmarks/beckman.html",
+      "https://lemelson.mit.edu/resources/arnold-beckman",
       "https://webserver.lemoyne.edu/giunta/April.html#10"
     ]
   },
@@ -1924,109 +1924,126 @@
     "day": 1,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* J. J. Balmer (1825)",
+    "kdo": "Narození Johanna Balmera",
     "rok": "1825",
-    "prvek": "H (1), spektrální čáry",
-    "txt": "Nalezl empirický vzorec pro spektrální čáry atomu vodíku (Balmerova série)2.",
-    "kdo_en": "* J. J. Balmer (1825)",
-    "txt_en": "He found an empirical formula for the spectral lines of the hydrogen atom (Balmer series)2.",
-    "elementNumber": 1
+    "prvek": "H (1)",
+    "txt": "Johann Jakob Balmer se narodil v roce 1825. Našel vztah mezi vlnovými délkami spektrálních čar vodíku. Série těchto čar dnes nese jeho jméno.",
+    "kdo_en": "Birth of Johann Balmer",
+    "txt_en": "Johann Jakob Balmer was born in 1825. He found a relationship between the wavelengths of hydrogen’s spectral lines. The series of lines now bears his name.",
+    "elementNumber": 1,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#1"
+    ]
   },
   "05-02": {
     "day": 2,
     "month": 5,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "První elektrolýza vody & * G. C. Pimentel",
-    "rok": "",
-    "prvek": "H₂ (1), O₂ (8)",
-    "txt": "W. Nicholson a A. Carlisle pomocí Voltova sloupu rozložili vodu na vodík a kyslík – zrod elektrochemie; Pimentel vyvinul chemické lasery.",
-    "kdo_en": "The first electrolysis of water & * G. C. Pimentel",
-    "txt_en": "W. Nicholson and A. Carlisle split water into hydrogen and oxygen using Volta's column - the birth of electrochemistry; Pimentel developed chemical lasers.",
-    "elementNumber": 1
+    "kat": "Chemik / Chemie",
+    "kdo": "Elektrolýza vody",
+    "rok": "1800",
+    "prvek": "H (1)",
+    "txt": "V roce 1800 William Nicholson a Anthony Carlisle ukázali, že elektrický proud může rozložit vodu na vodík a kyslík. Na stejný den připadá narození George Pimentela (1922), který zkoumal chemické lasery.",
+    "kdo_en": "Electrolysis of water",
+    "txt_en": "In 1800, William Nicholson and Anthony Carlisle showed that an electric current could split water into hydrogen and oxygen. George Pimentel, who studied chemical lasers, was born on the same date in 1922.",
+    "elementNumber": 1,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#2"
+    ]
   },
   "05-03": {
     "day": 3,
     "month": 5,
-    "kat": "Chemik / Chemie",
-    "kdo": "* S. Weinberg (1933) & * G. P. Thomson (1892)",
-    "rok": "1933",
-    "prvek": "Elektroslabá síla, e⁻",
-    "txt": "Weinberg je spolutvůrcem elektroslabé teorie Standardního modelu; G. P. Thomson difrakcí prokázal vlnovou povahu elektronu.",
-    "kdo_en": "* S. Weinberg (1933) & * G. P. Thomson (1892)",
-    "txt_en": "Weinberg is a co-creator of the electroweak theory of the Standard Model; G. P. Thomson proved the wave nature of the electron by diffraction.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Elektron atomu vodíku má záporný elementární náboj a spin ½.",
-      "en": "The hydrogen atom’s electron carries one negative elementary charge and has spin ½."
-    }
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození George Pageta Thomsona",
+    "rok": "1892",
+    "prvek": "Pt (78)",
+    "txt": "George Paget Thomson se narodil v roce 1892. Studoval difrakci elektronů při průchodu tenkými vrstvami látek. V jedné z publikovaných prací popsal difrakci při průchodu elektronů tenkou vrstvou platiny.",
+    "kdo_en": "Birth of George Paget Thomson",
+    "txt_en": "George Paget Thomson was born in 1892. He studied the diffraction of electrons passing through thin layers of materials. In one published study, he reported diffraction when electrons passed through a thin film of platinum.",
+    "elementNumber": 78,
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1937/thomson/lecture/",
+      "https://www.nobelprize.org/prizes/physics/1937/thomson/facts/",
+      "https://doi.org/10.1038/131237a0"
+    ]
   },
   "05-04": {
     "day": 4,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* L. J. Thénard (1777)",
+    "kdo": "Narození Louise-Jacquese Thénarda",
     "rok": "1777",
-    "prvek": "B (5), H₂O₂",
-    "txt": "Francouzský chemik, spoluobjevitel boru (s J.-L. Gay-Lussacem ) a objevitel peroxidu vodíku.",
-    "kdo_en": "* L.J. Thénard (1777)",
-    "txt_en": "French chemist, co-discoverer of boron (with J.-L. Gay-Lussac) and discoverer of hydrogen peroxide.",
-    "elementNumber": 5
+    "prvek": "O (8)",
+    "txt": "Louis-Jacques Thénard se narodil v roce 1777. Objevil peroxid vodíku H₂O₂, jehož molekula obsahuje dva navzájem vázané atomy kyslíku.",
+    "kdo_en": "Birth of Louis-Jacques Thénard",
+    "txt_en": "Louis-Jacques Thénard was born in 1777. He discovered hydrogen peroxide, H₂O₂, whose molecule contains two oxygen atoms bonded to each other.",
+    "elementNumber": 8,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#4"
+    ]
   },
   "05-05": {
     "day": 5,
     "month": 5,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu nobelia (1958) & * A. L. Schawlow (1921)",
+    "kdo": "Oznámení z Berkeley o prvku 102",
     "rok": "1958",
-    "prvek": "No (102), lasery",
-    "txt": "Tým A. Ghiorsa a G. Seaborga v Berkeley oznámil objev prvku 102 (později nezávisle potvrzen v Dubně)59; Schawlow rozvinul laserovou spektroskopii 1.",
-    "kdo_en": "Nobel Discovery Announcement (1958) & * A.L. Schawlow (1921)",
-    "txt_en": "The team of A. Ghiorso and G. Seaborg at Berkeley announced the discovery of element 102 (later independently confirmed in Dubno)59; Schawlow developed laser spectroscopy 1.",
-    "elementNumber": 102
+    "prvek": "No (102)",
+    "txt": "V roce 1958 tým v Berkeley oznámil výsledek pokusu s prvkem 102, později nazvaným nobelium. Dějiny jeho objevu zahrnují několik soupeřících oznámení. Objev byl později připsán týmu v Dubně.",
+    "kdo_en": "Berkeley announcement on element 102",
+    "txt_en": "In 1958, a team at Berkeley announced a result from an experiment on element 102, later named nobelium. Its discovery history includes several competing claims. The discovery was later credited to the Dubna team.",
+    "elementNumber": 102,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#5",
+      "https://periodic-table.rsc.org/element/102/nobelium"
+    ]
   },
   "05-06": {
     "day": 6,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* P. C. Lauterbur (1926) & * R. B. Moore (1871) & * V. Grignard (1871)",
+    "kdo": "Narození Paula Lauterbura",
     "rok": "1926",
-    "prvek": "NMR/MRI, He, Ra, Mg",
-    "txt": "Lauterbur využil NMR pro zobrazování MRI; Moore řídil výrobu helia a solí USA; radia v Grignard objevil hořečnatoorga činidla. nická",
-    "kdo_en": "* P.C. Lauterbur (1926) & * R.B. Moore (1871) & * V. Grignard (1871)",
-    "txt_en": "Lauterbur used NMR for MRI imaging; Moore directed the production of US helium and salts; radium in Grignard discovered magnesium orgo reagents. Nicky",
+    "prvek": "H (1)",
+    "txt": "Paul Lauterbur se narodil v roce 1926. Ukázal, jak získat obrazy pomocí magnetické rezonance. Při běžném vyšetření MRI přichází velká část signálu z jader vodíku ve vodě a tucích. V tento den se roku 1871 narodil také Victor Grignard, který vyvinul hořčíková činidla pro organickou syntézu.",
+    "kdo_en": "Birth of Paul Lauterbur",
+    "txt_en": "Paul Lauterbur was born in 1926. He showed how to form images using magnetic resonance. In a typical MRI scan, much of the signal comes from hydrogen nuclei in water and fat. Victor Grignard, who developed magnesium reagents for organic synthesis, was also born on this date in 1871.",
     "elementNumber": 1,
-    "elementNote": {
-      "cs": "Jádra vodíku-1 patří k nejčastěji sledovaným jádrům v NMR spektroskopii.",
-      "en": "Hydrogen-1 nuclei are among the most commonly studied nuclei in NMR spectroscopy."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#6",
+      "https://www.nobelprize.org/prizes/medicine/2003/lauterbur/facts/"
+    ]
   },
   "05-07": {
     "day": 7,
     "month": 5,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "Feynmanova přednáška na Caltechu (1981) & * E. K. Hulet (1926)",
-    "rok": "1981",
-    "prvek": "Kvantové počítání, transurany",
-    "txt": "R. Feynman vystoupil s klíčovou řečí k počátkům kvantového počítání; jaderný chemik Hulet se podílel na výzkumu transuranů a seaborgia.",
-    "kdo_en": "The Feynman Lecture at Caltech (1981) & * E. K. Hulet (1926)",
-    "txt_en": "R. Feynman gave a keynote address on the origins of quantum computing; nuclear chemist Hulet was involved in transuranium and seaborgium research.",
-    "elementNumber": 95,
-    "elementNote": {
-      "cs": "Americium patří mezi transurany. Jeho protonové číslo 95 je vyšší než u uranu.",
-      "en": "Americium is a transuranium element. Its atomic number, 95, exceeds that of uranium."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Sidneyho Altmana",
+    "rok": "1939",
+    "prvek": "P (15)",
+    "txt": "Sidney Altman se narodil v roce 1939. Podílel se na objevu, že RNA může katalyzovat chemickou reakci. Fosfor je součástí fosfátových skupin v páteři RNA.",
+    "kdo_en": "Birth of Sidney Altman",
+    "txt_en": "Sidney Altman was born in 1939. He helped discover that RNA can catalyse a chemical reaction. Phosphorus is part of the phosphate groups in the RNA backbone.",
+    "elementNumber": 15,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#7",
+      "https://www.nobelprize.org/prizes/chemistry/1989/altman/facts/"
+    ]
   },
   "05-08": {
     "day": 8,
     "month": 5,
-    "kat": "Mendělejev / PSP",
-    "kdo": "* B. Brauner (1855) & * N. V. Sidgwick (1873)",
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Bohuslava Braunera",
     "rok": "1855",
-    "prvek": "Lanthanoidy, Pm (61), Te",
-    "txt": "Český chemik Brauner prosadil zařazení lanthanoidů do PSP a předpověděl promethium; Sidgwick rozvinul teorii valence (r. 1794 Lavoisier)2. † A.",
-    "kdo_en": "* B. Brauner (1855) & * N. V. Sidgwick (1873)",
-    "txt_en": "Czech chemist Brauner promoted the inclusion of lanthanides in PSP and predicted promethium; Sidgwick developed the valence theory (1794 Lavoisier)2. †A.",
-    "elementNumber": 61
+    "prvek": "Pm (61)",
+    "txt": "Bohuslav Brauner se narodil v roce 1855. Při výzkumu vzácných zemin předpověděl existenci dosud neznámého prvku mezi neodymem a samariem. Dnes tuto pozici zaujímá promethium.",
+    "kdo_en": "Birth of Bohuslav Brauner",
+    "txt_en": "Bohuslav Brauner was born in 1855. While studying rare earths, he predicted an unknown element between neodymium and samarium. Promethium now occupies that position.",
+    "elementNumber": 61,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#8"
+    ]
   },
   "05-09": {
     "day": 9,
@@ -2051,13 +2068,17 @@
     "day": 10,
     "month": 5,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu cesia (1860) & * C. Payne-Gaposc hkin (1900)",
+    "kdo": "Oznámení objevu cesia",
     "rok": "1860",
-    "prvek": "Cs (55), H (1), He (2)",
-    "txt": "R. Bunsen a G. Kirchhoff oznámili objev cesia pomocí spektrální analýzy; Payne-Gaposc hkin dokázala, že hvězdy tvoří hlavně H a He (také * F.-M. 1830)151. Raoult",
-    "kdo_en": "Announcement of the discovery of cesium (1860) & * C. Payne-Gaposc hkin (1900)",
-    "txt_en": "R. Bunsen and G. Kirchhoff reported the discovery of cesium by spectral analysis; Payne-Gaposc hkin proved that stars are mainly composed of H and He (also * F.-M. 1830)151. Raoult",
-    "elementNumber": 55
+    "prvek": "Cs (55)",
+    "txt": "V roce 1860 oznámili Robert Bunsen a Gustav Kirchhoff objev cesia, které poznali podle modrých spektrálních čar. V tento den se narodila také Cecilia Payne-Gaposchkinová (1900). Ze spekter odvodila, že ve hvězdách převažují vodík a helium.",
+    "kdo_en": "Discovery of caesium announced",
+    "txt_en": "In 1860, Robert Bunsen and Gustav Kirchhoff announced the discovery of caesium, which they identified by its blue spectral lines. Cecilia Payne-Gaposchkin was also born on this date in 1900. She used spectra to infer that stars consist mostly of hydrogen and helium.",
+    "elementNumber": 55,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#10",
+      "https://periodic-table.rsc.org/element/55/caesium"
+    ]
   },
   "05-11": {
     "day": 11,
@@ -2082,101 +2103,113 @@
     "day": 12,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* W. F. Giauque (1895) & * D. Crowfoot Hodgkinová (1910)",
+    "kdo": "Narození Williama Giauquea",
     "rok": "1895",
-    "prvek": "Kryogenika, krystalografie",
-    "txt": "Giauque zkoumal termodynamik u velmi nízkých teplot; Hodgkinová rtg krystalografií rozluštila strukturu vitaminu B₁₂ a penicilinu.",
-    "kdo_en": "* W. F. Giauque (1895) & * D. Crowfoot Hodgkin (1910)",
-    "txt_en": "Giauque investigated thermodynamics at very low temperatures; Hodgkin solved the structure of vitamin B₁₂ and penicillin by X-ray crystallography.",
+    "prvek": "He (2)",
+    "txt": "William Giauque se narodil v roce 1895. Zkoumal vlastnosti látek při velmi nízkých teplotách. V kryogenice se pro dosažení nízkých teplot používá kapalné helium. Ve stejný den se narodila Dorothy Crowfoot Hodgkinová (1910), která určovala strukturu látek rentgenovou difrakcí.",
+    "kdo_en": "Birth of William Giauque",
+    "txt_en": "William Giauque was born in 1895. He studied the properties of matter at very low temperatures. Liquid helium is used in cryogenics to reach low temperatures. Dorothy Crowfoot Hodgkin, who determined structures using X-ray diffraction, was born on the same date in 1910.",
     "elementNumber": 2,
-    "elementNote": {
-      "cs": "Kapalné helium se používá při výzkumu látek za velmi nízkých teplot.",
-      "en": "Liquid helium is used to study materials at very low temperatures."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#12",
+      "https://www.nobelprize.org/prizes/chemistry/1949/giauque/facts/"
+    ]
   },
   "05-13": {
     "day": 13,
     "month": 5,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "Marie Curieová jmenována profesorkou na Sorbonně (1906)",
+    "kat": "Chemik / Chemie",
+    "kdo": "Marie Curieová přebírá výuku na Sorbonně",
     "rok": "1906",
-    "prvek": "Po (84), Ra (88)",
-    "txt": "Jako první žena v historii byla jmenována profesorkou fyziky na pařížské Sorbonně.",
-    "kdo_en": "Marie Curie appointed professor at the Sorbonne (1906)",
-    "txt_en": "She was the first woman in history to be appointed professor of physics at the Sorbonne in Paris.",
-    "elementNumber": 84
+    "prvek": "Po (84)",
+    "txt": "V roce 1906 byla Marie Curieová pověřena výukou fyziky na Sorbonně. S Pierrem Curiem předtím objevila polonium, pojmenované po jejím rodném Polsku.",
+    "kdo_en": "Marie Curie takes over teaching at the Sorbonne",
+    "txt_en": "In 1906, Marie Curie was appointed to teach physics at the Sorbonne. She and Pierre Curie had previously discovered polonium, named after her native Poland.",
+    "elementNumber": 84,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#13",
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+    ]
   },
   "05-14": {
     "day": 14,
     "month": 5,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* J. Ne'eman (1925)",
-    "rok": "1925",
-    "prvek": "Teoretická fyzika",
-    "txt": "Významný izraelský teoretický fyzik.",
-    "kdo_en": "* J. Ne'eman (1925)",
-    "txt_en": "Prominent Israeli theoretical physicist.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Jádrem běžného vodíku je proton. Jeho valenční kvarky jsou dva kvarky u a jeden kvark d.",
-      "en": "The nucleus of ordinary hydrogen is a proton. Its valence quarks are two up quarks and one down quark."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Petera Ratcliffa",
+    "rok": "1954",
+    "prvek": "O (8)",
+    "txt": "Peter Ratcliffe se narodil v roce 1954. Pomohl vysvětlit, jak buňky rozpoznávají dostupnost kyslíku a podle ní upravují svou činnost.",
+    "kdo_en": "Birth of Peter Ratcliffe",
+    "txt_en": "Peter Ratcliffe was born in 1954. He helped explain how cells sense oxygen availability and adjust their activity in response.",
+    "elementNumber": 8,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#14",
+      "https://www.nobelprize.org/prizes/medicine/2019/ratcliffe/facts/"
+    ]
   },
   "05-15": {
     "day": 15,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* P. Curie (1859) & * F. Wilczek (1951)",
+    "kdo": "Narození Pierra Curieho",
     "rok": "1859",
-    "prvek": "Po (84), Ra (88), QCD",
-    "txt": "Curie spoluobjevil polonium, radium a piezoelektřinu 51; Wilczek spoluobjevil asymptotickou volnost kvarků QCD. v",
-    "kdo_en": "* P. Curie (1859) & * F. Wilczek (1951)",
-    "txt_en": "Curie co-discovered polonium, radium and piezoelectricity 51; Wilczek co-discovered the asymptotic freedom of QCD quarks. in",
-    "elementNumber": 84
+    "prvek": "Po (84)",
+    "txt": "Pierre Curie se narodil v roce 1859. S Marií Curieovou objevil polonium a podílel se na objevu radia.",
+    "kdo_en": "Birth of Pierre Curie",
+    "txt_en": "Pierre Curie was born in 1859. He discovered polonium with Marie Curie and helped discover radium.",
+    "elementNumber": 84,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#15",
+      "https://www.nobelprize.org/prizes/physics/1903/pierre-curie/facts/"
+    ]
   },
   "05-16": {
     "day": 16,
     "month": 5,
     "kat": "Svátek / Den",
-    "kdo": "Mezinárodní den světla (1960) & * L.-N. Vauquelin (1763)",
+    "kdo": "Mezinárodní den světla",
     "rok": "1960",
-    "prvek": "Cr (24), Be (4), fotony",
-    "txt": "Připomínka spuštění prvního rubínového laseru T. Maimanem; Vauquelin objevil chrom a beryllium (také * J. G. Bednorz 1950)151.",
-    "kdo_en": "International Day of Light (1960) & * L.-N. Vauquelin (1763)",
-    "txt_en": "Commemoration of the launch of the first ruby ​​laser by T. Maiman; Vauquelin discovered chromium and beryllium (also * J.G. Bednorz 1950)151.",
-    "elementNumber": 24
+    "prvek": "Cr (24)",
+    "txt": "Dne 16. května 1960 zprovoznil Theodore Maiman první funkční laser. Použil rubín, jehož červenou barvu způsobují ionty chromu. V tento den se roku 1763 narodil také Louis-Nicolas Vauquelin, objevitel chromu.",
+    "kdo_en": "International Day of Light",
+    "txt_en": "On 16 May 1960, Theodore Maiman operated the first successful laser. It used ruby, whose red colour comes from chromium ions. Louis-Nicolas Vauquelin, who discovered chromium, was also born on this date, in 1763.",
+    "elementNumber": 24,
+    "sources": [
+      "https://www.unesco.org/en/days/light",
+      "https://webserver.lemoyne.edu/giunta/May.html#16"
+    ]
   },
   "05-17": {
     "day": 17,
     "month": 5,
-    "kat": "Chemik / Chemie",
-    "kdo": "* J. N. Lockyer & * F. Krausz",
-    "rok": "",
-    "prvek": "He attosekundy",
-    "txt": "Lockyer spoluobjevil sluneční čáru helia; Krausz zkoumá dynamiku elektronů attosekundový mi pulzy (Nobelova cena 2023; také * O. 1897)151. Hassel",
-    "kdo_en": "* J.N. Lockyer & * F. Krausz",
-    "txt_en": "Lockyer co-discovered the helium sun line; Krausz investigates the dynamics of electrons with attosecond pulses (Nobel Prize 2023; also * O. 1897)151. Hassel",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Normana Lockyera",
+    "rok": "1836",
+    "prvek": "He (2)",
+    "txt": "Norman Lockyer se narodil v roce 1836. Při studiu Slunce pozoroval spektrální čáru, kterou vědci přiřadili heliu. Ve stejný den se narodil Ferenc Krausz (1962), který se podílel na vývoji attosekundových světelných pulzů.",
+    "kdo_en": "Birth of Norman Lockyer",
+    "txt_en": "Norman Lockyer was born in 1836. While studying the Sun, he observed a spectral line that researchers attributed to helium. Ferenc Krausz, who helped develop attosecond pulses of light, was born on the same date in 1962.",
     "elementNumber": 2,
-    "elementNote": {
-      "cs": "Norman Lockyer spojil neznámou čáru slunečního spektra s novým prvkem, heliem.",
-      "en": "Norman Lockyer attributed an unfamiliar solar spectral line to a new element, helium."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#17",
+      "https://www.aps.org/apsnews/2014/08/discovery-of-helium-1868",
+      "https://www.nobelprize.org/prizes/physics/2023/krausz/facts/"
+    ]
   },
   "05-18": {
     "day": 18,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* R. Evans (1907) & * O. Heaviside (1850)",
+    "kdo": "Narození Robleyho Evanse",
     "rok": "1907",
-    "prvek": "Radioizotopy, pole",
-    "txt": "Evans zkoumal jadernou medicínu a příjem radioizotopů v organismu; Heaviside přeformuloval Maxwellovy rovnice do vektorového tvaru.",
-    "kdo_en": "* R. Evans (1907) & * O. Heaviside (1850)",
-    "txt_en": "Evans researched nuclear medicine and the uptake of radioisotopes in the body; Heaviside reformulated Maxwell's equations into vector form.",
+    "prvek": "Ra (88)",
+    "txt": "Robley Evans se narodil v roce 1907. Zkoumal, jak se radioaktivní látky ukládají v těle, a studoval účinky radia u lidí, kteří s ním pracovali.",
+    "kdo_en": "Birth of Robley Evans",
+    "txt_en": "Robley Evans was born in 1907. He studied how radioactive substances accumulate in the body and investigated the effects of radium on people who worked with it.",
     "elementNumber": 88,
-    "elementNote": {
-      "cs": "Radium je příkladem přirozeně radioaktivního prvku.",
-      "en": "Radium is an example of a naturally radioactive element."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#18"
+    ]
   },
   "05-19": {
     "day": 19,
@@ -2201,17 +2234,18 @@
     "day": 20,
     "month": 5,
     "kat": "Svátek / Den",
-    "kdo": "Světový den metrologie & * A. Zeilinger",
+    "kdo": "Světový den metrologie",
     "rok": "1875",
-    "prvek": "SI (N_A, h, e), provázání",
-    "txt": "Podpis Metrické konvence (1875) a od 20. 5. 2019 redefinice SI (včetně molu a kg) pevnými konstantami; Zeilinger zkoumal kvantové provázání.",
-    "kdo_en": "World Metrology Day & * A. Zeilinger",
-    "txt_en": "Signature of the Metric Convention (1875) and from 20/05/2019 redefinition of SI (including mole and kg) with fixed constants; Zeilinger investigated quantum entanglement.",
+    "prvek": "Cs (55)",
+    "txt": "Dne 20. května 1875 byla podepsána Metrická konvence. Současná soustava SI definuje sekundu pomocí frekvence přechodu v atomu cesia-133. Ve stejný den se roku 1945 narodil Anton Zeilinger, který zkoumal kvantové provázání.",
+    "kdo_en": "World Metrology Day",
+    "txt_en": "The Metre Convention was signed on 20 May 1875. Today the SI defines the second using a transition frequency in caesium-133. Anton Zeilinger, who studied quantum entanglement, was born on the same date in 1945.",
     "elementNumber": 55,
-    "elementNote": {
-      "cs": "Sekunda je v soustavě SI definována pomocí frekvence přechodu v atomu cesia-133.",
-      "en": "The SI second is defined using a transition frequency in the caesium-133 atom."
-    }
+    "sources": [
+      "https://www.bipm.org/en/metre-convention",
+      "https://www.bipm.org/en/si-base-units/second",
+      "https://webserver.lemoyne.edu/giunta/May.html#20"
+    ]
   },
   "05-21": {
     "day": 21,
@@ -2235,14 +2269,18 @@
   "05-22": {
     "day": 22,
     "month": 5,
-    "kat": "Objev prvku",
-    "kdo": "* G. Olah (1927) & * H. C. Brown (1912) & Pasteurův objev (1848)",
-    "rok": "1927",
-    "prvek": "B (5), karbokationty",
-    "txt": "Olah zkoumal karbokationty 1; Brown rozvinul bororganickou chemii; L. Pasteur oznámil oddělení asymetrických optických izomerů.",
-    "kdo_en": "* G. Olah (1927) & * H. C. Brown (1912) & Pasteur's discovery (1848)",
-    "txt_en": "Olah investigated the carbocations of 1; Brown developed organoboron chemistry; L. Pasteur announced the separation of asymmetric optical isomers.",
-    "elementNumber": 5
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Herberta Browna",
+    "rok": "1912",
+    "prvek": "B (5)",
+    "txt": "Herbert C. Brown se narodil v roce 1912. Vyvinul metody využívající sloučeniny boru k přípravě organických látek. Ve stejný den se roku 1927 narodil George Olah, který zkoumal karbokationty.",
+    "kdo_en": "Birth of Herbert Brown",
+    "txt_en": "Herbert C. Brown was born in 1912. He developed methods that use boron compounds to make organic substances. George Olah, who studied carbocations, was born on the same date in 1927.",
+    "elementNumber": 5,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#22",
+      "https://www.nobelprize.org/prizes/chemistry/1979/brown/facts/"
+    ]
   },
   "05-23": {
     "day": 23,
@@ -2267,194 +2305,220 @@
   "05-24": {
     "day": 24,
     "month": 5,
-    "kat": "Chemik / Chemie",
-    "kdo": "* D. G. Fahrenheit greg.)",
-    "rok": "",
-    "prvek": "Hg termodynamik a",
-    "txt": "Zdokonalil rtuťové teploměry, zkoumal body varu kapalin a zavedl Fahrenheitovu teplotní stupnici.",
-    "kdo_en": "* D.G. Fahrenheit greg.)",
-    "txt_en": "He perfected mercury thermometers, investigated the boiling points of liquids, and introduced the Fahrenheit temperature scale.",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Daniela Fahrenheita",
+    "rok": "1686",
+    "prvek": "Hg (80)",
+    "txt": "Daniel Gabriel Fahrenheit se narodil v roce 1686. Sestrojil přesné rtuťové teploměry, které využívaly teplotní roztažnost kapalné rtuti.",
+    "kdo_en": "Birth of Daniel Fahrenheit",
+    "txt_en": "Daniel Gabriel Fahrenheit was born in 1686. He built accurate mercury thermometers that used the thermal expansion of liquid mercury.",
     "elementNumber": 80,
-    "elementNote": {
-      "cs": "Fahrenheit používal ve svých kapalinových teploměrech rtuť.",
-      "en": "Fahrenheit used mercury in his liquid-in-glass thermometers."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#24"
+    ]
   },
   "05-25": {
     "day": 25,
     "month": 5,
-    "kat": "Chemik / Chemie",
-    "kdo": "* P. Zeeman (1865) & * J. Steinberger (1921)",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Pietera Zeemana",
     "rok": "1865",
-    "prvek": "Zeemanův jev, νμ",
-    "txt": "Zeeman objevil štěpení spektrálních čar v magnetickém poli; Steinberger spoluobjevil mionové neutrino.",
-    "kdo_en": "* P. Zeeman (1865) & * J. Steinberger (1921)",
-    "txt_en": "Zeeman discovered the splitting of spectral lines in a magnetic field; Steinberger co-discovered the muon neutrino.",
+    "prvek": "Na (11)",
+    "txt": "Pieter Zeeman se narodil v roce 1865. Zjistil, že magnetické pole štěpí spektrální čáry. Při prvních pokusech sledoval světlo ze sodíku.",
+    "kdo_en": "Birth of Pieter Zeeman",
+    "txt_en": "Pieter Zeeman was born in 1865. He discovered that a magnetic field splits spectral lines. In his early experiments, he observed light from sodium.",
     "elementNumber": 11,
-    "elementNote": {
-      "cs": "Žlutý dublet sodíku je známým příkladem spektrálních čar. V magnetickém poli se čáry dále štěpí.",
-      "en": "The yellow sodium doublet is a familiar pair of spectral lines. A magnetic field splits the lines further."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#25",
+      "https://www.nobelprize.org/prizes/physics/1902/zeeman/facts/"
+    ]
   },
   "05-26": {
     "day": 26,
     "month": 5,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* C. Jönsson (1930)",
-    "rok": "1930",
-    "prvek": "Elektron (e⁻), vlny",
-    "txt": "Německý fyzik, roku 1961 provedl dvouštěrbinový experiment s elektrony demonstrující vlnově-částico vý dualismus.",
-    "kdo_en": "* C. Jonsson (1930)",
-    "txt_en": "A German physicist, in 1961 he performed a double-slit experiment with electrons demonstrating wave-particle dualism.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Elektron atomu vodíku má záporný elementární náboj a spin ½.",
-      "en": "The hydrogen atom’s electron carries one negative elementary charge and has spin ½."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Helen Marie Dyerové",
+    "rok": "1895",
+    "prvek": "N (7)",
+    "txt": "Helen Marie Dyerová se narodila v roce 1895. Zkoumala výživu. Dusík je součástí aminokyselin, z nichž se skládají bílkoviny v potravě.",
+    "kdo_en": "Birth of Helen Marie Dyer",
+    "txt_en": "Helen Marie Dyer was born in 1895. She studied nutrition. Nitrogen is a component of the amino acids that make up dietary proteins.",
+    "elementNumber": 7,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#26"
+    ]
   },
   "05-27": {
     "day": 27,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* L. F. Nilson (1840) & * J. Cockcroft (1897) & * K. Fajans (1887)",
+    "kdo": "Narození Larse Fredrika Nilsona",
     "rok": "1840",
-    "prvek": "Sc (21), Li (3), rozpady",
-    "txt": "Nilson objevil skandium (Sc, 21); Cockcroft rozštěpil jádro v urychlovači; Fajans formuloval posunovací zákon radioaktivních rozpadů.",
-    "kdo_en": "* L.F. Nilson (1840) & * J. Cockcroft (1897) & * K. Fajans (1887)",
-    "txt_en": "Nilson discovered scandium (Sc, 21); Cockcroft split the core in an accelerator; Fajans formulated the displacement law of radioactive decays.",
-    "elementNumber": 21
+    "prvek": "Sc (21)",
+    "txt": "Lars Fredrik Nilson se narodil v roce 1840. Při výzkumu vzácných zemin objevil skandium. Na stejný den připadají narozeniny Johna Cockcrofta (1897), který zkoumal přeměny jader, a Kasimira Fajanse (1887), který zkoumal radioaktivní přeměny.",
+    "kdo_en": "Birth of Lars Fredrik Nilson",
+    "txt_en": "Lars Fredrik Nilson was born in 1840. He discovered scandium while studying rare earths. John Cockcroft, who investigated nuclear transmutation, and Kasimir Fajans, who studied radioactive decay, were born on the same date in 1897 and 1887 respectively.",
+    "elementNumber": 21,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#27",
+      "https://periodic-table.rsc.org/element/21/scandium"
+    ]
   },
   "05-28": {
     "day": 28,
     "month": 5,
-    "kat": "Chemik / Chemie",
-    "kdo": "* A. O. C. Nier (1911)",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Alfreda Niera",
     "rok": "1911",
-    "prvek": "²³⁵U izotopy",
-    "txt": "Jako první hmotnostní spektrometrií izoloval uran-235, jenž posloužil k důkazu, že štěpení podléhá právě ²³⁵U a nikoli ²³⁸U166.",
-    "kdo_en": "* A.O.C. Nier (1911)",
-    "txt_en": "As the first mass spectrometry, he isolated uranium-235, which served to prove that it is ²³⁵U and not ²³⁸U166 that undergoes fission.",
+    "prvek": "U (92)",
+    "txt": "Alfred Nier se narodil v roce 1911. Vyvíjel hmotnostní spektrometry a pomocí nich zkoumal izotopy uranu.",
+    "kdo_en": "Birth of Alfred Nier",
+    "txt_en": "Alfred Nier was born in 1911. He developed mass spectrometers and used them to study uranium isotopes.",
     "elementNumber": 92,
-    "elementNote": {
-      "cs": "Hmotnostní spektrometrie umožňuje rozlišit izotopy uranu podle hmotnosti jejich iontů.",
-      "en": "Mass spectrometry can distinguish uranium isotopes by the masses of their ions."
-    }
+    "sources": [
+      "https://ahf.nuclearmuseum.org/ahf/profile/alfred-nier/",
+      "https://www.asms.org/docs/oral-histories/nier---complete.pdf"
+    ]
   },
   "05-29": {
     "day": 29,
     "month": 5,
     "kat": "Chemik / Chemie",
-    "kdo": "* P. Higgs (1929) & * A. Bussy (1794)",
-    "rok": "1929",
-    "prvek": "Higgsův boson (H⁰), Mg",
-    "txt": "Higgs navrhl mechanismus vzniku hmotnosti elementárních částic; Bussy izoloval soudržný kovový hořčík (r. 1919 též potvrzení světla)2. ohybu",
-    "kdo_en": "* P. Higgs (1929) & * A. Bussy (1794)",
-    "txt_en": "Higgs proposed a mechanism for the origin of the mass of elementary particles; Bussy isolated the cohesive metal magnesium (in 1919 also confirmation of light)2. bend",
+    "kdo": "Narození Antoina Bussyho",
+    "rok": "1794",
+    "prvek": "Mg (12)",
+    "txt": "Antoine Bussy se narodil v roce 1794. Při výzkumu sloučenin hořčíku připravil hořčík v kovové podobě.",
+    "kdo_en": "Birth of Antoine Bussy",
+    "txt_en": "Antoine Bussy was born in 1794. While studying magnesium compounds, he obtained magnesium in its metallic form.",
     "elementNumber": 12,
-    "elementNote": {
-      "cs": "Antoine Bussy se zabýval přípravou kovového hořčíku.",
-      "en": "Antoine Bussy worked on the preparation of metallic magnesium."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/May.html#29"
+    ]
   },
   "05-30": {
     "day": 30,
     "month": 5,
     "kat": "Objev prvku",
-    "kdo": "Objev kryptonu (1898) & pojmenování Fl a Lv (IUPAC, 2012)",
-    "rok": "1898",
-    "prvek": "Kr (36), Fl, Lv, kvarky",
-    "txt": "Ramsay a Travers oddělili krypton z kapalného vzduchu; IUPAC schválil flerovium a livermorium; * G. Zweig (1937, kvarkový model)172.",
-    "kdo_en": "Discovery of krypton (1898) & naming of Fl and Lv (IUPAC, 2012)",
-    "txt_en": "Ramsay and Travers separated krypton from liquid air; IUPAC approved flerovium and livermorium; * G. Zweig (1937, quark model)172.",
-    "elementNumber": 36
+    "kdo": "Jména flerovium a livermorium",
+    "rok": "2012",
+    "prvek": "Fl (114)",
+    "txt": "Dne 30. května 2012 IUPAC zveřejnila jména flerovium (Fl, prvek 114) a livermorium (Lv, prvek 116). Flerovium připomíná Flerovovu laboratoř jaderných reakcí v Dubně.",
+    "kdo_en": "Naming of flerovium and livermorium",
+    "txt_en": "On 30 May 2012, IUPAC announced the names flerovium (Fl, element 114) and livermorium (Lv, element 116). Flerovium honours the Flerov Laboratory of Nuclear Reactions in Dubna.",
+    "elementNumber": 114,
+    "sources": [
+      "https://publications.iupac.org/ci/2012/3404/iw1_periodic_table.html",
+      "https://doi.org/10.1351/PAC-REC-11-12-03"
+    ]
   },
   "05-31": {
     "day": 31,
     "month": 5,
-    "kat": "Chemik / Chemie",
-    "kdo": "* C.-S. Wu (1912) & spektrální detekce kryptonu Událost / Osobnost (Rok)",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Wu Ťien-siung",
     "rok": "1912",
-    "prvek": "⁶⁰Co (27), Kr (36) Prvek / Částice",
-    "txt": "Experimentální fyzička, jejíž pokus s ⁶⁰Co prokázal narušení parity; Ramsay a Travers změřili spektrum kryptonu. Zajímavost a souvislosti",
-    "kdo_en": "* C.-S. Wu (1912) & spectral detection of krypton Event / Personality (Year)",
-    "txt_en": "An experimental physicist whose experiment with ⁶⁰Co demonstrated a parity violation; Ramsay and Travers measured the spectrum of krypton. Interestingness and connections",
-    "elementNumber": 27
+    "prvek": "Co (27)",
+    "txt": "Wu Ťien-siung se narodila v roce 1912. Pomocí rozpadu kobaltu-60 ukázala, že se při slabé interakci nemusí děj a jeho zrcadlový obraz chovat stejně. V roce 1898 zaznamenali ve stejný den William Ramsay a Morris Travers krypton.",
+    "kdo_en": "Birth of Chien-Shiung Wu",
+    "txt_en": "Chien-Shiung Wu was born in 1912. Using the decay of cobalt-60, she showed that weak interactions can distinguish a process from its mirror image. On the same date in 1898, William Ramsay and Morris Travers detected krypton.",
+    "elementNumber": 27,
+    "sources": [
+      "https://home.nps.gov/people/dr-chien-shiung-wu-the-first-lady-of-physics.htm",
+      "https://webserver.lemoyne.edu/giunta/May.html#31"
+    ]
   },
   "06-01": {
     "day": 1,
     "month": 6,
-    "kat": "Částicová fyzika",
-    "kdo": "Oznámení bosonu Z⁰ (1983) & zařazení Fl, Lv do PSP (2011)",
-    "rok": "1983",
-    "prvek": "Boson Z⁰, Fl (114), Lv (116)",
-    "txt": "CERN oznámil neutrální nosič síly; slabé IUPAC přidal prvky 114 a 116 PSP; do narození S. Carnota (1796, termodynamik a)177.",
-    "kdo_en": "Announcement of Z⁰ boson (1983) & inclusion of Fl, Lv in PSP (2011)",
-    "txt_en": "CERN announced a neutral force carrier; weak IUPAC added elements 114 and 116 PSP; to the birth of S. Carnot (1796, thermodynamics and)177.",
-    "elementNumber": 114
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Williama Knowlese",
+    "rok": "1917",
+    "prvek": "H (1)",
+    "txt": "William Knowles se narodil v roce 1917. Vyvinul katalytickou hydrogenaci, při níž se vodík přidává tak, aby převládla jedna ze dvou zrcadlových forem produktu.",
+    "kdo_en": "Birth of William Knowles",
+    "txt_en": "William Knowles was born in 1917. He developed catalytic hydrogenation in which hydrogen is added so that one of two mirror-image forms of the product predominates.",
+    "elementNumber": 1,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#1",
+      "https://www.nobelprize.org/prizes/chemistry/2001/knowles/facts/"
+    ]
   },
   "06-02": {
     "day": 2,
     "month": 6,
     "kat": "Chemik / Chemie",
-    "kdo": "* N. G. Sefström (1787) & * C. Patterson (1922)",
+    "kdo": "Narození Nilse Sefströma",
     "rok": "1787",
-    "prvek": "V (23), Pb (82)",
-    "txt": "Sefström znovuobjevil vanad; Patterson pomocí stabilních izotopů určil stáří Země a zkoumal olovo v životním prostředí.",
-    "kdo_en": "* N.G. Sefström (1787) & * C. Patterson (1922)",
-    "txt_en": "Sefström rediscovered vanadium; Patterson used stable isotopes to determine the age of the Earth and investigated lead in the environment.",
-    "elementNumber": 23
+    "prvek": "V (23)",
+    "txt": "Nils Gabriel Sefström se narodil v roce 1787. Znovu objevil vanad při práci se švédskou železnou rudou. Ve stejný den roku 1922 se narodil Clair Patterson, který pomocí izotopů olova určoval stáří Země.",
+    "kdo_en": "Birth of Nils Sefström",
+    "txt_en": "Nils Gabriel Sefström was born in 1787. He rediscovered vanadium while studying Swedish iron ore. Clair Patterson, who used lead isotopes to determine Earth’s age, was born on the same date in 1922.",
+    "elementNumber": 23,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#2"
+    ]
   },
   "06-03": {
     "day": 3,
     "month": 6,
-    "kat": "Částicová fyzika",
-    "kdo": "Rutherfordova předpověď neutronu (Bakerian Lecture, 1920)",
-    "rok": "",
-    "prvek": "Neutron (n⁰)",
-    "txt": "Ernest Rutherford v Královské společnosti nastínil možnou existenci neutrální jaderné částice o hmotnosti blízké protonu.",
-    "kdo_en": "Rutherford's Neutron Prediction (Bakerian Lecture, 1920)",
-    "txt_en": "Ernest Rutherford at the Royal Society outlined the possible existence of a neutral nuclear particle with a mass close to that of a proton.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Pro porovnání jader: běžný vodík má v jádře jediný proton, zatímco deuterium má navíc jeden neutron.",
-      "en": "For comparison, ordinary hydrogen has just one proton in its nucleus, while deuterium has one additional neutron."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Syntéza chlorofylu",
+    "rok": "1960",
+    "prvek": "Mg (12)",
+    "txt": "V roce 1960 oznámil tým Roberta Woodwarda syntézu chlorofylu. Uprostřed molekuly tohoto zeleného barviva je ion hořčíku.",
+    "kdo_en": "Synthesis of chlorophyll",
+    "txt_en": "In 1960, Robert Woodward’s team reported the synthesis of chlorophyll. An ion of magnesium sits at the centre of this green pigment molecule.",
+    "elementNumber": 12,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#3"
+    ]
   },
   "06-04": {
     "day": 4,
     "month": 6,
     "kat": "Chemik / Chemie",
-    "kdo": "* J.-A. Chaptal (1756) & * H. O. Wieland (1877)",
+    "kdo": "Narození Jeana-Antoina Chaptala",
     "rok": "1756",
-    "prvek": "N (7), organická chemie",
-    "txt": "Chaptal zavedl název dusíku (nitrogen)177; Wieland získal Nobelovu cenu za chemii (1927) za výzkum žlučových kyselin.",
-    "kdo_en": "* J.-A. Chaptal (1756) & * H. O. Wieland (1877)",
-    "txt_en": "Chaptal introduced the name nitrogen (nitrogen)177; Wieland won the Nobel Prize in Chemistry (1927) for his research on bile acids.",
-    "elementNumber": 7
+    "prvek": "N (7)",
+    "txt": "Jean-Antoine Chaptal se narodil v roce 1756. Navrhl francouzské označení nitrogène pro prvek, který česky nazýváme dusík.",
+    "kdo_en": "Birth of Jean-Antoine Chaptal",
+    "txt_en": "Jean-Antoine Chaptal was born in 1756. He proposed the name nitrogène for the element known in English as nitrogen.",
+    "elementNumber": 7,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#4"
+    ]
   },
   "06-05": {
     "day": 5,
     "month": 6,
     "kat": "Fyzik / Fyzika",
-    "kdo": "První BEC (1995) & oscilace neutrin (1998) & * J. Gadolin (1760)",
+    "kdo": "Boseho–Einsteinův kondenzát z rubidia",
     "rok": "1995",
-    "prvek": "Rb (37), ν, Y (39), Gd (64)",
-    "txt": "V JILA ochladili 2 000 atomů rubidia na 50 nK do 5. skupenství hmoty; Super-Kamiok ande oznámil oscilace neutrin; Gadolin objevil yttrium.",
-    "kdo_en": "First BEC (1995) & neutrino oscillations (1998) & * J. Gadolin (1760)",
-    "txt_en": "At JILA, they cooled 2,000 rubidium atoms to 50 nK into the 5th state of matter; Super-Kamiok ande announced neutrino oscillations; Gadolin discovered yttrium.",
-    "elementNumber": 37
+    "prvek": "Rb (37)",
+    "txt": "V roce 1995 ochladil tým Erica Cornella a Carla Wiemana plyn z atomů rubidia natolik, že se vytvořil Boseho–Einsteinův kondenzát. Ve stejný den roku 1760 se narodil Johan Gadolin, průkopník výzkumu vzácných zemin.",
+    "kdo_en": "A Bose–Einstein condensate of rubidium",
+    "txt_en": "In 1995, Eric Cornell and Carl Wieman’s team cooled a gas of rubidium atoms sufficiently to form a Bose–Einstein condensate. Johan Gadolin, a pioneer of rare-earth research, was born on the same date in 1760.",
+    "elementNumber": 37,
+    "sources": [
+      "https://www.nist.gov/nist-and-nobel/eric-cornell/nobel-moment-eric-cornell",
+      "https://webserver.lemoyne.edu/giunta/June.html#5"
+    ]
   },
   "06-06": {
     "day": 6,
     "month": 6,
     "kat": "Chemik / Chemie",
-    "kdo": "* R. Smalley (1943) & * K. F. Braun (1850)",
+    "kdo": "Narození Richarda Smalleyho",
     "rok": "1943",
-    "prvek": "C₆₀ (6), katodová trubice",
-    "txt": "Smalley spoluobjevil uhlíkové fullereny C₆₀; Braun vynalezl katodovou trubici (osciloskop)2.",
-    "kdo_en": "* R. Smalley (1943) & * K. F. Braun (1850)",
-    "txt_en": "Smalley co-discovered C₆₀ carbon fullerenes; Braun invented the cathode ray tube (oscilloscope)2.",
-    "elementNumber": 6
+    "prvek": "C (6)",
+    "txt": "Richard Smalley se narodil v roce 1943. Podílel se na objevu fullerenů, mezi něž patří molekula C₆₀ složená ze šedesáti atomů uhlíku.",
+    "kdo_en": "Birth of Richard Smalley",
+    "txt_en": "Richard Smalley was born in 1943. He helped discover fullerenes, which include C₆₀, a molecule made of sixty carbon atoms.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#6",
+      "https://www.nobelprize.org/prizes/chemistry/1996/smalley/facts/"
+    ]
   },
   "06-07": {
     "day": 7,
@@ -2479,265 +2543,291 @@
     "day": 8,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu neptunia (1940) & * K. G. Wilson (1936)",
+    "kdo": "Oznámení objevu neptunia",
     "rok": "1940",
-    "prvek": "Np (93), renormalizace",
-    "txt": "E. McMillan a P. Abelson oznámili první umělý transuranový prvek; Wilson rozvinul renormalizační grupu pro fázové přechody a QCD.",
-    "kdo_en": "Announcement of the Discovery of Neptunium (1940) & * K. G. Wilson (1936)",
-    "txt_en": "E. McMillan and P. Abelson reported the first artificial transuranic element; Wilson developed the renormalization group for phase transitions and QCD.",
-    "elementNumber": 93
+    "prvek": "Np (93)",
+    "txt": "V roce 1940 oznámili Edwin McMillan a Philip Abelson objev prvku 93. Článek o prvku, později nazvaném neptunium, vyšel 15. června téhož roku.",
+    "kdo_en": "Discovery of neptunium announced",
+    "txt_en": "In 1940, Edwin McMillan and Philip Abelson announced the discovery of element 93. Their paper on the element, later named neptunium, appeared on 15 June that year.",
+    "elementNumber": 93,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#8",
+      "https://doi.org/10.1103/PhysRev.57.1185.2"
+    ]
   },
   "06-09": {
     "day": 9,
     "month": 6,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "Publikace Einsteinova článku o fotojevu (1905) & Bohrův dopis OSN (1950)",
-    "rok": "1905",
-    "prvek": "Fotony (kvanta světla)",
-    "txt": "V Annalen der Physik vyšla práce o kvantech světla; N. Bohr zaslal otevřený dopis OSN (také * G. Tammann 1861, slitiny kovů)188.",
-    "kdo_en": "Publication of Einstein's paper on the photo effect (1905) & Bohr's letter to the UN (1950)",
-    "txt_en": "In the Annalen der Physik, a paper appeared on the quanta of light; N. Bohr sent an open letter to the UN (also * G. Tammann 1861, metal alloys)188.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Spektrální čáry vodíku odpovídají fotonům s přesně určenými energiemi.",
-      "en": "Hydrogen spectral lines correspond to photons with specific energies."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Hermanna von Fehlinga",
+    "rok": "1812",
+    "prvek": "Cu (29)",
+    "txt": "Hermann von Fehling se narodil v roce 1812. Jeho zkouška na redukující cukry využívá sloučeninu mědi. Při kladné zkoušce vzniká červená sraženina oxidu měďného.",
+    "kdo_en": "Birth of Hermann von Fehling",
+    "txt_en": "Hermann von Fehling was born in 1812. His test for reducing sugars uses a copper compound. A positive result produces a red precipitate of copper(I) oxide.",
+    "elementNumber": 29,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#9"
+    ]
   },
   "06-10": {
     "day": 10,
     "month": 6,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* P. Duhem (1861)",
-    "rok": "1861",
-    "prvek": "Termodynamik a, magnetismus",
-    "txt": "Francouzský fyzik a filozof vědy; rozvinul termodynamik u, hydrodynamik u a výzkum magnetismu.",
-    "kdo_en": "* P. Duhem (1861)",
-    "txt_en": "French physicist and philosopher of science; developed thermodynamics u, hydrodynamics u and magnetism research.",
-    "elementNumber": 26,
-    "elementNote": {
-      "cs": "Železo umožňuje studovat jak uspořádání atomů v krystalu, tak magnetické vlastnosti látky.",
-      "en": "Iron can be used to study both the arrangement of atoms in a crystal and the magnetic properties of a material."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Ferdinanda Tiemanna",
+    "rok": "1848",
+    "prvek": "C (6)",
+    "txt": "Ferdinand Tiemann se narodil v roce 1848. Podílel se na vývoji syntézy vanilinu, organické sloučeniny uhlíku, která dává vanilce charakteristickou vůni.",
+    "kdo_en": "Birth of Ferdinand Tiemann",
+    "txt_en": "Ferdinand Tiemann was born in 1848. He helped develop a synthesis of vanillin, the organic carbon compound responsible for vanilla’s characteristic scent.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#10"
+    ]
   },
   "06-11": {
     "day": 11,
     "month": 6,
     "kat": "Chemik / Chemie",
-    "kdo": "* C. von Linde (1842)",
+    "kdo": "Narození Carla von Lindeho",
     "rok": "1842",
-    "prvek": "O₂ (8), N₂ (7)",
-    "txt": "Průkopník techniky zkapalňování vzduchu a separace kyslíku a dusíku.",
-    "kdo_en": "* C. von Linde (1842)",
-    "txt_en": "Pioneer of air liquefaction technology and oxygen and nitrogen separation.",
-    "elementNumber": 8
+    "prvek": "O (8)",
+    "txt": "Carl von Linde se narodil v roce 1842. Vyvinul zařízení pro zkapalňování vzduchu. Z kapalného vzduchu lze oddělit kyslík a dusík díky jejich odlišným teplotám varu.",
+    "kdo_en": "Birth of Carl von Linde",
+    "txt_en": "Carl von Linde was born in 1842. He developed equipment for liquefying air. Oxygen and nitrogen can be separated from liquid air because they boil at different temperatures.",
+    "elementNumber": 8,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#11"
+    ]
   },
   "06-12": {
     "day": 12,
     "month": 6,
-    "kat": "Objev prvku",
-    "kdo": "Objev neonu (W. Ramsay, M. Travers, 1898)",
-    "rok": "",
-    "prvek": "Ne (10)",
-    "txt": "Při spektroskopii zkapalněného vzduchu zazářilo červené spektrum nového vzácného plynu.",
-    "kdo_en": "The Discovery of Neon (W. Ramsay, M. Travers, 1898)",
-    "txt_en": "In the spectroscopy of liquefied air, the red spectrum of the new rare gas shone.",
-    "elementNumber": 10
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Philippa-Augusta Guyeho",
+    "rok": "1862",
+    "prvek": "N (7)",
+    "txt": "Philippe-Auguste Guye se narodil v roce 1862. Zpřesňoval měření atomových hmotností a zkoumal elektrochemické získávání kyseliny dusičné, sloučeniny dusíku.",
+    "kdo_en": "Birth of Philippe-Auguste Guye",
+    "txt_en": "Philippe-Auguste Guye was born in 1862. He improved measurements of atomic weights and studied the electrochemical production of nitric acid, a nitrogen compound.",
+    "elementNumber": 7,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#12"
+    ]
   },
   "06-13": {
     "day": 13,
     "month": 6,
-    "kat": "Chemik / Chemie",
-    "kdo": "* J. C. Maxwell (1831) & * L. W. Alvarez (1911)",
-    "rok": "1831",
-    "prvek": "Elektromagneti smus, hadrony",
-    "txt": "Maxwell sjednotil elektromagneti cké pole v Maxwellových rovnicích; Alvarez v bublinové komoře objevil řadu krátce žijících rezonančních částic.",
-    "kdo_en": "* J.C. Maxwell (1831) & * L.W. Alvarez (1911)",
-    "txt_en": "Maxwell unified the electromagnetic field in Maxwell's equations; Alvarez discovered a series of short-lived resonant particles in the bubble chamber.",
-    "elementNumber": 26,
-    "elementNote": {
-      "cs": "Železo umožňuje studovat jak uspořádání atomů v krystalu, tak magnetické vlastnosti látky.",
-      "en": "Iron can be used to study both the arrangement of atoms in a crystal and the magnetic properties of a material."
-    }
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Luise Alvareze",
+    "rok": "1911",
+    "prvek": "Ir (77)",
+    "txt": "Luis Alvarez se narodil v roce 1911. S kolegy zkoumal geologickou vrstvu s nezvykle vysokým obsahem iridia. Výsledek přispěl k vysvětlení hromadného vymírání na konci křídy dopadem planetky.",
+    "kdo_en": "Birth of Luis Alvarez",
+    "txt_en": "Luis Alvarez was born in 1911. He and colleagues studied a geological layer unusually rich in iridium. The finding helped explain the mass extinction at the end of the Cretaceous as the result of an asteroid impact.",
+    "elementNumber": 77,
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1968/alvarez/facts/",
+      "https://doi.org/10.1126/science.208.4448.1095"
+    ]
   },
   "06-14": {
     "day": 14,
     "month": 6,
-    "kat": "Částicová fyzika",
-    "kdo": "Telegram o detekci neutrina (1956) & * Ch.-A. de Coulomb (1736)",
-    "rok": "1956",
-    "prvek": "Antineutrino (ν̄ₑ), náboj",
-    "txt": "F. Reines a C. Cowan oznámili W. Paulimuúspěšnou detekci antineutrina u reaktoru Savannah River; Coulomb formuloval zákon elektrostatické síly.",
-    "kdo_en": "Neutrino Detection Telegram (1956) & * Ch.-A. de Coulomb (1736)",
-    "txt_en": "F. Reines and C. Cowan reported to W. Pauli the successful antineutrino detection at the Savannah River reactor; Coulomb formulated the law of electrostatic force.",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Charlese-Augustina de Coulomba",
+    "rok": "1736",
+    "prvek": "H (1)",
+    "txt": "Charles-Augustin de Coulomb se narodil v roce 1736. Jeho zákon popisuje například elektrickou přitažlivost mezi protonem a elektronem v atomu vodíku.",
+    "kdo_en": "Birth of Charles-Augustin de Coulomb",
+    "txt_en": "Charles-Augustin de Coulomb was born in 1736. His law describes, for example, the electric attraction between the proton and the electron in a hydrogen atom.",
     "elementNumber": 1,
-    "elementNote": {
-      "cs": "Vodík je součástí vody používané v neutrinových detektorech. Těžká voda obsahuje jeho izotop deuterium.",
-      "en": "Hydrogen is part of the water used in neutrino detectors. Heavy water contains its isotope deuterium."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#14"
+    ]
   },
   "06-15": {
     "day": 15,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "Rozdělení didymu na Pr a Nd (1885) & * A. Aspect (1947)",
+    "kdo": "Rozdělení didymu",
     "rok": "1885",
-    "prvek": "Pr (59), Nd (60), provázání",
-    "txt": "C. Auer von Welsbach oznámil rozdělení didymu na dva nové lanthanoidy; Aspect získal Nobelovu cenu (2022) za výzkum kvantového provázání.",
-    "kdo_en": "Division of didymium into Pr and Nd (1885) & * A. Aspect (1947)",
-    "txt_en": "C. Auer von Welsbach reported the splitting of didymium into two new lanthanides; Aspect won the Nobel Prize (2022) for research on quantum entanglement.",
-    "elementNumber": 59
+    "prvek": "Pr (59)",
+    "txt": "V roce 1885 oznámil Carl Auer von Welsbach, že látka zvaná didym obsahuje dva různé prvky. Dnes je známe jako praseodym a neodym.",
+    "kdo_en": "Separation of didymium",
+    "txt_en": "In 1885, Carl Auer von Welsbach announced that the material known as didymium contained two different elements. They are now called praseodymium and neodymium.",
+    "elementNumber": 59,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#15"
+    ]
   },
   "06-16": {
     "day": 16,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "Oznámení izolace kovového vanadu (1869) & * G. Wittig (1897)",
+    "kdo": "Oznámení izolace kovového vanadu",
     "rok": "1869",
-    "prvek": "V (23), P (15)",
-    "txt": "H. E. Roscoe oznámil izolaci kovového vanadu; Wittig získal Nobelovu cenu (1979) za organofosforo syntézy. vé",
-    "kdo_en": "Announcement of the isolation of metallic vanadium (1869) & * G. Wittig (1897)",
-    "txt_en": "H. E. Roscoe reported the isolation of metallic vanadium; Wittig won the Nobel Prize (1979) for organophosphorus synthesis. ve",
-    "elementNumber": 23
+    "prvek": "V (23)",
+    "txt": "V roce 1869 oznámil Henry Enfield Roscoe izolaci kovového vanadu. V tento den se roku 1897 narodil také Georg Wittig, který vyvinul metody organické syntézy využívající sloučeniny fosforu.",
+    "kdo_en": "Isolation of vanadium metal announced",
+    "txt_en": "In 1869, Henry Enfield Roscoe announced the isolation of vanadium metal. Georg Wittig, who developed organic synthesis methods using phosphorus compounds, was also born on this date in 1897.",
+    "elementNumber": 23,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#16"
+    ]
   },
   "06-17": {
     "day": 17,
     "month": 6,
     "kat": "Chemik / Chemie",
-    "kdo": "* W. Crookes (1832)",
+    "kdo": "Narození Williama Crookese",
     "rok": "1832",
-    "prvek": "Tl (81), katodové paprsky",
-    "txt": "Objevitel thallia a vynálezce Crookesovy trubice, klíčové pro výzkum katodových paprsků.",
-    "kdo_en": "* W. Crookes (1832)",
-    "txt_en": "Discoverer of thallium and inventor of the Crookes tube, key to cathode ray research.",
-    "elementNumber": 81
+    "prvek": "Tl (81)",
+    "txt": "William Crookes se narodil v roce 1832. Thallium identifikoval podle výrazné zelené čáry v jeho spektru.",
+    "kdo_en": "Birth of William Crookes",
+    "txt_en": "William Crookes was born in 1832. He identified thallium from a distinctive green line in its spectrum.",
+    "elementNumber": 81,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#17",
+      "https://periodic-table.rsc.org/element/81/thallium"
+    ]
   },
   "06-18": {
     "day": 18,
     "month": 6,
     "kat": "Částicová fyzika",
-    "kdo": "Vyřešení záhady slunečních neutrin (SNO, 2001) & * D. Herschbach (1932)",
-    "rok": "1932",
-    "prvek": "Sluneční neutrina, D₂O",
-    "txt": "Detektor SNO v těžké vodě prokázal přeměny slunečních neutrin; Herschbach zkoumal dynamiku elementárních reakcí (také * J. 1918)177. Karle",
-    "kdo_en": "Solving the Solar Neutrino Mystery (SNO, 2001) & * D. Herschbach (1932)",
-    "txt_en": "The heavy water SNO detector demonstrated solar neutrino transformations; Herschbach investigated the dynamics of elementary reactions (also * J. 1918)177. Karl",
+    "kdo": "První výsledky observatoře SNO",
+    "rok": "2001",
+    "prvek": "H (1)",
+    "txt": "Dne 18. června 2001 oznámila Sudburská neutrinová observatoř výsledky, které pomohly vysvětlit nedostatek detekovaných slunečních neutrin. Detektor využíval těžkou vodu obsahující deuterium, izotop vodíku.",
+    "kdo_en": "First results from the SNO observatory",
+    "txt_en": "On 18 June 2001, the Sudbury Neutrino Observatory announced results that helped explain why earlier experiments detected too few solar neutrinos. Its detector used heavy water containing deuterium, an isotope of hydrogen.",
     "elementNumber": 1,
-    "elementNote": {
-      "cs": "Vodík je součástí vody používané v neutrinových detektorech. Těžká voda obsahuje jeho izotop deuterium.",
-      "en": "Hydrogen is part of the water used in neutrino detectors. Heavy water contains its isotope deuterium."
-    }
+    "sources": [
+      "https://sno.phy.queensu.ca/first_results/"
+    ]
   },
   "06-19": {
     "day": 19,
     "month": 6,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* A. Bohr (1922) & * P. Flory (1910)",
-    "rok": "1922",
-    "prvek": "Atomové jádro, polymery",
-    "txt": "Aage Bohr spoluvytvořil kolektivní model atomového jádra (Nobelova 1975)2; cena Flory rozvinul fyzikální chemii makromolekul 77.",
-    "kdo_en": "* A. Bohr (1922) & * P. Flory (1910)",
-    "txt_en": "Aage Bohr co-created the collective model of the atomic nucleus (Nobelova 1975)2; Flory prize developed the physical chemistry of macromolecules 77.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Pro porovnání jader: běžný vodík má v jádře jediný proton, zatímco deuterium má navíc jeden neutron.",
-      "en": "For comparison, ordinary hydrogen has just one proton in its nucleus, while deuterium has one additional neutron."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Paula Floryho",
+    "rok": "1910",
+    "prvek": "C (6)",
+    "txt": "Paul Flory se narodil v roce 1910. Zabýval se stavbou a chováním polymerů. V mnoha z nich tvoří kostru dlouhého řetězce atomy uhlíku.",
+    "kdo_en": "Birth of Paul Flory",
+    "txt_en": "Paul Flory was born in 1910. He studied the structure and behaviour of polymers. In many polymers, carbon atoms form the backbone of a long chain.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#19",
+      "https://www.nobelprize.org/prizes/chemistry/1974/flory/facts/"
+    ]
   },
   "06-20": {
     "day": 20,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "První izolace sloučeniny neptunia (Chicago, 1944)",
-    "rok": "",
+    "kdo": "Izolace sloučeniny neptunia",
+    "rok": "1944",
     "prvek": "Np (93)",
-    "txt": "L. B. Magnusson a T. J. LaChapelle izolovali první mikroskopické množství sloučeniny 93177. prvku",
-    "kdo_en": "First isolation of a neptunium compound (Chicago, 1944)",
-    "txt_en": "L.B. Magnusson and T.J. LaChapelle isolated the first microscopic amount of a compound of the 93177th element",
-    "elementNumber": 93
+    "txt": "V roce 1944 izolovali Louis Magnusson a Thomas LaChapelle mikroskopické množství sloučeniny neptunia v metalurgické laboratoři v Chicagu.",
+    "kdo_en": "Isolation of a neptunium compound",
+    "txt_en": "In 1944, Louis Magnusson and Thomas LaChapelle isolated a microscopic amount of a neptunium compound at the Metallurgical Laboratory in Chicago.",
+    "elementNumber": 93,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#20"
+    ]
   },
   "06-21": {
     "day": 21,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "Oznámení osmia a iridia (1804) & izolace boru (1808)",
-    "rok": "1804",
-    "prvek": "Os (76), Ir (77), B (5)",
-    "txt": "S. Tennant v dopise Royal Society popsal osmium a iridium; Gay-Lussac a Thénard oznámili izolaci boru.",
-    "kdo_en": "Notice of osmium and iridium (1804) & isolation of boron (1808)",
-    "txt_en": "S. Tennant, in a letter to the Royal Society, described osmium and iridium; Gay-Lussac and Thénard reported the isolation of boron.",
-    "elementNumber": 76
+    "kdo": "Oznámení izolace boru",
+    "rok": "1808",
+    "prvek": "B (5)",
+    "txt": "V roce 1808 oznámili Joseph Louis Gay-Lussac a Louis Jacques Thénard izolaci boru. Bor je prvek s protonovým číslem 5.",
+    "kdo_en": "Isolation of boron announced",
+    "txt_en": "In 1808, Joseph Louis Gay-Lussac and Louis Jacques Thénard announced the isolation of boron. Boron has atomic number 5.",
+    "elementNumber": 5,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#21"
+    ]
   },
   "06-22": {
     "day": 22,
     "month": 6,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* J. M. Kosterlitz (1943) & * G. Mourou (1944) & * A. Yonathová (1939)",
-    "rok": "1943",
-    "prvek": "Fyzika, krystalografie",
-    "txt": "Kosterlitz (Nobelova cena za fyziku 2016)196, Mourou (Nobelova cena za fyziku 2018)197 a Yonathová (rtg struktura ribozomu, Nobelova cena 2009)2.",
-    "kdo_en": "* J.M. Kosterlitz (1943) & * G. Mourou (1944) & * A. Yonathová (1939)",
-    "txt_en": "Kosterlitz (Nobel Prize for Physics 2016)196, Mourou (Nobel Prize for Physics 2018)197 and Yonath (X-ray structure of the ribosome, Nobel Prize 2009)2.",
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Ady Jonathové",
+    "rok": "1939",
+    "prvek": "P (15)",
+    "txt": "Ada Jonathová se narodila v roce 1939. Určovala prostorovou stavbu ribozomu. Ribozomální RNA obsahuje fosfor ve fosfátových skupinách.",
+    "kdo_en": "Birth of Ada Yonath",
+    "txt_en": "Ada Yonath was born in 1939. She helped determine the three-dimensional structure of the ribosome. Ribosomal RNA contains phosphorus in its phosphate groups.",
     "elementNumber": 15,
-    "elementNote": {
-      "cs": "Ada Yonathová studovala strukturu ribozomu. Jeho RNA obsahuje fosfor ve fosfátových skupinách.",
-      "en": "Ada Yonath studied the structure of the ribosome. Its RNA contains phosphorus in phosphate groups."
-    }
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/"
+    ]
   },
   "06-23": {
     "day": 23,
     "month": 6,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* J. Hamilton Hallová (1915) & * M. Rees (1942)",
-    "rok": "1915",
-    "prvek": "Jaderný reaktor, kosmos",
-    "txt": "Jaderná fyzička dohlížející na stavbu a spuštění jaderného reaktoru Clementine (kritický 1946)199; Rees je přední astrofyzik a kosmolog.",
-    "kdo_en": "* J. Hamilton Hall (1915) & * M. Rees (1942)",
-    "txt_en": "Nuclear physicist overseeing the construction and start-up of the Clementine nuclear reactor (critical 1946)199; Rees is a leading astrophysicist and cosmologist.",
-    "elementNumber": 92,
-    "elementNote": {
-      "cs": "Uran je příkladem prvku, jehož izotop ²³⁵U může podléhat jadernému štěpení.",
-      "en": "Uranium is an example of an element whose isotope ²³⁵U can undergo nuclear fission."
-    }
+    "kdo": "Narození Étienna-Louise Maluse",
+    "rok": "1775",
+    "prvek": "Ca (20)",
+    "txt": "Étienne-Louis Malus se narodil v roce 1775. Zkoumal polarizaci světla. Dvojlom lze pozorovat například v kalcitu, krystalické formě uhličitanu vápenatého.",
+    "kdo_en": "Birth of Étienne-Louis Malus",
+    "txt_en": "Étienne-Louis Malus was born in 1775. He studied the polarisation of light. Double refraction can be seen in calcite, a crystalline form of calcium carbonate.",
+    "elementNumber": 20,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#23"
+    ]
   },
   "06-24": {
     "day": 24,
     "month": 6,
-    "kat": "Chemik / Chemie",
-    "kdo": "* V. F. Hess (1883) & * M. Perl (1927) & * F. Hoyle (1915)",
-    "rok": "1883",
-    "prvek": "Kosmické záření, τ⁻, prvky",
-    "txt": "Hess objevil kosmické záření; Perl objevil lepton tau (3. generace částic)2; Hoyle objasnil hvězdnou syntézu prvků.",
-    "kdo_en": "* V. F. Hess (1883) & * M. Perl (1927) & * F. Hoyle (1915)",
-    "txt_en": "Hess discovered cosmic rays; Perl discovered the tau lepton (3rd generation particle)2; Hoyle elucidated the stellar synthesis of the elements.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Při přeměně vodíku na helium ve hvězdách se část hmotnosti projeví jako uvolněná energie.",
-      "en": "When stars convert hydrogen into helium, part of the mass is released as energy."
-    }
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Freda Hoylea",
+    "rok": "1915",
+    "prvek": "C (6)",
+    "txt": "Fred Hoyle se narodil v roce 1915. Vysvětloval vznik prvků ve hvězdách. Zabýval se mimo jiné tím, jak může splynutím jader helia vznikat uhlík.",
+    "kdo_en": "Birth of Fred Hoyle",
+    "txt_en": "Fred Hoyle was born in 1915. He studied how elements form in stars, including how helium nuclei can fuse to produce carbon.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#24"
+    ]
   },
   "06-25": {
     "day": 25,
     "month": 6,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "Doktorát M. Curieové o radioaktivitě (1903) & * W. Nernst (1864)",
+    "kat": "Chemik / Chemie",
+    "kdo": "Doktorát Marie Curieové",
     "rok": "1903",
-    "prvek": "Po Ra (88), jádro",
-    "txt": "Marie Curieová obhájila v Paříži doktorskou práci o radioaktivitě; Nernst formuloval 3. zákon termodynamik y (také * J. H. D. Jensen 1907)2.",
-    "kdo_en": "Doctorate of M. Curie on radioactivity (1903) & * W. Nernst (1864)",
-    "txt_en": "Marie Curie defended her doctoral thesis on radioactivity in Paris; Nernst formulated the 3rd law of thermodynamics (also * J.H.D. Jensen 1907)2.",
-    "elementNumber": 88
+    "prvek": "Ra (88)",
+    "txt": "V roce 1903 představila Marie Curieová v Paříži svou doktorskou práci o radioaktivních látkách. Práce shrnula také výzkum radia.",
+    "kdo_en": "Marie Curie presents her doctoral thesis",
+    "txt_en": "In 1903, Marie Curie presented her doctoral thesis on radioactive substances in Paris. It included research on radium.",
+    "elementNumber": 88,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#25"
+    ]
   },
   "06-26": {
     "day": 26,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "První izolace fluoru (H. Moissan, 1886) & * Lord Kelvin (1824)",
-    "rok": "1824",
-    "prvek": "F (9), absolutní nula (K)",
-    "txt": "Moissan elektrolýzou KHF₂ v bezvodém HF izoloval vysoce reaktivní fluor; W. Thomson (Lord Kelvin) zavedl absolutní teplotní stupnici.",
-    "kdo_en": "First isolation of fluorine (H. Moissan, 1886) & * Lord Kelvin (1824)",
-    "txt_en": "Moissan isolated highly reactive fluorine by electrolysis of KHF₂ in anhydrous HF; W. Thomson (Lord Kelvin) introduced the absolute temperature scale.",
-    "elementNumber": 9
+    "kdo": "Izolace fluoru",
+    "rok": "1886",
+    "prvek": "F (9)",
+    "txt": "V roce 1886 získal Henri Moissan elementární fluor elektrolýzou. V plynném skupenství se skládá z dvouatomových molekul F₂.",
+    "kdo_en": "Isolation of fluorine",
+    "txt_en": "In 1886, Henri Moissan isolated elemental fluorine by electrolysis. Fluorine gas consists of two-atom molecules, F₂.",
+    "elementNumber": 9,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#26",
+      "https://www.nobelprize.org/prizes/chemistry/1906/moissan/facts/"
+    ]
   },
   "06-27": {
     "day": 27,
@@ -2761,318 +2851,341 @@
   "06-28": {
     "day": 28,
     "month": 6,
-    "kat": "Chemik / Chemie",
-    "kdo": "* M. Goeppertová- Mayerová & * K. von Klitzing (1943)",
-    "rok": "1943",
-    "prvek": "Magická čísla, Hallův jev",
-    "txt": "Spoluautorka jaderného slupkového modelu (magická čísla nukleonů, Nobelova cena 1963)2; Klitzing objevil kvantový jev. Hallův",
-    "kdo_en": "* M. Goeppertová-Mayerová & * K. von Klitzing (1943)",
-    "txt_en": "Co-author of the nuclear shell model (magic numbers of nucleons, Nobel Prize 1963)2; Klitzing discovered the quantum phenomenon. Hall's",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Marie Goeppertové-Mayerové",
+    "rok": "1906",
+    "prvek": "Pb (82)",
+    "txt": "Maria Goeppertová-Mayerová se narodila v roce 1906. Podílela se na formulaci slupkového modelu jádra. Olovo-208 má 82 protonů a 126 neutronů, což jsou v tomto modelu magická čísla.",
+    "kdo_en": "Birth of Maria Goeppert Mayer",
+    "txt_en": "Maria Goeppert Mayer was born in 1906. She helped formulate the nuclear shell model. Lead-208 has 82 protons and 126 neutrons, both magic numbers in this model.",
     "elementNumber": 82,
-    "elementNote": {
-      "cs": "Jádro olova-208 má 82 protonů a 126 neutronů. Obě hodnoty patří mezi jaderná magická čísla.",
-      "en": "The lead-208 nucleus has 82 protons and 126 neutrons. Both are nuclear magic numbers."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#28",
+      "https://www.nobelprize.org/prizes/physics/1963/mayer/facts/"
+    ]
   },
   "06-29": {
     "day": 29,
     "month": 6,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* G. E. Hale (1868)",
-    "rok": "1868",
-    "prvek": "Zeemanův jev ve Slunci",
-    "txt": "Astrofyzik a vynálezce spektroheliogr afu; objevil silná magnetická pole ve slunečních skvrnách pomocí Zeemanova jevu.",
-    "kdo_en": "* G. E. Hale (1868)",
-    "txt_en": "Astrophysicist and inventor of the spectroheliograph; discovered strong magnetic fields in sunspots using the Zeeman effect.",
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Petera Waageho",
+    "rok": "1833",
+    "prvek": "Na (11)",
+    "txt": "Peter Waage se narodil v roce 1833. S Catem Guldbergem formuloval zákon působení hmot. Příkladem rovnováhy je rozpouštění chloridu sodného v nasyceném roztoku, v němž se sůl současně rozpouští a krystalizuje.",
+    "kdo_en": "Birth of Peter Waage",
+    "txt_en": "Peter Waage was born in 1833. He formulated the law of mass action with Cato Guldberg. A saturated sodium chloride solution illustrates equilibrium: the salt dissolves and crystallises at the same time.",
     "elementNumber": 11,
-    "elementNote": {
-      "cs": "Žlutý dublet sodíku je známým příkladem spektrálních čar. V magnetickém poli se čáry dále štěpí.",
-      "en": "The yellow sodium doublet is a familiar pair of spectral lines. A magnetic field splits the lines further."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#29"
+    ]
   },
   "06-30": {
     "day": 30,
     "month": 6,
     "kat": "Objev prvku",
-    "kdo": "Davyho izolace 5 prvků (1808) & objev kvarku b (1977) Událost / Osobnost (Rok)",
+    "kdo": "Davyho oznámení izolace kovů alkalických zemin",
     "rok": "1808",
-    "prvek": "Ba, Ca, Sr, Mg, B, kvark b Prvek / Částice",
-    "txt": "H. Davy oznámil Royal Society izolaci Ba, Ca, Sr, Mg a B88; Fermilab oznámil mezon b)203; Υ (kvark r. 1927 článek Heitlera a Londona o H₂177. Zajímavost a souvislosti",
-    "kdo_en": "Davy's isolation of the 5 elements (1808) & discovery of the b quark (1977) Event / Personality (Year)",
-    "txt_en": "H. Davy reported the isolation of Ba, Ca, Sr, Mg and B88 to the Royal Society; Fermilab announced the b)203 meson; Υ (quark 1927 article by Heitler and London on H₂177. Interestingness and connections",
+    "prvek": "Ca (20)",
+    "txt": "V roce 1808 oznámil Humphry Davy izolaci několika kovů alkalických zemin. Mezi nimi byl vápník, který získal elektrochemickým postupem.",
+    "kdo_en": "Davy announces the isolation of alkaline-earth metals",
+    "txt_en": "In 1808, Humphry Davy announced the isolation of several alkaline-earth metals, including calcium, which he obtained by an electrochemical method.",
     "elementNumber": 20,
-    "elementNote": {
-      "cs": "Vápník patří ke kovům, které Humphry Davy izoloval v roce 1808.",
-      "en": "Calcium is one of the metals Humphry Davy isolated in 1808."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/June.html#30"
+    ]
   },
   "07-01": {
     "day": 1,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* F. J. Müller von Reichenstein (1740)",
+    "kdo": "Výročí Franze Josepha Müllera von Reichensteina",
     "rok": "1740",
-    "prvek": "Te",
-    "txt": "Roku 1782 objevil nový chemický prvek, později pojmenovaný tellur (Te, 52; část pramenů klade narození 1742)1. na 4. 10.",
-    "kdo_en": "* F.J. Müller von Reichenstein (1740)",
-    "txt_en": "In 1782, he discovered a new chemical element, later named tellurium (Te, 52; some sources place his birth in 1742)1. on 4.10.",
+    "prvek": "Te (52)",
+    "txt": "S 1. červencem 1740 bývá spojováno narození Franze Josepha Müllera von Reichensteina. Prameny uvádějí i jiné datum. Při rozboru sedmihradských rud rozpoznal látku, která později dostala jméno tellur.",
+    "kdo_en": "Anniversary of Franz Joseph Müller von Reichenstein",
+    "txt_en": "1 July 1740 is one date given for the birth of Franz Joseph Müller von Reichenstein. Sources differ. While analysing ores from Transylvania, he identified a substance later named tellurium.",
     "elementNumber": 52,
-    "elementNote": {
-      "cs": "Franz-Joseph Müller von Reichenstein objevil tellur.",
-      "en": "Franz-Joseph Müller von Reichenstein discovered tellurium."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#1"
+    ]
   },
   "07-02": {
     "day": 2,
     "month": 7,
-    "kat": "Chemik / Chemie",
-    "kdo": "* H. Brooksová (1876) & * H. Bethe (1906) & * W. H. Bragg (1862)",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Harriet Brooksové",
     "rok": "1876",
-    "prvek": "Rn (86), CNO cyklus, rtg",
-    "txt": "Brooksová zkoumala radon jako emanaci radia; Bethe popsal CNO hvězd; cyklus W. H. Bragg spoluzaložil rtg krystalografii 5.",
-    "kdo_en": "* H. Brooks (1876) & * H. Bethe (1906) & * W. H. Bragg (1862)",
-    "txt_en": "Brooks investigated radon as an emanation of radium; Bethe described the CNO of stars; cycle W.H. Bragg co-founded x-ray crystallography 5.",
-    "elementNumber": 86
+    "prvek": "Rn (86)",
+    "txt": "Harriet Brooksová se narodila v roce 1876. Studovala radioaktivní plyn vznikající z radia, který dnes známe jako radon. Ve stejný den se narodil William Henry Bragg (1862), průkopník rentgenové krystalografie.",
+    "kdo_en": "Birth of Harriet Brooks",
+    "txt_en": "Harriet Brooks was born in 1876. She studied the radioactive gas given off by radium, now known as radon. William Henry Bragg, a pioneer of X-ray crystallography, was born on the same date in 1862.",
+    "elementNumber": 86,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#2"
+    ]
   },
   "07-03": {
     "day": 3,
     "month": 7,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu bromu (A.-J. Balard, 1826)",
-    "rok": "",
+    "kdo": "Oznámení objevu bromu",
+    "rok": "1826",
     "prvek": "Br (35)",
-    "txt": "Balard představil Francouzské akademii věd izolaci kapalného halogenu bromu z řas. mořských",
-    "kdo_en": "Announcement of the discovery of bromine (A.-J. Balard, 1826)",
-    "txt_en": "Balard presented to the French Academy of Sciences the isolation of liquid bromine halogen from algae. marine",
-    "elementNumber": 35
+    "txt": "V roce 1826 oznámil Antoine-Jérôme Balard pařížské akademii věd objev bromu. Nový prvek získal ze solanky.",
+    "kdo_en": "Discovery of bromine announced",
+    "txt_en": "In 1826, Antoine-Jérôme Balard announced the discovery of bromine to the academy of sciences in Paris. He obtained the new element from brine.",
+    "elementNumber": 35,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#3",
+      "https://periodic-table.rsc.org/element/35/bromine"
+    ]
   },
   "07-04": {
     "day": 4,
     "month": 7,
-    "kat": "Objev prvku",
-    "kdo": "Oznámení objevu Higgsova bosonu (CERN, 2012)",
-    "rok": "",
-    "prvek": "Higgsův boson (H⁰)",
-    "txt": "Experimenty ATLAS a CMS na LHC oznámily objev částice o hmotnosti ~125 GeV/c² odpovídající Higgsovu bosonu.",
-    "kdo_en": "Announcement of the discovery of the Higgs boson (CERN, 2012)",
-    "txt_en": "The ATLAS and CMS experiments at the LHC announced the discovery of a particle with a mass of ~125 GeV/c² corresponding to the Higgs boson.",
+    "kat": "Částicová fyzika",
+    "kdo": "Oznámení objevu Higgsova bosonu",
+    "rok": "2012",
+    "prvek": "H (1)",
+    "txt": "Dne 4. července 2012 oznámily týmy ATLAS a CMS v CERN objev částice odpovídající Higgsovu bosonu. Srážely se při tom svazky protonů získaných z vodíku.",
+    "kdo_en": "Discovery of the Higgs boson announced",
+    "txt_en": "On 4 July 2012, the ATLAS and CMS teams at CERN announced the discovery of a particle consistent with the Higgs boson. The experiments collided beams of protons obtained from hydrogen.",
     "elementNumber": 1,
-    "elementNote": {
-      "cs": "Při srážkách protonů v urychlovači lze použít jádra získaná z vodíku. Tak získává protony i CERN.",
-      "en": "Proton colliders can use nuclei obtained from hydrogen. CERN obtains its protons this way."
-    }
+    "sources": [
+      "https://home.cern/science/physics/higgs-boson",
+      "https://home.cern/science/accelerators/how-accelerator-works/"
+    ]
   },
   "07-05": {
     "day": 5,
     "month": 7,
     "kat": "Fyzik / Fyzika",
-    "kdo": "* G. 't Hooft & * W. M. Rankine (1820)",
+    "kdo": "Narození Williama Rankina",
     "rok": "1820",
-    "prvek": "Kvantová teorie pole",
-    "txt": "'t Hooft získal Nobelovu cenu za fyziku za kvantovou pole; teorii Rankine rozvinul termodynamik u a absolutní stupnici.",
-    "kdo_en": "* G. 't Hooft & * W. M. Rankine (1820)",
-    "txt_en": "'t Hooft won the Nobel Prize in Physics for the quantum field; the Rankine theory was developed by thermodynamics u and the absolute scale.",
-    "elementNumber": 1,
-    "elementNote": {
-      "cs": "Atom vodíku má jediný elektron. Jeho orbitaly jsou základním příkladem řešení Schrödingerovy rovnice.",
-      "en": "A hydrogen atom has one electron. Its orbitals provide a standard example of solutions to the Schrödinger equation."
-    }
+    "prvek": "O (8)",
+    "txt": "William Macquorn Rankine se narodil v roce 1820. Zkoumal parní stroje a termodynamiku. Pracovní látkou v parním stroji je voda, jejíž molekula obsahuje kyslík.",
+    "kdo_en": "Birth of William Rankine",
+    "txt_en": "William Macquorn Rankine was born in 1820. He studied steam engines and thermodynamics. A steam engine uses water as its working fluid, and each water molecule contains oxygen.",
+    "elementNumber": 8,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#5"
+    ]
   },
   "07-06": {
     "day": 6,
     "month": 7,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* J. C. Mark (1913) & * E. O. Kirkendall (1914)",
-    "rok": "1913",
-    "prvek": "Neutronová fyzika, metalurgie",
-    "txt": "Mark vedl teoretickou divizi v Los Alamos (neutronová fyzika a transportní teorie)211; Kirkendall byl americký chemik a metalurg.",
-    "kdo_en": "* J.C. Mark (1913) & * E.O. Kirkendall (1914)",
-    "txt_en": "Mark headed the theory division at Los Alamos (neutron physics and transport theory)211; Kirkendall was an American chemist and metallurgist.",
-    "elementNumber": 30,
-    "elementNote": {
-      "cs": "Kirkendallův jev souvisí s různou rychlostí difuze kovů, například mědi a zinku v mosazi.",
-      "en": "The Kirkendall effect concerns differences in the diffusion rates of metals, for example copper and zinc in brass."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Huga Theorella",
+    "rok": "1903",
+    "prvek": "Fe (26)",
+    "txt": "Hugo Theorell se narodil v roce 1903. Zkoumal enzymy a izoloval myoglobin, svalovou bílkovinu, která váže kyslík prostřednictvím skupiny obsahující železo.",
+    "kdo_en": "Birth of Hugo Theorell",
+    "txt_en": "Hugo Theorell was born in 1903. He studied enzymes and isolated myoglobin, a muscle protein that binds oxygen through a group containing iron.",
+    "elementNumber": 26,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#6",
+      "https://www.nobelprize.org/prizes/medicine/1955/theorell/facts/"
+    ]
   },
   "07-07": {
     "day": 7,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* C. Perrier (1886) & * L. Tisza (1907)",
-    "rok": "1886",
-    "prvek": "Tc (43), supratekuté He",
-    "txt": "Perrier s E. Segrèm objevil první syntetický prvek technecium; Tisza navrhl dvoutekutinový model kapalného helia.",
-    "kdo_en": "* C. Perrier (1886) & * L. Tisza (1907)",
-    "txt_en": "Perrier with E. Segrè discovered the first synthetic element technetium; Tisza proposed a two-fluid model of liquid helium.",
-    "elementNumber": 43
+    "kdo": "Narození Camilla Golgiho",
+    "rok": "1843",
+    "prvek": "Ag (47)",
+    "txt": "Camillo Golgi se narodil v roce 1843. Vyvinul postup barvení nervových buněk založený na sloučeninách stříbra, díky němuž je možné sledovat tvar jednotlivých neuronů.",
+    "kdo_en": "Birth of Camillo Golgi",
+    "txt_en": "Camillo Golgi was born in 1843. He developed a staining method based on silver compounds that reveals the shape of individual nerve cells.",
+    "elementNumber": 47,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#7"
+    ]
   },
   "07-08": {
     "day": 8,
     "month": 7,
-    "kat": "Objev prvku",
-    "kdo": "Mezihvězdné Tl a Pb (1994) & * P. Kapica (1894) & * I. Tamm (1895)",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Těžké prvky v mezihvězdném plynu",
     "rok": "1994",
-    "prvek": "Tl (81), Pb (82), He",
-    "txt": "J. Cardelli publikoval v Science detekci těžkých prvků Tl a Pb v mezihvězdném plynu; Kapica objevil supratekutost He; Tamm vysvětlil Čerenkovovo záření.",
-    "kdo_en": "Interstellar Tl and Pb (1994) & * P. Kapica (1894) & * I. Tamm (1895)",
-    "txt_en": "J. Cardelli published in Science the detection of heavy elements Tl and Pb in interstellar gas; Kapica discovered the superfluidity of He; Tamm explained Cherenkov radiation.",
-    "elementNumber": 81
+    "prvek": "Tl (81)",
+    "txt": "V roce 1994 zveřejnil Jason Cardelli výsledky měření těžkých prvků v mezihvězdném plynu. Spektra ukázala mimo jiné přítomnost thallia a olova.",
+    "kdo_en": "Heavy elements in interstellar gas",
+    "txt_en": "In 1994, Jason Cardelli reported measurements of heavy elements in interstellar gas. The spectra revealed thallium and lead among other elements.",
+    "elementNumber": 81,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#8"
+    ]
   },
   "07-09": {
     "day": 9,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* J. A. Wheeler (1911) & * B. R. Mottelson (1926)",
-    "rok": "1911",
-    "prvek": "Jaderné štěpení, jádro",
-    "txt": "Wheeler spoluvytvořil teorii jaderného štěpení s N. Bohrem a zpopularizoval pojem „černá díra“; Mottelson spolutvořil kolektivní jádra. model",
-    "kdo_en": "* J. A. Wheeler (1911) & * B. R. Mottelson (1926)",
-    "txt_en": "Wheeler co-created the theory of nuclear fission with N. Bohr and popularized the term \"black hole\"; Mottelson co-created collective cores. model",
-    "elementNumber": 92,
-    "elementNote": {
-      "cs": "Uran je příkladem prvku, jehož izotop ²³⁵U může podléhat jadernému štěpení.",
-      "en": "Uranium is an example of an element whose isotope ²³⁵U can undergo nuclear fission."
-    }
+    "kdo": "Zpráva o syntéze diamantu",
+    "rok": "1955",
+    "prvek": "C (6)",
+    "txt": "V roce 1955 vyšla zpráva týmu General Electric o přípravě syntetických diamantů. Diamant je krystalická forma uhlíku.",
+    "kdo_en": "Diamond synthesis reported",
+    "txt_en": "In 1955, a General Electric team reported making synthetic diamonds. Diamond is a crystalline form of carbon.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#9"
+    ]
   },
   "07-10": {
     "day": 10,
     "month": 7,
-    "kat": "Chemik / Chemie",
-    "kdo": "* O. Chamberlain (1920) & * N. Tesla (1856)",
+    "kat": "Částicová fyzika",
+    "kdo": "Narození Owena Chamberlaina",
     "rok": "1920",
-    "prvek": "Antiproton (p̄)",
-    "txt": "Chamberlain s E. Segrèm objevil v Berkeley antiproton (Nobelova 1959)2; cena Tesla vyvinul vícefázový střídavý proud.",
-    "kdo_en": "* O. Chamberlain (1920) & * N. Tesla (1856)",
-    "txt_en": "Chamberlain and E. Segrè discovered the antiproton in Berkeley (Nobelova 1959)2; price Tesla developed multiphase alternating current.",
+    "prvek": "H (1)",
+    "txt": "Owen Chamberlain se narodil v roce 1920. Podílel se na objevu antiprotonu, protějšku protonu. Proton tvoří jádro nejběžnějšího izotopu vodíku.",
+    "kdo_en": "Birth of Owen Chamberlain",
+    "txt_en": "Owen Chamberlain was born in 1920. He helped discover the antiproton, the antimatter counterpart of the proton. A proton forms the nucleus of the most common isotope of hydrogen.",
     "elementNumber": 1,
-    "elementNote": {
-      "cs": "Jádrem běžného vodíku je proton. Jeho valenční kvarky jsou dva kvarky u a jeden kvark d.",
-      "en": "The nucleus of ordinary hydrogen is a proton. Its valence quarks are two up quarks and one down quark."
-    }
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1959/chamberlain/facts/"
+    ]
   },
   "07-11": {
     "day": 11,
     "month": 7,
-    "kat": "Chemik / Chemie",
-    "kdo": "* S. Goudsmit (1902) & * T. Maiman (1927) & * W. R. Grove (1811)",
-    "rok": "1902",
-    "prvek": "Spin e⁻, laser, H₂",
-    "txt": "Goudsmit spoluobjevil spin elektronu; Maiman postavil první optický rubínový laser; Grove vynalezl palivový článek.",
-    "kdo_en": "* S. Goudsmit (1902) & * T. Maiman (1927) & * W. R. Grove (1811)",
-    "txt_en": "Goudsmit co-discovered the spin of the electron; Maiman built the first optical ruby ​​laser; Grove invented the fuel cell.",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Theodora Maimana",
+    "rok": "1927",
+    "prvek": "Cr (24)",
+    "txt": "Theodore Maiman se narodil v roce 1927. První funkční laser postavil z rubínu. Jeho červenou barvu dávají ionty chromu.",
+    "kdo_en": "Birth of Theodore Maiman",
+    "txt_en": "Theodore Maiman was born in 1927. He built the first working laser using ruby, whose red colour comes from chromium ions.",
     "elementNumber": 24,
-    "elementNote": {
-      "cs": "Červenou barvu rubínu používaného v rubínovém laseru způsobují ionty chromu.",
-      "en": "Chromium ions give the ruby used in a ruby laser its red colour."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#11",
+      "https://www.unesco.org/en/days/light"
+    ]
   },
   "07-12": {
     "day": 12,
     "month": 7,
     "kat": "Objev prvku",
-    "kdo": "Objev xenonu (1898) & * W. Lamb (1913)",
+    "kdo": "Detekce xenonu",
     "rok": "1898",
-    "prvek": "Xe (54), H (1) – QED",
-    "txt": "W. Ramsay a M. Travers izolovali nejtěžší stabilní plyn; vzácný Lamb změřil posuv hladin vodíku vlivem fluktuací vakua (také * M. Cohnová 1906)205.",
-    "kdo_en": "Discovery of xenon (1898) & * W. Lamb (1913)",
-    "txt_en": "W. Ramsay and M. Travers isolated the heaviest stable gas; rare Lamb measured the displacement of hydrogen levels due to vacuum fluctuations (also * M. Cohnová 1906)205.",
-    "elementNumber": 54
+    "prvek": "Xe (54)",
+    "txt": "V roce 1898 zaznamenali William Ramsay a Morris Travers xenon při zkoumání složek vzduchu. Xenon patří mezi vzácné plyny.",
+    "kdo_en": "Detection of xenon",
+    "txt_en": "In 1898, William Ramsay and Morris Travers detected xenon while studying the components of air. Xenon is a noble gas.",
+    "elementNumber": 54,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#12"
+    ]
   },
   "07-13": {
     "day": 13,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* S. Cannizzaro (1826) & * J. M. Martinis (1958)",
+    "kdo": "Narození Stanislaa Cannizzara",
     "rok": "1826",
-    "prvek": "Atomové hmotnosti, qubity",
-    "txt": "Cannizzaro prosadil Avogadrovu hypotézu a sjednotil atomové hmotnosti pro PSP; Martinis získal Nobelovu cenu (2025) za kvantové tunelování.",
-    "kdo_en": "* S. Cannizzaro (1826) & * J. M. Martinis (1958)",
-    "txt_en": "Cannizzaro advanced Avogadro's hypothesis and unified atomic weights for PSP; Martinis won the Nobel Prize (2025) for quantum tunneling.",
+    "prvek": "O (8)",
+    "txt": "Stanislao Cannizzaro se narodil v roce 1826. Pomohl prosadit rozlišování atomových a molekulových hmotností. Například molekula kyslíku O₂ obsahuje dva atomy kyslíku.",
+    "kdo_en": "Birth of Stanislao Cannizzaro",
+    "txt_en": "Stanislao Cannizzaro was born in 1826. He promoted the distinction between atomic and molecular weights. An O₂ molecule, for example, contains two oxygen atoms.",
     "elementNumber": 8,
-    "elementNote": {
-      "cs": "Příkladem pro porovnání atomových hmotností je voda: jedna molekula H₂O obsahuje dva atomy vodíku a jeden těžší atom kyslíku.",
-      "en": "Water provides an example for comparing atomic weights: one H₂O molecule contains two hydrogen atoms and one heavier oxygen atom."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#13"
+    ]
   },
   "07-14": {
     "day": 14,
     "month": 7,
-    "kat": "Objev prvku",
-    "kdo": "Objev pentakvarků (LHCb, CERN, 2015) & * A.-L. Debierne (1874)",
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Andrého-Louise Debierna",
     "rok": "1874",
-    "prvek": "Pentakvarky, Ac (89)",
-    "txt": "Experiment LHCb oznámil pozorování exotických částic složených z kvarků; pěti Debierne objevil aktinium.",
-    "kdo_en": "Discovery of pentaquarks (LHCb, CERN, 2015) & * A.-L. Debierne (1874)",
-    "txt_en": "The LHCb experiment reported the observation of exotic particles composed of quarks; five Debierne discovered actinium.",
-    "elementNumber": 89
+    "prvek": "Ac (89)",
+    "txt": "André-Louis Debierne se narodil v roce 1874. Při zkoumání radioaktivních zbytků ze smolince identifikoval aktinium. Na stejný den roku 2015 připadá oznámení pozorování pentakvarků v CERN.",
+    "kdo_en": "Birth of André-Louis Debierne",
+    "txt_en": "André-Louis Debierne was born in 1874. He identified actinium while studying radioactive residues from pitchblende. CERN announced the observation of pentaquarks on the same date in 2015.",
+    "elementNumber": 89,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#14",
+      "https://home.cern/cerns-lhcb-experiment-reports-observation-of-exotic-pentaquark-particles/"
+    ]
   },
   "07-15": {
     "day": 15,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* A. Ghiorso & * L. M. Lederman (1922)",
-    "rok": "1922",
-    "prvek": "Am–Sg νμ, b",
-    "txt": "Ghiorso spoluobjevil 12 transuranovýc h prvků (Am až Sg)205; Lederman spoluobjevil mionové neutrino a b2. kvark",
-    "kdo_en": "* A. Ghiorso & * L.M. Lederman (1922)",
-    "txt_en": "Ghiorso co-discovered 12 transuranic h elements (Am to Sg)205; Lederman co-discovered the muon neutrino and b2. quark",
+    "kdo": "Narození Alberta Ghiorsa",
+    "rok": "1915",
+    "prvek": "Am (95)",
+    "txt": "Albert Ghiorso se narodil v roce 1915. Podílel se na objevu několika transuranů, včetně americia. Ve stejný den roku 1922 se narodil Leon Lederman, který zkoumal neutrina.",
+    "kdo_en": "Birth of Albert Ghiorso",
+    "txt_en": "Albert Ghiorso was born in 1915. He helped discover several transuranium elements, including americium. Leon Lederman, who studied neutrinos, was born on the same date in 1922.",
     "elementNumber": 95,
-    "elementNote": {
-      "cs": "Americium patří mezi transurany. Jeho protonové číslo 95 je vyšší než u uranu.",
-      "en": "Americium is a transuranium element. Its atomic number, 95, exceeds that of uranium."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#15",
+      "https://www.nobelprize.org/prizes/physics/1988/lederman/facts/"
+    ]
   },
   "07-16": {
     "day": 16,
     "month": 7,
     "kat": "Částicová fyzika",
-    "kdo": "První jaderný test Trinity (Alamogordo, 1945)",
-    "rok": "",
-    "prvek": "²³⁹Pu (94)",
-    "txt": "První experimentální exploze atomové bomby na principu štěpení plutonia-239205 .",
-    "kdo_en": "First nuclear test Trinity (Alamogordo, 1945)",
-    "txt_en": "The first experimental explosion of an atomic bomb based on the fission principle of plutonium-239205.",
-    "elementNumber": 94
+    "kdo": "První jaderný test Trinity",
+    "rok": "1945",
+    "prvek": "Pu (94)",
+    "txt": "Dne 16. července 1945 proběhl jaderný test Trinity v Novém Mexiku. V dějinách plutonia jde o první použití tohoto prvku při jaderném výbuchu.",
+    "kdo_en": "The first nuclear test, Trinity",
+    "txt_en": "On 16 July 1945, the Trinity nuclear test took place in New Mexico. It was the first use of plutonium in a nuclear explosion.",
+    "elementNumber": 94,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#16",
+      "https://www.nps.gov/mapr/learn/historyculture/trinity.htm"
+    ]
   },
   "07-17": {
     "day": 17,
     "month": 7,
-    "kat": "Chemik / Chemie",
-    "kdo": "* G. Lemaître (1894) & * E. Footeová (1819)",
-    "rok": "1894",
-    "prvek": "Velký třesk, CO₂",
-    "txt": "Lemaître navrhl hypotézu „prvopočátečního atomu“ třesk)2; (Velký Footeová provedla raný výzkum oteplovacíhoúčinku oxidu uhličitého.",
-    "kdo_en": "* G. Lemaître (1894) & * E. Foote (1819)",
-    "txt_en": "Lemaître proposed the hypothesis of the \"primordial atom\" bang)2; (Velky Foote did early research on the warming effect of carbon dioxide.",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Eunice Footeové",
+    "rok": "1819",
+    "prvek": "C (6)",
+    "txt": "Eunice Footeová se narodila v roce 1819. Při pokusech sledovala zahřívání plynů vystavených slunečnímu světlu. Jedním z nich byl oxid uhličitý, který obsahuje uhlík.",
+    "kdo_en": "Birth of Eunice Foote",
+    "txt_en": "Eunice Foote was born in 1819. In her experiments, she observed how gases warmed in sunlight. One of those gases was carbon dioxide, which contains carbon.",
     "elementNumber": 6,
-    "elementNote": {
-      "cs": "Oxid uhličitý, jehož zahřívání zkoumala Eunice Footeová, obsahuje uhlík.",
-      "en": "Carbon dioxide, whose heating Eunice Foote studied, contains carbon."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#17"
+    ]
   },
   "07-18": {
     "day": 18,
     "month": 7,
     "kat": "Objev prvku",
-    "kdo": "Oznámení objevu polonia (1898) & * H. Lorentz (1853) & * R. Hoffmann (1937)",
+    "kdo": "Oznámení objevu polonia",
     "rok": "1898",
-    "prvek": "Po (84), orbitaly",
-    "txt": "Marie a Pierre Curieovi oznámili prvek pojmenovaný Polsku; po Lorentz formuloval Lorentzovy transformace; Hoffmann teorii molekulových orbitalů.",
-    "kdo_en": "Announcement of the discovery of polonium (1898) & * H. Lorentz (1853) & * R. Hoffmann (1937)",
-    "txt_en": "Marie and Pierre Curie reported the element named for Poland; after Lorentz formulated the Lorentz transformations; Hoffmann theory of molecular orbitals.",
-    "elementNumber": 84
+    "prvek": "Po (84)",
+    "txt": "V roce 1898 oznámili Marie a Pierre Curieovi výsledky výzkumu nové radioaktivní látky ze smolince. Nový prvek pojmenovali polonium podle Polska.",
+    "kdo_en": "Discovery of polonium announced",
+    "txt_en": "In 1898, Marie and Pierre Curie reported a new radioactive substance from pitchblende. They named the new element polonium after Poland.",
+    "elementNumber": 84,
+    "sources": [
+      "https://periodic-table.rsc.org/element/84/polonium",
+      "https://www.aps.org/apsnews/2018/07/marie-curie-polonuim"
+    ]
   },
   "07-19": {
     "day": 19,
     "month": 7,
-    "kat": "Objev prvku",
-    "kdo": "Syntéza livermoria (2000) & neutrální proudy v CERN (1973)",
-    "rok": "2000",
-    "prvek": "Lv (116), neutrální proudy",
-    "txt": "V SÚJV Dubna vznikly první atomy prvku 116176; komora Gargamelle odeslala výsledky o slabých neutrálních proudech.",
-    "kdo_en": "Synthesis of livermoria (2000) & neutral currents at CERN (1973)",
-    "txt_en": "In SÚJV Dubna, the first atoms of element 116176 were created; the Gargamelle chamber sent results about weak neutral currents.",
-    "elementNumber": 116
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Allene Jeanesové",
+    "rok": "1906",
+    "prvek": "C (6)",
+    "txt": "Allene Jeanesová se narodila v roce 1906. Zkoumala polysacharidy, látky tvořené dlouhými řetězci cukerných jednotek. K jejich složkám patří uhlík.",
+    "kdo_en": "Birth of Allene Jeanes",
+    "txt_en": "Allene Jeanes was born in 1906. She studied polysaccharides, substances made of long chains of sugar units. Carbon is one of their constituents.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#19"
+    ]
   },
   "07-20": {
     "day": 20,
@@ -3096,14 +3209,18 @@
   "07-21": {
     "day": 21,
     "month": 7,
-    "kat": "Částicová fyzika",
-    "kdo": "Přímá detekce tau neutrina (2000) & * G. Brandt (1694)",
-    "rok": "2000",
-    "prvek": "Tau neutrino (ντ), Co (27)",
-    "txt": "Experiment DONUT ve Fermilabu oznámil přímé interakce tau neutrina; Brandt objevil kobalt (také * R. Marcus 1923, přenos elektronů)205.",
-    "kdo_en": "Direct detection of the tau neutrino (2000) & * G. Brandt (1694)",
-    "txt_en": "The DONUT experiment at Fermilab reported direct tau neutrino interactions; Brandt discovered cobalt (also * R. Marcus 1923, electron transfer)205.",
-    "elementNumber": 27
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Georga Brandta",
+    "rok": "1694",
+    "prvek": "Co (27)",
+    "txt": "Georg Brandt se narodil v roce 1694. Ukázal, že modré zbarvení skla z některých rud způsobuje sloučenina nového prvku, kobaltu.",
+    "kdo_en": "Birth of Georg Brandt",
+    "txt_en": "Georg Brandt was born in 1694. He showed that a compound of a new element, cobalt, caused the blue colour produced in glass by certain ores.",
+    "elementNumber": 27,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#21",
+      "https://periodic-table.rsc.org/element/27/cobalt"
+    ]
   },
   "07-22": {
     "day": 22,
@@ -3128,69 +3245,78 @@
     "day": 23,
     "month": 7,
     "kat": "Objev prvku",
-    "kdo": "První syntéza nihonia (RIKEN, 2004) & * P. Agostini (1941)",
-    "rok": "1941",
-    "prvek": "Nh (113), attosekundy",
-    "txt": "První chemický prvek objevený v Asii (fúze ⁷⁰Zn ²⁰⁹Bi)122; + Agostini získal Nobelovu cenu (2023) za attosekundovo u fyziku elektronů.",
-    "kdo_en": "First synthesis of nihonium (RIKEN, 2004) & * P. Agostini (1941)",
-    "txt_en": "First chemical element discovered in Asia (fusion ⁷⁰Zn ²⁰⁹Bi)122; + Agostini won the Nobel Prize (2023) for attosecond electron physics.",
-    "elementNumber": 113
+    "kdo": "První pozorování prvku 113 v RIKEN",
+    "rok": "2004",
+    "prvek": "Nh (113)",
+    "txt": "Dne 23. července 2004 zaznamenal tým Kósukeho Mority v ústavu RIKEN první událost odpovídající vzniku jádra prvku 113. Prvek dostal později jméno nihonium.",
+    "kdo_en": "First observation of element 113 at RIKEN",
+    "txt_en": "On 23 July 2004, Kosuke Morita’s team at RIKEN recorded its first event indicating the formation of a nucleus of element 113. The element was later named nihonium.",
+    "elementNumber": 113,
+    "sources": [
+      "https://www.riken.jp/en/about/history/story/113/"
+    ]
   },
   "07-24": {
     "day": 24,
     "month": 7,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "* H.-A. Deslandres (1853)",
-    "rok": "1853",
-    "prvek": "Molekulová spektra",
-    "txt": "Francouzský fyzik a astrofyzik; odvodil empirické zákony molekulových spekter předjímající kvantovou mechaniku.",
-    "kdo_en": "* H.-A. Deslandres (1853)",
-    "txt_en": "French physicist and astrophysicist; derived empirical laws of molecular spectra anticipating quantum mechanics.",
-    "elementNumber": 7,
-    "elementNote": {
-      "cs": "Pásová spektra molekul lze pozorovat například u molekulárního dusíku N₂.",
-      "en": "Molecular nitrogen, N₂, provides an example of a molecular band spectrum."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Narození Alice Ballové",
+    "rok": "1892",
+    "prvek": "C (6)",
+    "txt": "Alice Ballová se narodila v roce 1892. Vyvinula způsob zpracování oleje z čaulmugry pomocí chemických přeměn jeho mastných kyselin. Jejich řetězce tvoří převážně atomy uhlíku.",
+    "kdo_en": "Birth of Alice Ball",
+    "txt_en": "Alice Ball was born in 1892. She developed a way to process chaulmoogra oil by chemically modifying its fatty acids. Carbon atoms form the backbone of these chains.",
+    "elementNumber": 6,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#24"
+    ]
   },
   "07-25": {
     "day": 25,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* P. Armbruster (1931) & * J. B. Goodenough (1922) & * R. Franklinová (1920)",
-    "rok": "1931",
-    "prvek": "Bh–Cn (107–112), Li (3)",
-    "txt": "Armbruster vedl v GSI syntézu 6 prvků (107–112)230; Goodenough spoluvyvinul Li-ion baterie; Franklinová pořídila rtg DNA. snímek",
-    "kdo_en": "* P. Armbruster (1931) & * J. B. Goodenough (1922) & * R. Franklin (1920)",
-    "txt_en": "Armbruster led the synthesis of 6 elements at GSI (107–112)230; Goodenough co-developed Li-ion batteries; Franklin took a DNA x-ray. snapshot",
-    "elementNumber": 3
+    "kdo": "Narození Johna Goodenougha",
+    "rok": "1922",
+    "prvek": "Li (3)",
+    "txt": "John B. Goodenough se narodil v roce 1922. Ukázal, že oxid obsahující lithium a kobalt může sloužit jako materiál kladné elektrody lithium-iontového akumulátoru. V tento den se roku 1920 narodila také Rosalind Franklinová, která zkoumala strukturu DNA rentgenovou difrakcí.",
+    "kdo_en": "Birth of John Goodenough",
+    "txt_en": "John B. Goodenough was born in 1922. He showed that an oxide containing lithium and cobalt could be used as the positive-electrode material in a lithium-ion battery. Rosalind Franklin, who studied DNA structure with X-ray diffraction, was also born on this date in 1920.",
+    "elementNumber": 3,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#25",
+      "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/facts/"
+    ]
   },
   "07-26": {
     "day": 26,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "Sňatek M. Skłodowské a P. Curieho (1895) & * P. Walden (1863)",
+    "kdo": "Sňatek Marie a Pierra Curieových",
     "rok": "1895",
-    "prvek": "Po Ra ionty",
-    "txt": "Spojení klíčové dvojice výzkumu radioaktivity; Walden objevil Waldenův obrat a zkoumal elektrickou vodivost elektrolytů.",
-    "kdo_en": "Marriage of M. Skłodowska and P. Curie (1895) & * P. Walden (1863)",
-    "txt_en": "Connecting the key pair of radioactivity research; Walden discovered the Walden reversal and investigated the electrical conductivity of electrolytes.",
+    "prvek": "Po (84)",
+    "txt": "V roce 1895 se Marie Skłodowská provdala za Pierra Curieho. Při společném výzkumu radioaktivity později objevili polonium, pojmenované po Polsku.",
+    "kdo_en": "Marriage of Marie and Pierre Curie",
+    "txt_en": "In 1895, Marie Skłodowska married Pierre Curie. Their joint research on radioactivity later led them to discover polonium, named after Poland.",
     "elementNumber": 84,
-    "elementNote": {
-      "cs": "Marie a Pierre Curieovi později společně objevili polonium.",
-      "en": "Marie and Pierre Curie later discovered polonium together."
-    }
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#26",
+      "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+    ]
   },
   "07-27": {
     "day": 27,
     "month": 7,
-    "kat": "Chemik / Chemie",
-    "kdo": "* F. E. Dorn (1848) & Higgsův článek o hmotnosti (1964)",
+    "kat": "Fyzik / Fyzika",
+    "kdo": "Narození Friedricha Dorna",
     "rok": "1848",
-    "prvek": "Rn (86), Higgsovo pole",
-    "txt": "Dorn roku 1900 objevil radon jako emanaci radia; Peter Higgs publikoval článek k mechanismu vzniku hmotnosti částic.",
-    "kdo_en": "* F.E. Dorn (1848) & the Higgs paper on mass (1964)",
-    "txt_en": "Dorn discovered radon as an emanation of radium in 1900; Peter Higgs published a paper on the mechanism of origin of particle mass.",
-    "elementNumber": 86
+    "prvek": "Rn (86)",
+    "txt": "Friedrich Ernst Dorn se narodil v roce 1848. Popsal radioaktivní plyn vycházející z radia, dnes označovaný jako radon-222.",
+    "kdo_en": "Birth of Friedrich Dorn",
+    "txt_en": "Friedrich Ernst Dorn was born in 1848. He described the radioactive gas released by radium that is now known as radon-222.",
+    "elementNumber": 86,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#27"
+    ]
   },
   "07-28": {
     "day": 28,
@@ -3234,30 +3360,32 @@
   "07-30": {
     "day": 30,
     "month": 7,
-    "kat": "Fyzik / Fyzika",
-    "kdo": "Článek o kvantovém α-rozpadu (1928) & * A. Strominger (1955)",
-    "rok": "1928",
-    "prvek": "α-rozpad, kvantová gravitace",
-    "txt": "R. Gurney a E. Condon zaslali do Nature kvantověmech anický výklad radioaktivního α-rozpadu; Strominger zkoumá kvantovou gravitaci.",
-    "kdo_en": "A paper on quantum α-decay (1928) & * A. Strominger (1955)",
-    "txt_en": "R. Gurney and E. Condon submitted a quantum anic interpretation of radioactive α-decay to Nature; Strominger explores quantum gravity.",
-    "elementNumber": 2,
-    "elementNote": {
-      "cs": "Částice alfa je jádro helia-4.",
-      "en": "An alpha particle is a helium-4 nucleus."
-    }
+    "kat": "Chemik / Chemie",
+    "kdo": "Přeprava ropy v železných nádržích",
+    "rok": "1869",
+    "prvek": "Fe (26)",
+    "txt": "V roce 1869 používala loď Charles z Antverp pro přepravu ropy kovové nádrže ze železa. Kovové nádrže nahradily pro tuto plavbu sudy.",
+    "kdo_en": "Transporting oil in iron tanks",
+    "txt_en": "In 1869, the Antwerp ship Charles carried oil in iron tanks. The metal tanks took the place of barrels on that voyage.",
+    "elementNumber": 26,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#30"
+    ]
   },
   "07-31": {
     "day": 31,
     "month": 7,
     "kat": "Chemik / Chemie",
-    "kdo": "* F. Wöhler (1800) & * A. Beer (1825) Událost / Osobnost (Rok)",
+    "kdo": "Narození Friedricha Wöhlera",
     "rok": "1800",
-    "prvek": "Al (13), Be (4), optika Prvek / Částice",
-    "txt": "Wöhler izoloval čistý hliník a beryllium a syntézou močoviny (1828) založil organickou chemii; Beer formuloval zákon absorpce světla. Zajímavost a souvislosti",
-    "kdo_en": "* F. Wöhler (1800) & * A. Beer (1825) Event / Person (Year)",
-    "txt_en": "Wöhler isolated pure aluminum and beryllium and by synthesizing urea (1828) founded organic chemistry; Beer formulated the law of light absorption. Interestingness and connections",
-    "elementNumber": 13
+    "prvek": "Al (13)",
+    "txt": "Friedrich Wöhler se narodil v roce 1800. Zkoumal výrobu hliníku a později získal kov v podobě malých kuliček. Ve stejný den se roku 1825 narodil August Beer, jehož jméno se pojí se zákonem absorpce světla.",
+    "kdo_en": "Birth of Friedrich Wöhler",
+    "txt_en": "Friedrich Wöhler was born in 1800. He studied aluminium production and later obtained the metal as small globules. August Beer, whose name is associated with a law of light absorption, was born on the same date in 1825.",
+    "elementNumber": 13,
+    "sources": [
+      "https://webserver.lemoyne.edu/giunta/July.html#31"
+    ]
   },
   "08-01": {
     "day": 1,
@@ -5306,7 +5434,7 @@
     "txt_en": "In 1949, researchers in Berkeley discovered berkelium. Also born on this date were Václav Votruba (1909), a pioneer of particle physics in Czechoslovakia, Alan Walsh (1916), who developed atomic absorption spectrometry, and Eric Cornell (1961), who helped produce a Bose–Einstein condensate.",
     "sources": [
       "https://webserver.lemoyne.edu/giunta/December.html",
-      "https://www.mat.savba.sk/MATEMATICI/matematici.php?cislo=243",
+      "https://zbl.mat.savba.sk/MATEMATICI/matematici.php?cislo=243",
       "https://www.nobelprize.org/prizes/physics/2001/cornell/facts/"
     ],
     "elementNumber": 97
