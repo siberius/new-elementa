@@ -2,7 +2,7 @@
 
 V oddělené pracovní kopii na tomto počítači je společné jádro v `/home/lu/Dokumenty/aicoding/AGENTS.md`.
 
-Nejdřív přečti [společné pracovní jádro aicoding](../../AGENTS.md).
+Nejdřív přečti společné pracovní jádro aicoding v `../../AGENTS.md`.
 
 ## Pravidlo pro instalaci na plochu mobilu (PWA), ikony a zákaz duplicit (§7.11)
 Při vytvoření či úpravě funkce instalace aplikace na plochu mobilu je **povinné automaticky navrhnout, vygenerovat a do projektu integrovat kompletní sadu aplikačních ikon i manifest**:
