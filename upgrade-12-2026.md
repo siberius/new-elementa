@@ -150,6 +150,13 @@ Místně prošla aktualizace cache v70 → v71 se zachováním pokroku. Na zveř
 
 Dne 12. prosince 2026 byla stejná verze nasazena na [školní web New Elementa](https://school.vibemaker.cz/new-elementa/). Přenos zahrnul `index.html`, `privacy.html` a `sw.js`. Zpětné stažení přes FTPS potvrdilo shodu všech tří souborů s testovaným kandidátem. Přes produkční HTTPS byly samostatně ověřeny HTML a service worker s cache v71. Místní test nad přesnou produkční verzí v70 potvrdil oznámení o aktualizaci, výměnu cache, zachování uloženého pokroku a offline start v71.
 
+
+### Opravné vydání v72
+
+V kartě prvku se rozložení rovin na kouli skryje a zůstane akce **Zaostřit na prvek**. Nastavení průsvitnosti pásů patří k elipsám a automatické otáčení je dostupné v elipsách a na kouli. Vstup do koule se řídí skutečnou polohou kamery.
+
+Opravu jsme potvrdili na testovací adrese a 12. prosince 2026 nasadili na [školní web New Elementa](https://school.vibemaker.cz/new-elementa/). Nasazení zahrnulo `index.html` a `sw.js` s cache v72. Místní test nad produkčními soubory v71 ověřil oznámení o aktualizaci, zachování pokroku a offline start.
+
 ## Kontrola před předáním každého vydání
 
 - Otevři kopii samotného `index.html` z disku s vypnutou sítí. Najdi Fe, otevři kartu dne a spusť misi. Samostatně na lokálním HTTP serveru ověř instalovanou PWA po prvním načtení, přechod ze staré cache a opětovné spuštění offline.
