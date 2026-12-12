@@ -68,3 +68,70 @@ Jedna položka představuje samostatně předveditelný přírůstek. Nejdřív 
 - Na mobilní šířce 390 px a na desktopu ověř hledání, potvrzení Enterem, Zpět, odkaz `#element-26`, přepnutí jazyka a obnovení uloženého pokroku. Při omezení pohybu musí být možné dokončit tutéž úlohu.
 - Ověř 29. únor, změnu místního data, odmítnutí oprávnění zvonečku a jediné oznámení po povolení ve vybraný den. Aktualizaci cache proveď až pro společně otestované soubory vydání.
 - Do protokolu zapiš verzi, zařízení, prošlé případy a konkrétní neověřené údaje. První předání končí opravami A a B. Pilot C1–C3 vyhodnoť na tom, zda žák dokáže předpověď vysvětlit a ověřit. Další moduly lze zadávat jednotlivě.
+
+## Pracovní zadání pro jednotlivé implementace
+
+**Volba modelu.** Pro vedení celé přestavby doporučuji GPT-6.2 Astra s úrovní uvažování high. Největší riziko je souběh několika správně vypadajících, ale navzájem neslučitelných výsledků. Například karta může ukázat správnou konfiguraci a vedle ní chybný graf slupek. Pro práci s nižšími náklady použij GPT-6.2 Sol na medium po jednom ohraničeném úkolu. První vhodné úlohy jsou oprava La, hledání v liště tabulky a lokalizace jediného panelu. Posouzení rozporných odborných zdrojů, vlastnictví GPU objektů a změnu formátu uložených misí svěř Astře. Jde o doporučení podle povahy projektu, nikoli výsledek měření modelů na tomto repozitáři. [Průvodce výběrem modelu](https://developers.openai.com/api/docs/guides/model-selection)
+
+### První samostatné zadání ke zkopírování
+
+> Oprav pouze zobrazení konfigurace lanthanu v New Elementě. V index.html vyhledej vložený JSON se 118 prvky, položku s number 57 a funkci _x(). Nejprve otevři stávající detail La a zachyť text a obsahy jednotlivých značek sup. Porovnej plnou konfiguraci, zkrácenou konfiguraci a pole shells. Rozděl slepené tokeny v chybném zdrojovém poli. Ověř v běžném detailu, že popisky podslupek jsou 5d a 6s a jejich samostatné exponenty jsou 1 a 2. Ověř také čitelný výpis v nouzové tabulce. Zkontroluj sousední Ba a Ce. Předlož diff a výsledky. Hromadnou migraci ostatních prvků ponech na následující úkol A3.
+
+Tento krok ověří práci modelu na skutečné chybě během jedné malé změny. Teprve po něm zadej validátor všech konfigurací. Při jeho tvorbě rozliš neúplný token, nepovolenou obsazenost a rozpor s grafem. Každé hlášení obsahuje Z a původní hodnotu. Pokud silnější model dostane jen jeden úkol na kontrolu, ať projde právě hlášení, která by vedla ke změně odborného údaje.
+
+### Datový kontrakt a pořadí migrace A1–A5
+
+Pro každý údaj odděl hodnotu, její význam a původ. Následující rozhraní popisuje tvar vloženého JSON. Soubory aplikace mohou zůstat v JavaScriptu.
+
+```ts
+type AtomicWeight =
+  | { kind: "standard"; value: string; uncertainty: string; sourceId: string }
+  | { kind: "interval"; low: string; high: string; sourceId: string }
+  | { kind: "isotope"; massNumber: number; sourceId: string }
+  | { kind: "unknown" };
+```
+
+1. V místním pracovním přehledu eviduj pro každý záznam Z, původní hodnotu, navrženou hodnotu, typ, přesný odkaz na tabulku, vydání a důvod opravy. Klíč sourceId odkazuje na jeden záznam v seznamu zdrojů dostupném offline. Stejnou edici používej konzistentně v celé sadě.
+2. Na čtyřech případech předveď formátování. Syntetický vstup standard s value „12.340“ a uncertainty „0.005“ musí v CZ dát „12,340 ± 0,005“. Interval „10.20“ až „10.30“ uchová obě koncové nuly. Typ isotope s číslem 294 dá „[294]“ a vysvětlení nukleonového čísla. Typ unknown dostane lokalizovaný text. První dvě dvojice jsou testovací čísla a do databáze prvků nepatří.
+3. Číselný výpočet a zobrazení odděl. Pro kreslení trendu převeď pouze ověřenou číselnou veličinu. Interval zobraz dvěma mezemi nebo jej z bodového grafu vysvětleně vynech. Pole isotope do grafu standardních hmotností nepatří. Prázdný vstup nikdy nekonvertuj přes Number(null).
+4. Na místní větvi převeď všechny výpisy vyjmenované v A1. Nouzový režim startuje samostatným skriptem i při selhání hlavního modulu. Sdílený čistý formátovač proto musí být dostupný již před inicializací WebGL. Kontrola proběhne i s vynuceným selháním vytvoření kontextu.
+5. Teprve až budou dohledatelné zdroje, vyplň 118 záznamů. Ověř totožnost množiny protonových čísel před a po migraci. Stará pole odstraň až po dohledání všech čtenářů. Neupravená hodnota z původního datasetu se při migraci nesmí samovolně označit jako ověřená.
+
+**Druhý kontrolní případ pro konfigurace:** Ds může mít správný součet 110 elektronů ve dvou vzájemně rozporných reprezentacích. Rozviň [Rn], seskup obsazení podle hlavního kvantového čísla a porovnej výsledný vektor po jednotlivých položkách. Rozdíl v šesté nebo sedmé slupce má vytvořit hlášení i při správném součtu. V detailu použij jednu zdrojovanou variantu pro text i graf. Druhou doloženou variantu lze uvést v odborné poznámce.
+
+### Recept pro geometrii bez změny kolmých bloků
+
+- **Referenční měření.** Ze stejného stavu kamery ulož pohled na složené elipsy a seznam Z, rovina, perioda, začátek sektoru, konec sektoru a střed. U geometrických kontrol použij světové souřadnice před projekcí kamerou. Snímek slouží ke kontrole zakrytí popisků.
+- **První perioda.** Yc() pro H/He dnes rozděluje celý kruh na dva sektory. Pouhé dosazení nového středu by odtrhlo popisek od klikatelné plochy. Odvoď začátek, střed i konec ze společných osmi pozic s/p. H obsadí pozici 0 jako Li, He pozici 7 jako Ne. Šest volných pozic zůstane bez dlaždice. Po úpravě otestuj zásah paprskem do obou středů a do mezery.
+- **Mezery mezi pásy.** Pro průsečnici dvou rovin promítni hraniční vrcholy obou pásů na stejnou jednotkovou osu. Na každé polose počítej vzdálenost vnitřní hrany vyšší periody od vnější hrany nižší periody. Záporný výsledek dolož konkrétní dvojicí period a vrcholy. Uprav nejprve šířku, přeměř všechny tři dvojice sousedních period a obě poloosy. Konstanty z auditu nekopíruj do testu jako cílové hodnoty.
+- **Koule.** Nejdřív otestuj čistý výpočet pozic. V navržené 32sloupcové mřížce jsou La/Ac na pozici 2, Yb/No na 15, Sc/Y/Lu/Lr na 16, Fe/Ru/Os na 21 a vzácné plyny na 31. Při kontrole použij rozdíl úhlů modulo celý obrat. Pak teprve připoj nový výpočet ke kreslení rovnoběžek, poledníků, výběru a animaci kamery.
+- **Průchod žáka.** Vyber Os v tabulce, přejdi do koule a do elips, rozlož a slož roviny. Při každém kroku se musí zvýraznit Z=76, odpovídat popisek i detail a zůstat dostupná cesta zpět. Tentýž scénář ověř s vypnutou animací.
+
+### Rozpad výkonové opravy B5–B6
+
+1. Vytvoř měřicí scénář se všemi periodami, stejným DPR a vypnutou samovolnou rotací. Jedním cyklem se rozumí přesun posuvníku z minima na maximum a zpět. Vždy počkej na poslední vykreslení. Zaznamenej počet objektů ve scéně, renderer.info.memory.geometries, textures a počet vlastních vytvořených a uvolněných materiálů. Počítadlo textur samo neprokazuje spotřebu VRAM v MB.
+2. Sleduj jeden typ objektu od vytvoření po odstranění. U popisku dx() je samostatný canvas, textura a materiál. U sdílené geometrie zjisti počet uživatelů. Uveď, kdo ji vytvoří a kdo ji uvolní při zrušení celé scény. Samotné odebrání potomka ze scény GPU prostředek neuvolní.
+3. První změna má odstranit opakovanou alokaci při pohybu posuvníku. V druhé změně oprav doložené chybějící uvolnění. Třetí změna porovná materiály se stejnou geometrií. Až čtvrtá může spojit dlaždice do dávek. Po každé změně zopakuj scénář z prvního bodu. Uvedením posledního fungujícího kroku lze snadno vrátit například optimalizaci, která poškodí výběr.
+4. Výsledky zapisuj pro stejné zařízení třikrát. Porovnej medián a nejhorší naměřenou sérii. Vedle prázdné scény ověř zapnuté popisky a otevřený detail. Při dávkovém vykreslení vyzkoušej první i poslední instanci, odfiltrovanou periodu a návrat po změně jazyka.
+
+### Stavový postup jedné mise a kompatibilita pokroku
+
+Pilot použije existující první úlohu ZŠ s cílem Hg. Zvol stabilní ID, například zs-liquid-metal. V rozhraní se ukazuje lokalizovaný název. Učební cíl je spojit popis skupenství za daných podmínek s konkrétním kovem. Úspěch lze pozorovat ve výběru a v následném vysvětlení.
+
+| Událost v režimu odpovídání | Stav po události | Co ověřit |
+|---|---|---|
+| Žák klepne na Fe | Kandidát Z=26 | Detail s řešením je zavřený. Počet splněných misí se nemění. |
+| Žák před potvrzením vybere Hg | Kandidát Z=80 | První kandidát se nahradí. Přechod mezi pohledy zachová výběr. |
+| Žák potvrdí Fe v samostatném pokusu | Zpětná vazba a další pokus | Nápověda popíše rozdíl ve skupenství. Misi lze opakovat. |
+| Žák potvrdí Hg | Splněna právě jedna mise | Uloží se stabilní ID a zobrazí se vysvětlení. Opakované potvrzení počet nezvýší. |
+| Žák opustí misi bez potvrzení | Běžné prohlížení | Další klepnutí otevře standardní detail prvku. |
+
+Ve v70 volá Bi() zároveň TeNote(), TeHandleElementClick() a otevírání detailu. Odděl „prozkoumáno“ od „odpověď potvrzena“. Stav odpovídání má rozhodovat o chování při výběru dříve, než se otevře detail. Zachovej vyhledávání a běžné kliknutí mimo misi.
+
+Starší TeSaveProgress() zapisuje do solved.zs cílové Z. V migraci proto použij **pevnou mapu původních misí v70**. Pro starý záznam solved.zs = [80] obnov pouze původní misi o rtuti. Nová druhá úloha s cílem Hg zůstane nesplněná. Při načítání nového formátu přeskoč neznámé ID, ostatní úspěchy, jazyk a nastavení zachovej. V nové relaci otevři uložený pokrok dvakrát a porovnej výsledek. V případě selhání zápisu zachovej dosavadní čitelný záznam.
+
+### Zkouška před rozšířením pro celou třídu
+
+Pilot učitelského odkazu může nést například fragment `#lesson=v1&view=sphere&missions=zs-liquid-metal&blind=1`. Tento příklad ověřuje jednu misi při vývoji. Hotové sestavy mají rozsah uvedený v C8. Současný fragment `#element-26` musí dále otevřít železo. Učitel otevře odkaz na čistém zařízení, žák absolvuje první úlohu a po obnovení stránky pokračuje ve své vlastní relaci. Neznámá verze konfigurace nabídne běžný start. QR kód zakóduje přesně tutéž adresu místně a bez údajů o žákovi.
+
+**Předání další směně nebo modelu:** do krátkého zápisu uveď ID dokončeného kroku, změněné funkce, vstupy skutečně spuštěných zkoušek, pozorovaný výsledek a jeden následující krok. Pro první iteraci stačí reprodukce La, opravený detail ve dvou režimech a zpráva o kontrole Ba/Ce. Tím vznikne vzor pro další opravy před plošným zásahem do všech 118 prvků.
