@@ -1,7 +1,27 @@
 <!doctype html>
 <html lang="cs"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080d18"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="New Elementa"><!-- New Elementa · vlastní kód MIT © 2026 Luděk Sušický (viz LICENSE) · Three.js r180 + OrbitControls © 2010–2025 autoři three.js, MIT, https://threejs.org/license · vložená databáze 118 prvků: Periodic-Table-JSON (CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/) --><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><title>New Elementa · prostorová mapa prvků</title>
 <style>
-:root{color-scheme:dark;--bg:#080d18;--panel:#101827;--line:#27364b;--text:#edf4ff;--muted:#a0b0c7;--accent:#86dcff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}body,html{margin:0;height:100%;overflow:hidden}body{background:var(--bg);color:var(--text);overscroll-behavior:none}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button,input,select{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}::selection{background:#38658d;color:white}a{color:#a6dcff;text-underline-offset:3px}button{border:1px solid var(--line);background:#142036;border-radius:9px;min-height:44px;padding:9px 13px;font-size:13px;transition:background .16s,border-color .16s}button:hover{background:#25374f;border-color:#68839e}button:active{transform:translateY(1px)}button[aria-pressed=true]{border-color:#89d9fd;background:#183348}button:disabled{opacity:.4;cursor:default}svg.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.iconbtn{width:44px;display:inline-grid;place-items:center;padding:0}.top{position:absolute;top:0;left:0;right:0;height:86px;padding:21px 28px;z-index:4;display:flex;align-items:center;gap:15px;pointer-events:none}.top>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:36px;height:36px;border-radius:9px;object-fit:cover;flex-shrink:0;box-shadow:0 2px 10px rgba(0,0,0,.45)}.brand h1{font-size:22px;letter-spacing:.13em;line-height:1;margin:0;font-weight:650}.brand p{font-size:10px;letter-spacing:.08em;color:var(--muted);margin:7px 0 0}.topright{display:flex;align-items:center;gap:9px;margin-left:auto}.topright .caption{font-size:12px;color:#b5c4d8;margin-right:8px}.stage{position:absolute;inset:0;touch-action:none;background:radial-gradient(ellipse at 48% 50%,#15233a 0%,#0d1626 40%,#070c15 78%)}.stage canvas{display:block;width:100%;height:100%;touch-action:none}.headnote{position:absolute;left:30px;top:108px;pointer-events:none;max-width:265px}.headnote h2{font-weight:500;letter-spacing:-.04em;font-size:clamp(23px,2.4vw,35px);line-height:1.08;margin:0 0 9px}.headnote p{font-size:12px;color:var(--muted);line-height:1.55;margin:0}.bottom{position:absolute;left:28px;right:28px;bottom:max(20px,env(safe-area-inset-bottom));z-index:3;display:flex;align-items:end;gap:20px;pointer-events:none}.bottom>*{pointer-events:auto}.hint{font-size:11px;color:#a3b2c8;line-height:1.65}.hint strong{color:#dce8fb;font-weight:500;font-size:12px}.tools{margin-left:auto;display:flex;gap:7px}.tools button{background:#101b2eeb}.state-pill{display:none!important}.drawer{position:fixed;z-index:8;right:0;top:0;bottom:0;width:min(400px,100vw);background:#0d1523;border-left:1px solid var(--line);padding:23px 25px;overflow:auto;scrollbar-width:thin;scrollbar-color:#435c76 #111827;transform:translateX(101%);visibility:hidden;transition:transform .26s cubic-bezier(.2,.8,.2,1),visibility .26s;box-shadow:-20px 0 70px #0006}.drawer.open{transform:none;visibility:visible}.drawer-head{position:sticky;top:-1px;background:#0d1523;z-index:2;padding:0 0 12px;display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+/* Společný vzhled svislých i vodorovných posuvných lišt. */
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  :root {
+    --scroll-thumb: #57728e;
+    --scroll-track: #111827;
+  }
+
+  @supports (scrollbar-color: auto) {
+    :root { scrollbar-color: var(--scroll-thumb) var(--scroll-track); }
+    * { scrollbar-width: thin; }
+  }
+
+  @supports not (scrollbar-color: auto) {
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: var(--scroll-track); }
+    ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 8px; }
+  }
+
+  input[type="range"] { accent-color: var(--accent); }
+}
+:root{color-scheme:dark;--bg:#080d18;--panel:#101827;--line:#27364b;--text:#edf4ff;--muted:#a0b0c7;--accent:#86dcff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}body,html{margin:0;height:100%;overflow:hidden}body{background:var(--bg);color:var(--text);overscroll-behavior:none}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button,input,select{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}::selection{background:#38658d;color:white}a{color:#a6dcff;text-underline-offset:3px}button{border:1px solid var(--line);background:#142036;border-radius:9px;min-height:44px;padding:9px 13px;font-size:13px;transition:background .16s,border-color .16s}button:hover{background:#25374f;border-color:#68839e}button:active{transform:translateY(1px)}button[aria-pressed=true]{border-color:#89d9fd;background:#183348}button:disabled{opacity:.4;cursor:default}svg.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.iconbtn{width:44px;display:inline-grid;place-items:center;padding:0}.top{position:absolute;top:0;left:0;right:0;height:86px;padding:21px 28px;z-index:4;display:flex;align-items:center;gap:15px;pointer-events:none}.top>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:36px;height:36px;border-radius:9px;object-fit:cover;flex-shrink:0;box-shadow:0 2px 10px rgba(0,0,0,.45)}.brand h1{font-size:22px;letter-spacing:.13em;line-height:1;margin:0;font-weight:650}.brand p{font-size:10px;letter-spacing:.08em;color:var(--muted);margin:7px 0 0}.topright{display:flex;align-items:center;gap:9px;margin-left:auto}.topright .caption{font-size:12px;color:#b5c4d8;margin-right:8px}.stage{position:absolute;inset:0;touch-action:none;background:radial-gradient(ellipse at 48% 50%,#15233a 0%,#0d1626 40%,#070c15 78%)}.stage canvas{display:block;width:100%;height:100%;touch-action:none}.headnote{position:absolute;left:30px;top:108px;pointer-events:none;max-width:265px}.headnote h2{font-weight:500;letter-spacing:-.04em;font-size:clamp(23px,2.4vw,35px);line-height:1.08;margin:0 0 9px}.headnote p{font-size:12px;color:var(--muted);line-height:1.55;margin:0}.bottom{position:absolute;left:28px;right:28px;bottom:max(20px,env(safe-area-inset-bottom));z-index:3;display:flex;align-items:end;gap:20px;pointer-events:none}.bottom>*{pointer-events:auto}.hint{font-size:11px;color:#a3b2c8;line-height:1.65}.hint strong{color:#dce8fb;font-weight:500;font-size:12px}.tools{margin-left:auto;display:flex;gap:7px}.tools button{background:#101b2eeb}.state-pill{display:none!important}.drawer{position:fixed;z-index:8;right:0;top:0;bottom:0;width:min(400px,100vw);background:#0d1523;border-left:1px solid var(--line);padding:23px 25px;overflow:auto;transform:translateX(101%);visibility:hidden;transition:transform .26s cubic-bezier(.2,.8,.2,1),visibility .26s;box-shadow:-20px 0 70px #0006}.drawer.open{transform:none;visibility:visible}.drawer-head{position:sticky;top:-1px;background:#0d1523;z-index:2;padding:0 0 12px;display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
 .search-label{display:block;margin:0 0 6px 2px;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:#8fa7c4;text-transform:uppercase}
 .eotd-card{background:linear-gradient(135deg,rgba(110,198,255,.12),rgba(20,38,64,.7));border:1px solid rgba(110,198,255,.3);border-radius:14px;padding:12px 14px;margin-top:22px;margin-bottom:20px;display:flex;flex-direction:column;gap:6px;cursor:pointer;transition:all .2s ease;box-shadow:0 3px 12px rgba(0,0,0,.25)}
 .eotd-card:hover{background:linear-gradient(135deg,rgba(110,198,255,.2),rgba(24,48,82,.85));border-color:rgba(110,198,255,.55);transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.35)}
@@ -17,7 +37,7 @@
 .eotd-sym{font-size:22px;font-weight:750;color:#fff;line-height:1}
 .eotd-name{font-size:15px;font-weight:600;color:#e6f3ff}
 .eotd-fact{font-size:12.5px;color:#bed7f5;line-height:1.42;margin:0}
-.eotd-cta{width:100%;padding:0;text-align:left;background:none;border:0;font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;color:#6ec6ff;margin-top:2px}.drawer h2{font-size:25px;letter-spacing:-.03em;font-weight:550;margin:0}.section{padding:21px 0;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:0}.section h3{font-size:13px;margin:0 0 13px;font-weight:650}.section p,.section li{font-size:12px;line-height:1.65;color:#aebed3}.section p{margin:8px 0}.section ol{padding-left:19px;margin:8px 0}.search{height:46px;width:100%;background:#182338;border:1px solid #40546d;border-radius:9px;padding:0 13px;caret-color:#b8eaff;font-size:14px}.search::placeholder{color:#9aaec8}.results{max-height:260px;overflow:auto;margin-top:8px}.results:empty{display:none}.result{width:100%;text-align:left;display:flex;align-items:center;gap:10px;background:#131f31;border-radius:6px;margin-top:4px;border-color:#27394f}.result b{font-size:18px;width:28px;color:#bce9ff}.result span{font-size:12px}.result small{margin-left:auto;color:var(--muted)}.periods{display:grid;gap:7px}.period{min-height:51px;display:flex;align-items:center;gap:13px;text-align:left;background:#111e30;border-color:#334257;position:relative;overflow:hidden}.period:before{content:"";position:absolute;left:-4px;bottom:-25px;width:110px;height:70px;border:1px solid var(--pc);border-radius:50%;transform:rotate(-25deg);opacity:.25}.period[aria-pressed=true]{border-color:var(--pc);background:linear-gradient(100deg,color-mix(in srgb,var(--pc) 13%,#0d1726),#0d1726)}.period[aria-pressed=false]{opacity:.45}.period .pnum{font-size:22px;line-height:1;width:22px;color:var(--pc);font-weight:600}.period .ptext{font-size:12px}.period .ptext small{display:block;color:#abbbd0;font-size:10px;margin-top:3px}.period .pcount{margin-left:auto;font-size:12px;color:#bbcadf}.period .led{width:7px;height:7px;border:1px solid var(--pc);border-radius:50%}.period[aria-pressed=true] .led{background:var(--pc);box-shadow:0 0 8px color-mix(in srgb,var(--pc) 60%,transparent)}.row{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:46px;font-size:12px}.row select,.teach-row select{background:#192a40;border:1px solid #3a506b;border-radius:7px;padding:8px;max-width:165px;color:#edf4ff}.color-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#0b1626;border:1px solid #334257;border-radius:9px;padding:3px}.color-switch button{min-height:44px;padding:4px 5px;border:0;border-radius:6px;background:transparent;color:#a0b5ce;font-size:11px;font-weight:600;line-height:1.2;white-space:nowrap}.color-switch button:hover{background:#1b2b40;border-color:transparent}.color-switch button.is-active{background:#1d3a52;color:#d8f3ff;box-shadow:inset 0 0 0 1px #89d9fd}@media(max-width:360px){.row.color-row{flex-direction:column;align-items:stretch;gap:6px}.row.color-row .color-switch{width:100%}}.row input[type=range]{width:137px;accent-color:#89d9fd}.switch{width:43px;height:25px;min-height:25px;padding:2px;border-radius:15px;background:#2d3c50;flex:none;border:1px solid #637386}.switch:before{content:"";display:block;width:19px;height:19px;border-radius:50%;background:#d3dfed;transition:transform .2s}.switch[aria-pressed=true]{background:#376082;border-color:#89d9fd}.switch[aria-pressed=true]:before{transform:translateX(17px);background:#d4f3ff}.buttonrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.buttonrow button{flex:1;font-size:11px;white-space:nowrap}.mapkey{display:grid;gap:8px}.mapkey div{display:flex;gap:11px;align-items:center;font-size:12px}.mapkey b{display:flex;align-items:center;justify-content:center;width:36px;height:29px;border:1px solid #4c6784;border-radius:6px;color:#acd9f2}.mapkey span{color:#aebed3}.fine{font-size:10px!important;line-height:1.6!important;color:#90a2bd!important}.detail{position:absolute;z-index:6;right:23px;top:98px;bottom:92px;width:350px;overflow:auto;background:#0d1728;border:1px solid #415774;border-radius:14px;padding:22px;box-shadow:0 20px 60px #0006;scrollbar-width:thin;scrollbar-color:#435c76 #111827;display:none}.detail.open{display:block}.detailTop{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:relative}
+.eotd-cta{width:100%;padding:0;text-align:left;background:none;border:0;font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;color:#6ec6ff;margin-top:2px}.drawer h2{font-size:25px;letter-spacing:-.03em;font-weight:550;margin:0}.section{padding:21px 0;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:0}.section h3{font-size:13px;margin:0 0 13px;font-weight:650}.section p,.section li{font-size:12px;line-height:1.65;color:#aebed3}.section p{margin:8px 0}.section ol{padding-left:19px;margin:8px 0}.search{height:46px;width:100%;background:#182338;border:1px solid #40546d;border-radius:9px;padding:0 13px;caret-color:#b8eaff;font-size:14px}.search::placeholder{color:#9aaec8}.results{max-height:260px;overflow:auto;margin-top:8px}.results:empty{display:none}.result{width:100%;text-align:left;display:flex;align-items:center;gap:10px;background:#131f31;border-radius:6px;margin-top:4px;border-color:#27394f}.result b{font-size:18px;width:28px;color:#bce9ff}.result span{font-size:12px}.result small{margin-left:auto;color:var(--muted)}.periods{display:grid;gap:7px}.period{min-height:51px;display:flex;align-items:center;gap:13px;text-align:left;background:#111e30;border-color:#334257;position:relative;overflow:hidden}.period:before{content:"";position:absolute;left:-4px;bottom:-25px;width:110px;height:70px;border:1px solid var(--pc);border-radius:50%;transform:rotate(-25deg);opacity:.25}.period[aria-pressed=true]{border-color:var(--pc);background:linear-gradient(100deg,color-mix(in srgb,var(--pc) 13%,#0d1726),#0d1726)}.period[aria-pressed=false]{opacity:.45}.period .pnum{font-size:22px;line-height:1;width:22px;color:var(--pc);font-weight:600}.period .ptext{font-size:12px}.period .ptext small{display:block;color:#abbbd0;font-size:10px;margin-top:3px}.period .pcount{margin-left:auto;font-size:12px;color:#bbcadf}.period .led{width:7px;height:7px;border:1px solid var(--pc);border-radius:50%}.period[aria-pressed=true] .led{background:var(--pc);box-shadow:0 0 8px color-mix(in srgb,var(--pc) 60%,transparent)}.row{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:46px;font-size:12px}.row select,.teach-row select{background:#192a40;border:1px solid #3a506b;border-radius:7px;padding:8px;max-width:165px;color:#edf4ff}.color-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#0b1626;border:1px solid #334257;border-radius:9px;padding:3px}.color-switch button{min-height:44px;padding:4px 5px;border:0;border-radius:6px;background:transparent;color:#a0b5ce;font-size:11px;font-weight:600;line-height:1.2;white-space:nowrap}.color-switch button:hover{background:#1b2b40;border-color:transparent}.color-switch button.is-active{background:#1d3a52;color:#d8f3ff;box-shadow:inset 0 0 0 1px #89d9fd}@media(max-width:360px){.row.color-row{flex-direction:column;align-items:stretch;gap:6px}.row.color-row .color-switch{width:100%}}.row input[type=range]{width:137px}.switch{width:43px;height:25px;min-height:25px;padding:2px;border-radius:15px;background:#2d3c50;flex:none;border:1px solid #637386}.switch:before{content:"";display:block;width:19px;height:19px;border-radius:50%;background:#d3dfed;transition:transform .2s}.switch[aria-pressed=true]{background:#376082;border-color:#89d9fd}.switch[aria-pressed=true]:before{transform:translateX(17px);background:#d4f3ff}.buttonrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.buttonrow button{flex:1;font-size:11px;white-space:nowrap}.mapkey{display:grid;gap:8px}.mapkey div{display:flex;gap:11px;align-items:center;font-size:12px}.mapkey b{display:flex;align-items:center;justify-content:center;width:36px;height:29px;border:1px solid #4c6784;border-radius:6px;color:#acd9f2}.mapkey span{color:#aebed3}.fine{font-size:10px!important;line-height:1.6!important;color:#90a2bd!important}.detail{position:absolute;z-index:6;right:23px;top:98px;bottom:92px;width:350px;overflow:auto;background:#0d1728;border:1px solid #415774;border-radius:14px;padding:22px;box-shadow:0 20px 60px #0006;display:none}.detail.open{display:block}.detailTop{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:relative}
 .detailTop .symbol{justify-self:start}
 .detailTop .detail-nav-arrows{justify-self:center;display:inline-flex;align-items:center;gap:3px;background:rgba(10,18,32,.75);border:1px solid rgba(137,217,253,.22);border-radius:20px;padding:3px;box-shadow:inset 0 1px 3px rgba(0,0,0,.3);z-index:2}
 .detailTop .detail-head-actions{justify-self:end}
@@ -77,8 +97,7 @@ body.teaching .headnote{opacity:0;transform:translateY(-12px);transition:opacity
 .detail button,.thumb-bar button,.teach-head-actions button,.table-nav button{touch-action:manipulation}
 .detail .sheet-handle{touch-action:none}
 .sheet-icon-expand{transition:transform .24s cubic-bezier(.2,.9,.3,1)}
-.flat-filters{display:flex;gap:5px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:2px 0}
-.flat-filters::-webkit-scrollbar{display:none}
+.flat-filters{display:flex;gap:5px;align-items:center;overflow-x:auto;padding:2px 0}
 .flat-filter{font-size:11px;font-weight:600;padding:5px 11px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#a0b5ce;cursor:pointer;white-space:nowrap;touch-action:manipulation;transition:all .18s ease}
 .flat-filter:hover{background:rgba(137,217,253,.12);color:#edf4ff;border-color:rgba(137,217,253,.35)}
 .flat-filter.is-active{background:#1b3854;color:#89d9fd;border-color:#89d9fd;box-shadow:0 0 10px rgba(137,217,253,.28)}
@@ -293,6 +312,11 @@ body.wfb-on #loader{display:none!important}
 .study-btn,.study-dialog select,.study-dialog input[type=number]{background:#1b304a;color:#edf4ff;border:1px solid #4f718e;border-radius:9px;min-height:40px;padding:4px 9px;font:inherit;touch-action:manipulation}
 .study-btn[aria-pressed=true]{background:#284e71;border-color:#94d8ff}
 .study-dialog button:focus-visible,.study-dialog input:focus-visible,.study-dialog select:focus-visible,.study-dialog a:focus-visible{outline:2px solid #aadfff;outline-offset:2px}
+.share-dialog{width:min(440px,calc(100% - 24px))}
+.share-dialog label{display:grid;gap:6px}
+.share-dialog input{width:100%;min-height:44px;padding:8px 10px;border:1px solid #4f718e;border-radius:9px;background:#1b304a;color:#edf4ff;font:inherit}
+.share-status{font-size:12px;color:#a7dbff}
+.share-status:empty{margin:0}
 .study-check{display:inline-flex;align-items:center;gap:6px;min-height:40px}
 .study-chart{display:grid;grid-template-columns:2ch minmax(0,1fr);gap:8px;font-variant-numeric:tabular-nums}
 .study-axis{height:120px;display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:11px;color:#bed3e9}
@@ -351,18 +375,40 @@ body.wfb-on #loader{display:none!important}
 .projection-picker{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-block:8px}
 .projection-picker select{max-width:100%}
 .projection-scroll{overflow:auto;overscroll-behavior-inline:contain}
-.janet-grid,.nuclide-grid{display:grid;width:max-content;gap:3px;padding:4px}
+.janet-grid,.classic-grid,.nuclide-grid{display:grid;width:max-content;gap:3px;padding:4px}
 .janet-grid{grid-template-columns:repeat(32,34px);grid-template-rows:24px repeat(8,40px)}
+.classic-grid{grid-template-columns:repeat(18,34px);grid-template-rows:24px repeat(9,40px)}
 .nuclide-grid{width:100%;min-width:316px;grid-template-columns:22px repeat(11,minmax(24px,1fr));grid-template-rows:repeat(8,29px) 20px;gap:2px}
 .projection-cell{display:grid;place-content:center;min-height:0;padding:0;border:1px solid #435975;border-radius:6px;color:#eff8ff;background:#172b44;font-family:inherit;font-size:13px;font-weight:650;line-height:1.1;cursor:pointer;touch-action:manipulation}
 .projection-cell small{font-size:10px;font-weight:400;color:#c5d8ed}
 .projection-cell[aria-pressed=true]{border:2px solid #beeaff;background:#285174}
 .projection-axis{display:grid;place-items:center;font-size:11px;color:#c5d8ed;text-align:center;border-bottom:1px solid #435975}
-.janet-grid .projection-cell[data-column-block="f"]{background:#2b224c}
-.janet-grid .projection-cell[data-column-block="d"]{background:#26364b}
-.janet-grid .projection-cell[data-column-block="p"]{background:#183c43}
-.janet-grid .projection-cell[aria-pressed=true]{background:#285174}
+.projection-cell[data-column-block="f"]{background:#2b224c}
+.projection-cell[data-column-block="d"]{background:#26364b}
+.projection-cell[data-column-block="p"]{background:#183c43}
+.projection-cell[aria-pressed=true]{background:#285174}
 .nuclide-space{border:1px solid #243952;border-radius:4px}
+
+@media (forced-colors: none) {
+  :root {
+    --button-raised: inset 0 1px 0 #e7f6ff21, inset 0 -1px 0 #02091470, 0 2px 3px #02091460;
+    --button-pressed: inset 0 1px 3px #02091499, inset 0 -1px 0 #e7f6ff14;
+  }
+
+  :is(.iconbtn,.sphere-nav-btn,.table-nav-btn,.study-btn,.teach-action-btn,
+      .detail button.iconbtn,.teach-head-actions button.iconbtn):not(:disabled) {
+    box-shadow: var(--button-raised);
+  }
+
+  :is(.view-mode-btn,.thumb-btn):is(:hover,.is-active) {
+    box-shadow: var(--button-raised);
+  }
+
+  button:is(.iconbtn,.sphere-nav-btn,.table-nav-btn,.study-btn,.teach-action-btn,
+      .view-mode-btn,.thumb-btn):not(:disabled):is(:active,[aria-pressed="true"],.is-active) {
+    box-shadow: var(--button-pressed);
+  }
+}
 </style>
 
 <!-- Embedded Three.js r180 and OrbitControls: The MIT License
@@ -406,7 +452,20 @@ THE SOFTWARE.
 <li data-cs="Formativní zpětná vazba a práce s chybou. Postupná nápověda ti pomůže udělat další krok. V misi můžeš volbu před potvrzením změnit. Po chybě dostaneš další vodítko a můžeš odpověď opravit." data-en="Formative feedback and learning from mistakes. Step-by-step hints help you work out what to try next. In a mission, you can change your choice before confirming it. After a mistake, you get a clue and can try again.">Formativní zpětná vazba a práce s chybou. Postupná nápověda ti pomůže udělat další krok. V misi můžeš volbu před potvrzením změnit. Po chybě dostaneš další vodítko a můžeš odpověď opravit.</li>
 </ul><h4 data-cs="Co odpovídá fyzice" data-en="The physical meaning">Co odpovídá fyzice</h4><p data-cs="Protonové číslo, konfigurace a počet elektronů v jednotlivých slupkách popisují neutrální atom v základním stavu podle datového zdroje. Součet elektronů se kontroluje proti protonovému číslu." data-en="Atomic number, configuration and shell populations describe a neutral ground-state atom according to the data source. Electron totals are checked against atomic numbers.">Protonové číslo, konfigurace a počet elektronů v jednotlivých slupkách popisují neutrální atom v základním stavu podle datového zdroje. Součet elektronů se kontroluje proti protonovému číslu.</p><p data-cs="Elipsy a koule znázorňují uspořádání prvků v periodické soustavě. Orbital je kvantový stav popsaný vlnovou funkcí. Velikosti sektorů ani vzdálenosti mezi nimi nejsou fyzikální veličinou." data-en="The ellipses and sphere show how the elements are arranged in the periodic table. An orbital is a quantum state described by a wave function. The sizes of sectors and distances between them do not measure physical quantities.">Elipsy a koule znázorňují uspořádání prvků v periodické soustavě. Orbital je kvantový stav popsaný vlnovou funkcí. Velikosti sektorů ani vzdálenosti mezi nimi nejsou fyzikální veličinou.</p><p class="fine" data-cs="Blokové zařazení La–Yb / Ac–No a Lu / Lr přebírá konvenci zdroje; u hranice d/f existují různé tabulkové konvence. U velmi těžkých prvků jsou některé údaje teoreticky předpovězené." data-en="This table places La–Yb and Ac–No in the f block, and Lu and Lr in the d block. Other tables use different conventions at this boundary. Some properties of very heavy elements are theoretical predictions.">Blokové zařazení La–Yb / Ac–No a Lu / Lr přebírá konvenci zdroje; u hranice d/f existují různé tabulkové konvence. U velmi těžkých prvků jsou některé údaje teoreticky předpovězené.</p><h4 data-cs="Databáze a zdroje" data-en="Database &amp; sources">Databáze a zdroje</h4><p><a href="https://ciaaw.org/atomic-weights.htm">CIAAW · Standard Atomic Weights 2024</a> · <a href="https://chemdata.nist.gov/dokuwiki/lib/exe/fetch.php?media=chemdata%3Aasms2023%3Aasms2023_flyer_prepress.pdf">NIST SP 966 (2022)</a></p><p id="databaseStatus">Vložená databáze: 118 prvků.</p><p class="fine"><a href="https://github.com/Bowserinator/Periodic-Table-JSON" target="_blank" rel="noopener">Bowserinator / Periodic-Table-JSON</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a><span data-cs=". Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor." data-en=". The application includes selected fields from the database. The author added the Czech element names.">. Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor.</span></p><p class="fine"><a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener"><span data-cs="IUPAC: periodická soustava" data-en="IUPAC periodic table">IUPAC: periodická soustava</span></a> · <a href="https://goldbook.iupac.org/terms/view/A00500" target="_blank" rel="noopener"><span data-cs="IUPAC: atomový orbital" data-en="IUPAC definition of atomic orbital">IUPAC: atomový orbital</span></a><span data-cs=". Model i záložní databáze fungují bez internetu." data-en=". The model and built-in database work offline.">. Model i záložní databáze fungují bez internetu.</span></p><p class="fine"><span data-cs="Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT." data-en="Three.js r180 and OrbitControls are built into this page. Copyright © 2010–2025 three.js authors, MIT licence.">Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT.</span> <a href="https://threejs.org/license" target="_blank" rel="noopener">threejs.org/license</a></p></div></details><section class="section" id="teach"><h3 class="tb-lbl" data-cs="Výukové 3D mise" data-en="Interactive 3D Missions">Výukové 3D mise</h3><p class="fine tb-lbl" data-cs="Hledání prvků v 3D modelu pro žáky od 13 do 19 let." data-en="Find elements in the 3D model. Missions are designed for students aged 13 to 19.">Hledání prvků v 3D modelu pro žáky od 13 do 19 let.</p><button type="button" id="teachBtn" class="teach-launch-btn"><svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px;fill:currentColor;vertical-align:-2px;margin-right:6px;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span class="tb-lbl" data-cs="Spustit výukové mise" data-en="Start 3D Missions">Spustit výukové mise</span></button><button type="button" class="teach-launch-btn" id="openStudyLabs" aria-haspopup="dialog" data-cs="Výukové laboratoře" data-en="Learning labs">Výukové laboratoře</button> <button type="button" class="teach-launch-btn" id="openStudyProjections" aria-haspopup="dialog" data-cs="Další pohledy" data-en="More views">Další pohledy</button></section><section class="section" id="install"><h3 id="installTitle">Nainstalovat na plochu</h3><p id="installNote">Aplikace funguje i bez internetu.</p><div id="installBox"><button type="button" id="installBtn" hidden>Nainstalovat</button><ol id="installSteps" hidden><li>Otevřete v Safari stránku s aplikací.</li><li>Klepněte na tlačítko Sdílet.</li><li>Zvolte Přidat na plochu.</li><li>Potvrďte Přidat.</li></ol></div></section><details class="fold"><summary>O autorovi</summary><div class="fold-body"><p><strong>Luděk Sušický</strong></p><p>Biolog, středoškolský a vysokoškolský učitel informatických předmětů</p><div class="author-links"><a href="mailto:ludek.susicky@gmail.com">ludek.susicky@gmail.com</a><a href="https://x.com/ludeksusicky" target="_blank" rel="noopener">X: @ludeksusicky</a><a href="https://www.linkedin.com/in/ludek-susicky/" target="_blank" rel="noopener">LinkedIn: Luděk Sušický</a></div><p>Aplikace byla vytvořena na počest Dmitrije Ivanoviče Mendělejeva jako osobní pocta autorovu oblíbenému a hluboce váženému vědci u příležitosti blížícího se 120. výročí jeho úmrtí (1907–2027). Je zároveň ukázkou moderní SPA (Single Page Application) v jediném souboru, vytvořené v GPT-6.2 Astra.</p><p><strong>MIT © 2026 Luděk Sušický</strong></p><p class="fine">Licence MIT platí pro vlastní kód aplikace. Three.js a OrbitControls mají vlastní licenci MIT; převzatá databáze zůstává pod CC BY-SA 3.0. Úplné znění je v souboru LICENSE v repozitáři aplikace.</p><p><a class="drawer-privacy" href="privacy.html" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px;margin-right:6px;stroke:currentColor;fill:none;stroke-width:2;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span class="tb-lbl" data-cs="Ochrana soukromí · Privacy Policy" data-en="Privacy Policy · Ochrana soukromí">Ochrana soukromí · Privacy Policy</span></a></p></div></details><a class="drawer-github" href="https://github.com/siberius/new-elementa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.74.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg><span>GitHub · siberius/new-elementa</span></a></nav><button class="scrim" id="teachScrim" hidden aria-label="Zavřít"></button><div class="modal-layer" id="teachModal" role="dialog" aria-modal="true" aria-labelledby="teachTitle" hidden><div class="teach-card"><div class="teach-head"><div class="teach-head-title"><svg class="icon" viewBox="0 0 24 24" style="width:20px;height:20px;fill:#64b5f6;flex-shrink:0;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><h3 id="teachTitle" data-cs="Výukové 3D mise" data-en="3D learning missions">Výukové 3D mise</h3></div><span class="teach-mode-label" id="teachModeLabel"></span><div class="teach-head-actions"><button type="button" class="iconbtn" id="teachLanguage" lang="en" aria-label="EN – Přepnout do angličtiny">EN</button><button class="iconbtn" id="teachToggle" aria-label="Připnout nahoru do 3D" title="Připnout nahoru do 3D"><svg class="icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><button class="iconbtn" id="teachClose" aria-label="Zavřít" title="Zavřít"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="teach-tabs" id="teachTabs"><button type="button" class="teach-tab-btn is-active" data-tm="zs"><span class="tab-badge" data-cs="ZŠ" data-en="13–15">ZŠ</span><strong data-cs="Objevitel" data-en="Explorer">Objevitel</strong><small data-cs="Výběr prvku" data-en="Identify an element">Výběr prvku</small></button><button type="button" class="teach-tab-btn" data-tm="ss"><span class="tab-badge" data-cs="SŠ" data-en="16–19">SŠ</span><strong data-cs="Analytik" data-en="Analyst">Analytik</strong><small data-cs="Zdůvodnění volby" data-en="Explain your choice">Zdůvodnění volby</small></button><button type="button" class="teach-tab-btn" data-tm="research"><strong data-cs="Badatel" data-en="Investigator">Badatel</strong><small data-cs="Porovnání dat" data-en="Compare data">Porovnání dat</small></button><button type="button" class="teach-tab-btn" data-tm="defence"><strong data-cs="Obhájce modelu" data-en="Model defender">Obhájce modelu</strong><small data-cs="Důkazy napříč pohledy" data-en="Evidence across views">Důkazy napříč pohledy</small></button><button type="button" class="teach-tab-btn" data-tm="flat"><span class="tab-badge">3D</span><strong data-cs="3D Periodická tabulka" data-en="3D periodic table">3D Periodická tabulka</strong><small data-cs="Prostorová tabulka a filtry" data-en="Spatial table and filters">Prostorová tabulka a filtry</small></button><button type="button" class="teach-tab-btn" data-tm="stats"><span class="tab-badge"><svg class="icon" viewBox="0 0 24 24" style="width:13px;height:13px;stroke-width:2;vertical-align:-1px;"><path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-4"/><path d="M4 3h16v6a8 8 0 0 1-7.1 7.95M12 17v4M8 21h8"/></svg></span><strong data-cs="Moje skóre" data-en="My score">Moje skóre</strong><small data-cs="Přehled pokroku" data-en="Progress overview">Přehled pokroku</small></button></div><div class="teach-body" id="teachBody"></div></div></div><div class="flat" id="flat" hidden><div class="flat-bar"><strong id="flatTitle">Periodická tabulka</strong><div class="flat-filters" id="flatFilters" role="toolbar" aria-label="Filtrovat podle bloku"><button type="button" class="flat-filter is-active" data-blk="all" data-cs="Vše" data-en="All">Vše</button><button type="button" class="flat-filter" data-blk="s" data-cs="s-blok" data-en="s-block">s-blok</button><button type="button" class="flat-filter" data-blk="p" data-cs="p-blok" data-en="p-block">p-blok</button><button type="button" class="flat-filter" data-blk="d" data-cs="d-blok" data-en="d-block">d-blok</button><button type="button" class="flat-filter" data-blk="f" data-cs="f-blok" data-en="f-block">f-blok</button></div><input class="search flat-search" id="flatSearch" type="search" autocomplete="off" placeholder="Značka, název nebo protonové číslo" aria-label="Hledat v periodické tabulce"><span class="flat-count" id="flatCount" aria-live="polite"></span><button class="iconbtn" id="flatClose" aria-label="Zavřít"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="flat-scroll" id="flatScroll"><div class="flat-grid" id="flatGrid"></div></div></div>
 <div class="selection-status" role="status" id="selectionStatus"></div>
-<section class="detail" id="detail" aria-label="Detail vybraného prvku"><button type="button" class="sheet-handle" id="sheetHandle" aria-controls="detail" aria-label="Změnit výšku panelu"><span class="sheet-pill"></span></button><div class="detailTop"><div class="symbol"><small id="atomicNumber"></small><span id="symbol"></span></div><div class="detail-nav-arrows"><button type="button" class="iconbtn detail-nav-btn" id="previous" title="Předchozí prvek (←)" aria-label="Předchozí prvek"><svg class="icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="iconbtn detail-nav-btn" id="next" title="Následující prvek (→)" aria-label="Následující prvek"><svg class="icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div><div class="detail-head-actions"><button class="iconbtn" id="shareDetail" title="Sdílet prvek" aria-label="Sdílet prvek"><svg class="icon" viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button><button class="iconbtn sheet-toggle-btn" id="sheetExpand" aria-label="Přepnout velikost panelu"><svg class="icon sheet-icon-expand" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button><button class="iconbtn" id="closeDetail" aria-label="Zavřít detail"><svg class="icon" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></div><h2 id="elementName" tabindex="-1"></h2><p class="subtitle" id="englishName"></p><div class="tags" id="tags"></div><div class="detail-body" id="detailBody"><div class="detail-actions"><button class="iconbtn" id="focusElement" title="Zaostřit na prvek" aria-label="Zaostřit na prvek"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><span class="focus-element-label" data-cs="Zaostřit na prvek" data-en="Focus on element">Zaostřit na prvek</span></button><button class="iconbtn" id="unfoldDetail" title="Rozložit / složit model" aria-label="Rozložit model"><svg class="icon" viewBox="0 0 24 24"><path d="m2 17 10 5 10-5M2 12l10 5 10-5M12 2 2 7l10 5 10-5z"/></svg></button></div><section class="learning"><h3>Objevuj souvislosti</h3><div class="learning-segment" role="group" aria-label="Režim souvislostí"><button type="button" class="learn-btn" data-learn="period" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="12" r="2.5" fill="currentColor"/><circle cx="17" cy="12" r="2.5" fill="currentColor"/></svg><span data-cs="Perioda" data-en="Period">Perioda</span></button><button type="button" class="learn-btn" data-learn="group" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="7" r="2.5" fill="currentColor"/><circle cx="12" cy="17" r="2.5" fill="currentColor"/></svg><span data-cs="Skupina / řada" data-en="Group / series">Skupina / řada</span></button><button type="button" class="learn-btn" data-learn="pair" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="M7 16V8m0 0l-3 3m3-3l3 3M17 8v8m0 0l-3-3m3 3l3-3" stroke="currentColor" stroke-width="1.8"/></svg><span>Srovnat</span></button></div><p id="learningText"></p></section><div class="relation" id="relation" hidden></div><dl class="facts" id="facts"></dl><h3>Elektronová konfigurace · základní stav</h3><div class="config" id="config"></div><button type="button" class="study-btn" id="hydrogenOpen" aria-haspopup="dialog" data-cs="Orbital vodíku" data-en="Hydrogen orbital" hidden>Orbital vodíku</button><h3>Elektrony v jednotlivých slupkách</h3><div id="shells"></div><p class="fine" id="shellNote"></p><p class="fine">Neutrony závisejí na konkrétním izotopu. Z průměrné atomové hmotnosti jejich počet neurčujeme.</p><div class="source" id="detailSource"></div></div></section>
+<section class="detail" id="detail" aria-label="Detail vybraného prvku"><button type="button" class="sheet-handle" id="sheetHandle" aria-controls="detail" aria-label="Změnit výšku panelu"><span class="sheet-pill"></span></button><div class="detailTop"><div class="symbol"><small id="atomicNumber"></small><span id="symbol"></span></div><div class="detail-nav-arrows"><button type="button" class="iconbtn detail-nav-btn" id="previous" title="Předchozí prvek (←)" aria-label="Předchozí prvek"><svg class="icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="iconbtn detail-nav-btn" id="next" title="Následující prvek (→)" aria-label="Následující prvek"><svg class="icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div><div class="detail-head-actions"><button class="iconbtn" id="shareDetail" type="button" title="Sdílet prvek" aria-label="Sdílet prvek"><svg class="icon" viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button><button class="iconbtn sheet-toggle-btn" id="sheetExpand" aria-label="Přepnout velikost panelu"><svg class="icon sheet-icon-expand" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button><button class="iconbtn" id="closeDetail" aria-label="Zavřít detail"><svg class="icon" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></div><h2 id="elementName" tabindex="-1"></h2><p id="shareStatus" class="share-status" role="status"></p><p class="subtitle" id="englishName"></p><div class="tags" id="tags"></div><div class="detail-body" id="detailBody"><div class="detail-actions"><button class="iconbtn" id="focusElement" title="Zaostřit na prvek" aria-label="Zaostřit na prvek"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><span class="focus-element-label" data-cs="Zaostřit na prvek" data-en="Focus on element">Zaostřit na prvek</span></button><button class="iconbtn" id="unfoldDetail" title="Rozložit / složit model" aria-label="Rozložit model"><svg class="icon" viewBox="0 0 24 24"><path d="m2 17 10 5 10-5M2 12l10 5 10-5M12 2 2 7l10 5 10-5z"/></svg></button></div><section class="learning"><h3>Objevuj souvislosti</h3><div class="learning-segment" role="group" aria-label="Režim souvislostí"><button type="button" class="learn-btn" data-learn="period" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="12" r="2.5" fill="currentColor"/><circle cx="17" cy="12" r="2.5" fill="currentColor"/></svg><span data-cs="Perioda" data-en="Period">Perioda</span></button><button type="button" class="learn-btn" data-learn="group" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="7" r="2.5" fill="currentColor"/><circle cx="12" cy="17" r="2.5" fill="currentColor"/></svg><span data-cs="Skupina / řada" data-en="Group / series">Skupina / řada</span></button><button type="button" class="learn-btn" data-learn="pair" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="M7 16V8m0 0l-3 3m3-3l3 3M17 8v8m0 0l-3-3m3 3l3-3" stroke="currentColor" stroke-width="1.8"/></svg><span>Srovnat</span></button></div><p id="learningText"></p></section><div class="relation" id="relation" hidden></div><dl class="facts" id="facts"></dl><h3>Elektronová konfigurace · základní stav</h3><div class="config" id="config"></div><button type="button" class="study-btn" id="hydrogenOpen" aria-haspopup="dialog" data-cs="Orbital vodíku" data-en="Hydrogen orbital" hidden>Orbital vodíku</button><h3>Elektrony v jednotlivých slupkách</h3><div id="shells"></div><p class="fine" id="shellNote"></p><p class="fine">Neutrony závisejí na konkrétním izotopu. Z průměrné atomové hmotnosti jejich počet neurčujeme.</p><div class="source" id="detailSource"></div></div></section>
+<dialog id="shareDialog" class="study-dialog share-dialog" aria-labelledby="shareTitle">
+  <header class="study-head">
+    <h2 id="shareTitle" data-cs="Sdílet prvek" data-en="Share element">Sdílet prvek</h2>
+    <form method="dialog">
+      <button class="study-btn" data-cs="Zavřít" data-en="Close">Zavřít</button>
+    </form>
+  </header>
+  <p data-cs="Zkopírujte označený odkaz." data-en="Copy the selected link.">Zkopírujte označený odkaz.</p>
+  <label>
+    <span data-cs="Odkaz na prvek" data-en="Element link">Odkaz na prvek</span>
+    <input id="shareLink" type="url" readonly autofocus>
+  </label>
+</dialog>
 <dialog id="studyDialog" class="study-dialog" aria-labelledby="studyTitle">
   <header class="study-head">
     <h2 id="studyTitle"></h2>
@@ -426,17 +485,21 @@ THE SOFTWARE.
   </section>
   <section id="studyProjections" hidden>
     <div class="study-actions" id="projectionNav" role="group" aria-labelledby="studyTitle">
-      <button type="button" class="study-btn" data-projection="janet" aria-pressed="true" data-cs="Janetova tabulka" data-en="Janet table">Janetova tabulka</button>
-      <button type="button" class="study-btn" data-projection="nuclides" aria-pressed="false" data-cs="Mapa nuklidů" data-en="Chart of nuclides">Mapa nuklidů</button>
+      <button type="button" class="study-btn" data-projection="janet" aria-pressed="true" aria-controls="janetGrid" data-cs="Janetova tabulka" data-en="Janet table">Janetova tabulka</button>
+      <button type="button" class="study-btn" data-projection="classic" aria-pressed="false" aria-controls="classicGrid" data-cs="Klasická tabulka" data-en="Standard table">Klasická tabulka</button>
+      <button type="button" class="study-btn" data-projection="nuclides" aria-pressed="false" aria-controls="projectionNuclides" data-cs="Mapa nuklidů" data-en="Chart of nuclides">Mapa nuklidů</button>
     </div>
     <p class="study-result" id="projectionResult" role="status"></p>
     <button type="button" class="study-btn" id="projectionDetail" data-cs="Otevřít kartu prvku" data-en="Open element details">Otevřít kartu prvku</button>
-    <section id="projectionJanet">
-      <p data-cs="Janetova tabulka řadí prvky do osmi řádků podle idealizovaného pořadí zaplňování podslupek. Podívejte se, kam se přesunulo helium a co se stalo s jeho protonovým číslem." data-en="The Janet table arranges elements into eight rows using an idealized subshell filling order. Find helium and check what happened to its atomic number.">Janetova tabulka řadí prvky do osmi řádků podle idealizovaného pořadí zaplňování podslupek. Podívejte se, kam se přesunulo helium a co se stalo s jeho protonovým číslem.</p>
+    <section id="projectionTables">
+      <p data-cs="Janetova tabulka řadí prvky podle idealizovaného pořadí zaplňování podslupek. Vyberte helium a přepněte tabulku. Co se změní na jeho poloze a co na protonovém čísle?" data-en="The Janet table uses an idealized order of subshell filling. Select helium and switch tables. What changes about its position and its atomic number?">Janetova tabulka řadí prvky podle idealizovaného pořadí zaplňování podslupek. Vyberte helium a přepněte tabulku. Co se změní na jeho poloze a co na protonovém čísle?</p>
       <label class="projection-picker"><span data-cs="Vybrat prvek" data-en="Choose an element">Vybrat prvek</span> <select id="projectionElement"></select></label>
       <p class="fine" data-cs="Tabulkou lze posouvat do stran." data-en="Scroll sideways to see the rest of the table.">Tabulkou lze posouvat do stran.</p>
       <div class="projection-scroll" id="janetScroll">
         <div class="janet-grid" id="janetGrid" role="group"></div>
+      </div>
+      <div class="projection-scroll" id="classicScroll" hidden>
+        <div class="classic-grid" id="classicGrid" role="group"></div>
       </div>
       <p class="fine"><a href="https://publications.iupac.org/ci/2007/2902/mar07.pdf#page=24" target="_blank" rel="noopener" data-cs="Chemistry International · Janetova tabulka" data-en="Chemistry International · Janet table">Chemistry International · Janetova tabulka</a></p>
     </section>
@@ -775,6 +838,8 @@ function weightLabel(weight, english) {
     var t=document.getElementById("wfbTitle");
     try{t.setAttribute("tabindex","-1");t.focus({preventScroll:true})}catch(e){}
     buildFallbackTable();
+    var linkedElement=/^#element-(\d{1,3})$/.exec(location.hash);
+    if(linkedElement)document.querySelector('#wfbTable [data-n="'+Number(linkedElement[1])+'"]')?.click();
   }
   document.getElementById("wfbRetry").onclick=function(){location.reload()};
   document.getElementById("wfbDetailClose").onclick=function(){document.getElementById("wfbDetail").hidden=true};
@@ -4709,14 +4774,15 @@ function calcSphereCoords(element) {
   const pos = new A(radius*Math.sin(theta)*Math.cos(phi), radius*Math.cos(theta), radius*Math.sin(theta)*Math.sin(phi));
   return {pos, norm:pos.clone().normalize()};
 }
-function calcTableCoords(el){
-var p=el.period,g=el.group,n=el.number,b=el.block,col=1,row=p;
-if(b==="f"||(p===6&&n>=57&&n<=70)||(p===7&&n>=89&&n<=102)){
-if(p===6){row=8;col=3+(n-57)}
-else{row=9;col=3+(n-89)}
-}else{
-col=g;row=p;
+function classicTableCell(el){
+  const {period,group,number,block}=el;
+  if(block==="f"||(period===6&&number>=57&&number<=70)||(period===7&&number>=89&&number<=102)){
+    return period===6?{col:3+number-57,row:8}:{col:3+number-89,row:9};
+  }
+  return {col:group,row:period};
 }
+function calcTableCoords(el){
+var {col,row}=classicTableCell(el);
 var colSpacing=.82,rowSpacing=.86;
 var x=(col-9.5)*colSpacing;
 var y=(4.0-row)*rowSpacing;
@@ -5181,6 +5247,9 @@ window.addEventListener("popstate",function(){
   if(modalBackPending){
     // Uživatel mezitím mohl otevřít další panel.
     modalBackPending = false;
+  }else if(ie("shareDialog").open){
+    ie("shareDialog").close();
+    popModalState("share");
   }else if(ie("studyDialog").open){
     ie("studyDialog").close();
     popModalState("study");
@@ -5210,8 +5279,57 @@ qe.addEventListener("start",()=>{
   $c=!0;Jc=performance.now();Ps=0;qe.autoRotate=!1;jt=null;Ui=null;
 });
 qe.addEventListener("end",()=>{$c=!1;Jc=performance.now();});
-function Ld(){invalidateModel();let r0=ft.aspect;ft.aspect=Qt.clientWidth/Qt.clientHeight,ft.updateProjectionMatrix(),Bt.setSize(Qt.clientWidth,Qt.clientHeight,!1),pd?(Oi("perspective",!1),pd=!1):(r0>1.5!==ft.aspect>1.5)&&Oi("perspective"),it&&requestAnimationFrame(Id)}new ResizeObserver(Ld).observe(Qt);Ld();function In(i){var wasOpen=ie("menu").classList.contains("open");ie("menu").classList.toggle("open",i),ie("menuScrim").hidden=!i,ie("menu").inert=!i,ie("menuButton").setAttribute("aria-expanded",String(i));if(i){!wasOpen&&pushModalState("menu");var m=ie("menu"),target=matchMedia("(pointer:fine)").matches?ie("search"):ie("closeMenu");target.focus({preventScroll:!0});setTimeout(function(){if(m.classList.contains("open")&&!m.contains(document.activeElement))target.focus({preventScroll:!0})},300)}else{wasOpen&&popModalState("menu");ie("menuButton").focus({preventScroll:!0})}}ie("menuButton").onclick=()=>In(!0);ie("closeMenu").onclick=()=>In(!1);ie("menuScrim").onclick=()=>In(!1);function dl(){var origin=searchDetailOrigin;searchDetailOrigin=null;ie("selectionStatus").textContent="";var wasOpen=ie("detail").classList.contains("open");var _focusInDetail=ie("detail").contains(document.activeElement);ie("detail").classList.remove("open","sheet-peek","sheet-half","sheet-full"),ie("detail").style.height="",ie("detail").style.maxHeight="",ie("detail").style.transform="",it=null,vn="none",Us=0,Ui&&(ul(Ui.pos,Ui.target,.5),Ui=null),Fi(),ln(),updateThumbBar();if(origin===ie("search")&&wasOpen){In(!0);origin.focus({preventScroll:!0})}wasOpen&&popModalState("detail");if(origin!==ie("search")&&origin?.offsetWidth&&wasOpen){origin.focus({preventScroll:!0})}else if(_focusInDetail&&origin!==ie("search")){ie("menuButton").focus({preventScroll:!0})}}ie("closeDetail").onclick=dl;
-var shareBtn=ie("shareDetail");if(shareBtn){shareBtn.onclick=()=>{triggerHaptic(16);if(!it)return;var title=`${Gr(it)} (${it.symbol}) · New Elementa`,text=Xe(`Prozkoumej 3D prostorový model prvku ${Gr(it)} (Z=${it.number}, ${it.symbol}) v aplikaci New Elementa!` ,`Explore the 3D atomic model of ${it.name} (Z=${it.number}, ${it.symbol}) in New Elementa!`),url=window.location.href.split("#")[0]+`#element-${it.number}`;if(navigator.share){navigator.share({title:title,text:text,url:url}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(`${title} - ${url}`).then(()=>{shareBtn.setAttribute("title",Xe("Odkaz zkopírován do schránky!","Link copied to clipboard!"));setTimeout(()=>shareBtn.setAttribute("title",Xe("Sdílet prvek","Share element")),2500)}).catch(()=>{})}else{window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text+" "+url)}`,"_blank")}};}function gx(i){ie("facts").replaceChildren();for(let[e,t]of i){let n=document.createElement("div"),s=document.createElement("dt"),r=document.createElement("dd");s.textContent=e,r.textContent=t,n.append(s,r),ie("facts").append(n)}}function _x(configuration){
+function Ld(){invalidateModel();let r0=ft.aspect;ft.aspect=Qt.clientWidth/Qt.clientHeight,ft.updateProjectionMatrix(),Bt.setSize(Qt.clientWidth,Qt.clientHeight,!1),pd?(Oi("perspective",!1),pd=!1):(r0>1.5!==ft.aspect>1.5)&&Oi("perspective"),it&&requestAnimationFrame(Id)}new ResizeObserver(Ld).observe(Qt);Ld();function In(i){var wasOpen=ie("menu").classList.contains("open");ie("menu").classList.toggle("open",i),ie("menuScrim").hidden=!i,ie("menu").inert=!i,ie("menuButton").setAttribute("aria-expanded",String(i));if(i){!wasOpen&&pushModalState("menu");var m=ie("menu"),target=matchMedia("(pointer:fine)").matches?ie("search"):ie("closeMenu");target.focus({preventScroll:!0});setTimeout(function(){if(m.classList.contains("open")&&!m.contains(document.activeElement))target.focus({preventScroll:!0})},300)}else{wasOpen&&popModalState("menu");ie("menuButton").focus({preventScroll:!0})}}ie("menuButton").onclick=()=>In(!0);ie("closeMenu").onclick=()=>In(!1);ie("menuScrim").onclick=()=>In(!1);function dl(){clearShareStatus();var origin=searchDetailOrigin;searchDetailOrigin=null;ie("selectionStatus").textContent="";var wasOpen=ie("detail").classList.contains("open");var _focusInDetail=ie("detail").contains(document.activeElement);ie("detail").classList.remove("open","sheet-peek","sheet-half","sheet-full"),ie("detail").style.height="",ie("detail").style.maxHeight="",ie("detail").style.transform="",it=null,vn="none",Us=0,Ui&&(ul(Ui.pos,Ui.target,.5),Ui=null),Fi(),ln(),updateThumbBar();if(origin===ie("search")&&wasOpen){In(!0);origin.focus({preventScroll:!0})}wasOpen&&popModalState("detail");if(origin!==ie("search")&&origin?.offsetWidth&&wasOpen){origin.focus({preventScroll:!0})}else if(_focusInDetail&&origin!==ie("search")){ie("menuButton").focus({preventScroll:!0})}}ie("closeDetail").onclick=dl;
+const shareDialog=ie("shareDialog"),shareStatus=ie("shareStatus");
+let shareStatusTimeout,sharePending=false;
+
+function clearShareStatus(){
+  clearTimeout(shareStatusTimeout);
+  shareStatus.textContent="";
+}
+
+async function shareElement(){
+  if(!it||sharePending)return;
+  const number=it.number;
+  const link=new URL(location.protocol==="file:"?"https://school.vibemaker.cz/new-elementa/":location.href);
+  link.search="";
+  link.hash="element-"+number;
+  const data={title:`${Gr(it)} (${it.symbol}) · New Elementa`,url:link.href};
+  triggerHaptic(16);
+  clearShareStatus();
+  sharePending=true;
+  try{
+    if(navigator.share&&(!navigator.canShare||navigator.canShare(data))){
+      try{
+        await navigator.share(data);
+        return;
+      }catch(error){
+        if(error.name==="AbortError")return;
+      }
+    }
+    try{
+      await navigator.clipboard.writeText(data.url);
+      if(it?.number===number){
+        shareStatus.textContent=Xe("Odkaz zkopírován","Link copied");
+        shareStatusTimeout=setTimeout(clearShareStatus,3500);
+      }
+    }catch{
+      if(it?.number!==number||!ie("detail").classList.contains("open"))return;
+      const field=ie("shareLink");
+      field.value=data.url;
+      shareDialog.showModal();
+      field.select();
+      pushModalState("share");
+    }
+  }finally{
+    sharePending=false;
+  }
+}
+
+shareDialog.addEventListener("close",()=>popModalState("share"));
+ie("shareDetail").onclick=shareElement;
+
+function gx(i){ie("facts").replaceChildren();for(let[e,t]of i){let n=document.createElement("div"),s=document.createElement("dt"),r=document.createElement("dd");s.textContent=e,r.textContent=t,n.append(s,r),ie("facts").append(n)}}function _x(configuration){
   const node=ie("config");
   node.replaceChildren();
   configuration.split(" ").forEach((token,index)=>{
@@ -5244,7 +5362,7 @@ function Bi(i,e=!0,q=!1,refresh=!1,showMissionDetail=!1){let t=en.find(l=>l.numb
   if(!showMissionDetail&&TeHandleElementClick(t))return;
   triggerHaptic(14);
   TeNote(i);
-  if(it?.number!==i)ie("selectionStatus").textContent=`${Gr(t)} (${t.symbol}), Z ${i}`;
+  if(it?.number!==i){clearShareStatus();ie("selectionStatus").textContent=`${Gr(t)} (${t.symbol}), Z ${i}`;}
   Wt.add(t.period);
 }it=t,ie("hydrogenOpen").hidden=t.number!==1,ln(),Fi(),q||(ie("detail").classList.contains("open")||pushModalState("detail"),ie("detail").classList.add("open"),innerWidth<=760&&(!ie("detail").classList.contains("sheet-peek")&&!ie("detail").classList.contains("sheet-full")&&setSheetSnap("half")),updateThumbBar()),e&&In(!1),ie("detail").style.setProperty("--element",rl(t)),ie("atomicNumber").textContent=`Z = ${t.number}`,ie("symbol").textContent=t.symbol,ie("elementName").textContent=Gr(t),ie("englishName").textContent=(St==="cs"?t.name+" \xB7 ":"")+(t.family==="halogen"?halogenDescription(t,cx(t),St==="en"):cx(t)),ie("tags").replaceChildren();for(let l of[Xe(`${t.period}. perioda`,`Period ${t.period}`),Xe(`blok ${t.block}`,`block ${t.block}`),t.block==="f"?Xe("f-\u0159ada zvolen\xE9 konvence","f-series in this convention"):Xe(`skupina ${t.group}`,`group ${t.group}`)]){let c=document.createElement("span");c.className="tag",c.textContent=l,ie("tags").append(c)}let n=Xe("neuvedeno","not available");gx([[Xe("Protony / elektrony","Protons / electrons"),`${i} / ${i}`],[weightLabel(t.atomic_weight,St==="en"),formatAtomicWeight(t.atomic_weight,St==="en")],[Xe("Skupenstv\xED (zdroj)","Phase (source)"),St==="en"?t.phase||n:{Gas:"plyn",Liquid:"kapalina",Solid:"pevn\xE1 l\xE1tka"}[t.phase]||n],[Xe("Elektronegativita (Pauling)","Electronegativity (Pauling)"),nl(t.electronegativity_pauling)],...physicalRows(t,St==="en")]),_x(configurationLabel(t,St==="en")),ie("shells").replaceChildren(),t.shells.forEach((l,c)=>{let h=document.createElement("div");h.className="shellrow";let u=document.createElement("span");u.textContent=`n=${c+1}`;let d=document.createElement("div");d.className="shelltrack";let p=document.createElement("div");p.className="shellfill",p.style.width=l/Math.max(...t.shells)*100+"%",d.append(p);let g=document.createElement("span");g.textContent=l,h.append(u,d,g),ie("shells").append(h)});let s=t.shells.reduce((l,c)=>l+c,0);ie("shellNote").textContent=Xe(`Celkem ${s} elektron\u016F = ${t.number} proton\u016F. D\xE9lka pruhu porovn\xE1v\xE1 obsazen\xED slupek; nejde o jejich polom\u011Bry.`,`${s} electrons = ${t.number} protons. Bar lengths compare shell populations, not shell radii.`),ie("previous").disabled=i===1,ie("next").disabled=i===118,ie("detailSource").replaceChildren(document.createTextNode(Xe(`\xDAdaje: Periodic-Table-JSON \xB7 ${Xc()}. `,`Data: Periodic-Table-JSON \xB7 ${Xc()}. `)));let r=document.createElement("a");r.href=t.source,r.textContent=Xe("Podrobnosti a p\u016Fvod dat","Details and data origin"),r.target="_blank",r.rel="noopener",ie("detailSource").append(r);
 const weightSource=document.createElement("a");
@@ -5287,11 +5405,11 @@ addEventListener("pointerup",e=>{
 addEventListener("pointercancel",e=>{if(Fs.delete(e.pointerId)){Di=null;lastTapNum=null}},true);
 addEventListener("blur",()=>{Fs.clear();Di=null;lastTapNum=null});
 Bt.domElement.addEventListener("pointermove",i=>{cancelMovedTap(i);if(i.pointerType!=="mouse"||Fs.size)return;let e=Ud(i);il!==e&&(il=e,Fi(),Bt.domElement.style.cursor=e?"pointer":"grab");let t=ie("tooltip");if(t.style.display=e?"block":"none",e){let n=en.find(s=>s.number===e);t.textContent=`${n.symbol} \xB7 ${Gr(n)} \xB7 Z ${e}`,t.style.left=Math.min(i.clientX+14,innerWidth-200)+"px",t.style.top=Math.max(80,i.clientY-32)+"px"}});Bt.domElement.addEventListener("pointerleave",()=>{ie("tooltip").style.display="none",il=null,Fi()});document.addEventListener("keydown",event=>{
-  if(event.key!=="Escape"||studyDialog.open)return;
+  if(event.key!=="Escape"||studyDialog.open||shareDialog.open)return;
   if(ie("menu").classList.contains("open"))In(false);
   else if(!ie("teachModal").hidden)TeClose(true);
   else if(ie("detail").classList.contains("open"))dl();
-});var kbT=0;function Kb(i){if(studyDialog.open||i.ctrlKey||i.metaKey||i.altKey||i.shiftKey)return;let e=i.target,t=e&&(e.tagName||"");if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT"||e&&e.isContentEditable||ie("menu").classList.contains("open"))return;let o=new A().subVectors(ft.position,qe.target),r=o.length(),f=Math.acos(Ht.clamp(o.y/r,-1,1)),a=Math.atan2(o.x,o.z);if(i.key==="ArrowLeft")a-=.13;else if(i.key==="ArrowRight")a+=.13;else if(i.key==="ArrowUp")f-=.11;else if(i.key==="ArrowDown")f+=.11;else if(i.key==="+"||i.key==="=")r*=.9;else if(i.key==="-"||i.key==="_")r*=1.11;else if(i.key==="Home")return void Oi();else return;i.preventDefault(),kbT=performance.now(),f=Ht.clamp(f,qe.minPolarAngle,qe.maxPolarAngle),r=Ht.clamp(r,qe.minDistance,qe.maxDistance);let s=Math.sin(f);ul(qe.target.clone().add(o.set(r*s*Math.sin(a),r*Math.cos(f),r*s*Math.cos(a))),qe.target,.2)}addEventListener("keydown",Kb);var yx=new A,zr=new A,Li=new A,xd=performance.now(),Mx=0;var modelDirtyUntil,modelWasIdle=false,modelOffset;
+});var kbT=0;function Kb(i){if(studyDialog.open||shareDialog.open||i.ctrlKey||i.metaKey||i.altKey||i.shiftKey)return;let e=i.target,t=e&&(e.tagName||"");if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT"||e&&e.isContentEditable||ie("menu").classList.contains("open"))return;let o=new A().subVectors(ft.position,qe.target),r=o.length(),f=Math.acos(Ht.clamp(o.y/r,-1,1)),a=Math.atan2(o.x,o.z);if(i.key==="ArrowLeft")a-=.13;else if(i.key==="ArrowRight")a+=.13;else if(i.key==="ArrowUp")f-=.11;else if(i.key==="ArrowDown")f+=.11;else if(i.key==="+"||i.key==="=")r*=.9;else if(i.key==="-"||i.key==="_")r*=1.11;else if(i.key==="Home")return void Oi();else return;i.preventDefault(),kbT=performance.now(),f=Ht.clamp(f,qe.minPolarAngle,qe.maxPolarAngle),r=Ht.clamp(r,qe.minDistance,qe.maxDistance);let s=Math.sin(f);ul(qe.target.clone().add(o.set(r*s*Math.sin(a),r*Math.cos(f),r*s*Math.cos(a))),qe.target,.2)}addEventListener("keydown",Kb);var yx=new A,zr=new A,Li=new A,xd=performance.now(),Mx=0;var modelDirtyUntil,modelWasIdle=false,modelOffset;
 function invalidateModel(){modelDirtyUntil=performance.now()+1450}
 Gn.addEventListener("change",invalidateModel);
 qe.addEventListener("change",invalidateModel);
@@ -5675,6 +5793,7 @@ function renderHydrogenSlice(){
 // Poslední dva sloupce 8. řádku vycházejí na Z 119 a 120, mimo databázi.
 const janetRows=[[1,2],[3,2],[5,8],[13,8],[21,18],[39,18],[57,32],[89,32]];
 const mappedIsotopes={1:[1,2,3],2:[3,4],6:[12,13,14],7:[14,15],8:[16,17,18]};
+const projectionGridIds={janet:"janetGrid",classic:"classicGrid",nuclides:"nuclideGrid"};
 const projectionState={view:"janet",z:6,a:null};
 
 function currentMappedIsotope(){
@@ -5693,8 +5812,8 @@ function projectionAxis(text,row,column,span=1){
   axis.setAttribute("aria-hidden","true");
   return axis;
 }
-function projectionCell(z,row,column,a){
-  const element=studyElement(z),isotope=a!==undefined;
+function projectionCell(z,row,column,{mass,block}={}){
+  const element=studyElement(z),isotope=mass!==undefined;
   const cell=document.createElement("button"),small=document.createElement("small");
   cell.type="button";
   cell.className="projection-cell";
@@ -5702,25 +5821,34 @@ function projectionCell(z,row,column,a){
   cell.dataset.projectionZ=String(z);
   cell.dataset.projectionRow=String(row);
   cell.dataset.projectionColumn=String(column);
-  if(isotope)cell.dataset.projectionA=String(a);
-  else cell.dataset.columnBlock=column<=14?"f":column<=24?"d":column<=30?"p":"s";
+  if(isotope)cell.dataset.projectionA=String(mass);
+  if(block)cell.dataset.columnBlock=block;
   const label=Gr(element)+" ("+element.symbol+")";
   cell.setAttribute("aria-label",isotope
-    ? label+" · A = "+a+" · Z = "+z+" · N = "+(a-z)
+    ? label+" · A = "+mass+" · Z = "+z+" · N = "+(mass-z)
     : label+" · Z = "+z);
-  small.textContent=String(isotope?a:z);
+  small.textContent=String(isotope?mass:z);
   cell.append(small,document.createTextNode(element.symbol));
   return cell;
 }
 function buildProjections(){
-  const janet=ie("janetGrid"),nuclides=ie("nuclideGrid");
+  const janet=ie("janetGrid"),classic=ie("classicGrid"),nuclides=ie("nuclideGrid");
   janet.replaceChildren(projectionAxis("f",1,1,14),projectionAxis("d",1,15,10),projectionAxis("p",1,25,6),projectionAxis("s",1,31,2));
   for(const [index,[first,width]] of janetRows.entries()){
     for(let i=0;i<width&&first+i<=118;i++){
-      janet.append(projectionCell(first+i,index+2,33-width+i));
+      const column=33-width+i;
+      const block=column<=14?"f":column<=24?"d":column<=30?"p":"s";
+      janet.append(projectionCell(first+i,index+2,column,{block}));
     }
   }
   janet.setAttribute("aria-label",Xe("Janetova tabulka, osm řádků a 32 sloupců","Janet table, eight rows and 32 columns"));
+  classic.replaceChildren();
+  for(let group=1;group<=18;group++)classic.append(projectionAxis(group,1,group));
+  for(const element of en){
+    const {row,col}=classicTableCell(element);
+    classic.append(projectionCell(element.number,row+1,col,{block:element.block}));
+  }
+  classic.setAttribute("aria-label",Xe("Klasická tabulka, 18 skupin","Standard table, 18 groups"));
   const elements=ie("projectionElement"),isotopes=ie("projectionIsotope");
   elements.replaceChildren();
   isotopes.replaceChildren(new Option(Xe("Vyberte nuklid","Choose a nuclide"),""));
@@ -5744,22 +5872,24 @@ function buildProjections(){
   for(const [key,masses] of Object.entries(mappedIsotopes)){
     const z=Number(key),element=studyElement(z);
     for(const a of masses){
-      nuclides.append(projectionCell(z,9-z,a-z+2,a));
+      nuclides.append(projectionCell(z,9-z,a-z+2,{mass:a}));
       isotopes.add(new Option(Gr(element)+"-"+a+" ("+element.symbol+")",z+"/"+a));
     }
   }
 }
 function renderProjectionSelection({reveal=false,focus=false}={}){
-  const {view,z}=projectionState,janet=view==="janet",a=currentMappedIsotope();
+  const {view,z}=projectionState,nuclides=view==="nuclides",a=currentMappedIsotope();
   const element=studyElement(z),name=Gr(element)+" ("+element.symbol+")";
-  ie("projectionJanet").hidden=!janet;
-  ie("projectionNuclides").hidden=janet;
+  ie("projectionTables").hidden=nuclides;
+  ie("janetScroll").hidden=view!=="janet";
+  ie("classicScroll").hidden=view!=="classic";
+  ie("projectionNuclides").hidden=!nuclides;
   for(const button of ie("projectionNav").querySelectorAll("[data-projection]")){
     button.setAttribute("aria-pressed",String(button.dataset.projection===view));
   }
-  const grid=ie(janet?"janetGrid":"nuclideGrid");
+  const grid=ie(projectionGridIds[view]);
   const cells=Array.from(grid.querySelectorAll(".projection-cell"));
-  const selected=cells.find(cell=>Number(cell.dataset.projectionZ)===z&&(janet||Number(cell.dataset.projectionA)===a));
+  const selected=cells.find(cell=>Number(cell.dataset.projectionZ)===z&&(!nuclides||Number(cell.dataset.projectionA)===a));
   for(const cell of cells){
     cell.setAttribute("aria-pressed",String(cell===selected));
     cell.tabIndex=cell===(selected??cells[0])?0:-1;
@@ -5767,10 +5897,14 @@ function renderProjectionSelection({reveal=false,focus=false}={}){
   ie("projectionElement").value=String(z);
   ie("projectionIsotope").value=a?z+"/"+a:"";
   let summary=name+" · Z = "+z;
-  if(!janet){
+  if(nuclides){
     if(a)summary=Gr(element)+"-"+a+" · Z = "+z+" · N = "+(a-z)+" · A = "+a;
     else if(mappedIsotopes[z])summary+=". "+Xe("Vyberte konkrétní izotop.","Choose an isotope.");
     else summary+=". "+Xe("Pro tento prvek ukázková mapa nuklidy neobsahuje.","This sample chart has no nuclides for this element.");
+  }else if(z===2){
+    summary+=view==="janet"
+      ? " · "+Xe("Nad berylliem v bloku s (1s²)","Above beryllium in the s block (1s²)")
+      : " · "+Xe("Skupina 18, vzácné plyny","Group 18, noble gases");
   }
   ie("projectionResult").textContent=summary;
   if(reveal&&selected){
@@ -5814,7 +5948,7 @@ function setupProjections(){
     else if(!currentMappedIsotope())projectionState.a=mappedIsotopes[projectionState.z]?.[0]??null;
     renderProjectionSelection({reveal:true,focus});
   }
-  for(const id of ["janetGrid","nuclideGrid"]){
+  for(const id of Object.values(projectionGridIds)){
     const grid=ie(id);
     grid.onclick=event=>{
       const cell=event.target.closest(".projection-cell");
@@ -6081,6 +6215,8 @@ for(const [id,attribute,cs,en] of [
   ["tableSearchInput","aria-label","Najít prvek v tabulce","Find an element in the table"],
   ["tableSearchClear","aria-label","Vymazat hledání","Clear search"],
   ["sheetHandle","aria-label","Změnit výšku panelu","Resize detail panel"],
+  ["shareDetail","aria-label","Sdílet prvek","Share element"],
+  ["shareDetail","title","Sdílet prvek","Share element"],
   ["tablePeriodPills","aria-label","Filtrovat periody","Filter by period"],
   ["flatFilters","aria-label","Filtrovat podle bloku","Filter by block"],
   ["viewSwitch","aria-label","Režim 3D zobrazení","3D view mode"],
@@ -6706,7 +6842,7 @@ function activeFocusTrap(){
   return null;
 }
 addEventListener("keydown",function(e){
-  if(e.key!=="Tab"||studyDialog.open)return;
+  if(e.key!=="Tab"||studyDialog.open||shareDialog.open)return;
   var trap=activeFocusTrap();if(!trap)return;
   var list=focusableIn(trap);if(!list.length)return;
   var first=list[0],last=list[list.length-1],active=document.activeElement;
