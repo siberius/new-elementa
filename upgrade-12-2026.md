@@ -95,7 +95,7 @@ Graf obsahuje 108 hodnot NIST pro neutrální atomy. Odhady a teoretické hodnot
 
 Teplotní laboratoř zachycuje rovnovážné skupenství v uvedeném tlaku. U rozporu zdrojů pro var gallia a sublimaci grafitu zobrazuje rozpětí. Odkazy u vzorků vedou k hodnotám a fázovému diagramu. [RSC gallium](https://periodic-table.rsc.org/element/31/gallium), [PubChem gallium](https://pubchem.ncbi.nlm.nih.gov/element/31), [RSC mercury](https://periodic-table.rsc.org/element/80/mercury), [PubChem helium](https://pubchem.ncbi.nlm.nih.gov/element/He), [OpenStax fázový diagram uhlíku](https://openstax.org/books/chemistry/pages/10-exercises), [RSC carbon](https://periodic-table.rsc.org/element/6/carbon)
 
-Chrome pokryl češtinu na 390 px, angličtinu na 1200 px, dostupnost hlavičky na 320 px a omezený pohyb. Ověřeno také offline z místního souboru i po obnovení z cache PWA. Regresní kontrola prošla pro náhradní tabulku se 118 prvky, konfigurace, kalendář a šest výročních upozornění se simulovaným příjemcem. Ověření porozumění se žáky zbývá. C6–C8 jsou samostatná navazující zadání.
+Chrome pokryl češtinu na 390 px, angličtinu na 1200 px, dostupnost hlavičky na 320 px a omezený pohyb. Ověřeno také offline z místního souboru i po obnovení z cache PWA. Regresní kontrola prošla pro náhradní tabulku se 118 prvky, konfigurace, kalendář a šest výročních upozornění se simulovaným příjemcem. Ověření porozumění se žáky zbývá. Další části C7 a C8 mají samostatná zadání.
 
 
 
@@ -116,6 +116,24 @@ V Chromu ověřeno offline v obou jazycích při šířce 390 px, navíc v češ
 - **O programu.** Sekce „Jak se s aplikací učit“ vysvětluje badatelské učení, porovnávání reprezentací a práci s daty, postupné nápovědy a formativní zpětnou vazbu. Každý postup má příklad z aplikace.
 
 V Chromu ověřeny všechny úrovně česky při šířce 390 px a anglicky na desktopu, změna jazyka u rozpracované odpovědi, přímé klepnutí do 3D, potvrzení, další pokus a otevření karty až po úspěchu. Migrace a práce se souborem ověřeny na syntetických datech včetně zrušeného výmazu, neznámého ID a simulované chyby zápisu. Porozumění žáků ve výuce zbývá ověřit.
+
+
+
+
+### C6. Janetova tabulka a mapa nuklidů
+
+V nabídce **Další pohledy** je Janetova tabulka se 118 prvky v osmi řádcích a 32 sloupcích. Zachovává polohy podle levokrokového rozložení včetně He nad Be a Lu/Lr ve sloupci navazujícím na blok d. Volba prvku je dostupná v seznamu, klepnutím na buňku i šipkami v mřížce. [Chemistry International · Janetova tabulka](https://publications.iupac.org/ci/2007/2902/mar07.pdf#page=24), [F. G. Stewart · historie levokrokové tabulky](https://link.springer.com/article/10.1007/s10698-019-09334-7)
+
+Mapa obsahuje 13 nuklidů H, He, C, N a O. Na vodorovné ose je počet neutronů N, na svislé počet protonů Z. Uhlík-12 a uhlík-14 mají oba Z = 6, jejich N je 6 a 8. Při změně pohledu zůstává stejné Z a při návratu k mapě se obnoví naposledy zvolený nuklid daného prvku, pokud se mezitím nezměnil prvek. Oba nuklidy otevírají stejný detail uhlíku. U prvku mimo sadu se zobrazí informace o chybějících datech. [NIST · izotopová data](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl)
+
+V Chromu ověřeno offline česky na 320 a 390 px a anglicky na 390 a 1200 px. Prošla kontrola 118 unikátních prvků a vybraných pozic, dotykového posouvání, klávesnice, návratu z mapy a otevření původní karty uhlíku. Výchozím pohledem zůstává dosavadní 3D model.
+
+
+### C7. Malý panel orbitalů vodíku
+
+Z karty vodíku lze vedle elektronové konfigurace otevřít 2D řez hustotou pravděpodobnosti ve stavech 1s a 2s. Oba řezy mají stejnou prostorovou i nelineární jasovou stupnici. Hustota 1s plynule klesá. U 2s je při poloměru 2 a₀ nulová a za uzlem opět vzroste. Otázka s rozbalitelnou odpovědí vede žáka k porovnání obou řezů. [OpenStax · kvantový model vodíku](https://openstax.org/books/university-physics-volume-3/pages/8-1-the-hydrogen-atom)
+
+Panel přidává přibližně 5,5 kB do samotného HTML. Kreslí se až po otevření, používá Canvas 2D a při práci nevyžaduje síť. V Chromu ověřeno offline česky na 320 a 390 px, anglicky na 390 a 1200 px, dotykem i klávesnicí. Kontrola řezu 2s měřila hodnoty pixelů před radiálním uzlem, v uzlu a za ním. Ověřen je návrat do detailu vodíku a načtení panelu offline z cache PWA.
 
 
 ## Kontrola před předáním každého vydání
