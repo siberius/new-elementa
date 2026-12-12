@@ -652,12 +652,15 @@
     "day": 29,
     "month": 2,
     "kat": "Částicová fyzika",
-    "kdo": "Bohrův model složeného jádra (Nature, 1936) Osobnost (Rok)",
-    "rok": "",
-    "prvek": "Atomové jádro, n⁰ Částice",
-    "txt": "Niels Bohr publikoval v Nature zásadní práci Neutron Capture and Nuclear Constitution vysvětlující záchyt neutronů a jádra. stavbu a souvislosti",
-    "kdo_en": "Bohr's model of the compound nucleus (Nature, 1936) Personality (Year)",
-    "txt_en": "Niels Bohr published the seminal work Neutron Capture and Nuclear Constitution in Nature explaining the capture of neutrons and the nucleus. construction and context"
+    "kdo": "Bohrův model složeného jádra",
+    "rok": "1936",
+    "prvek": "Atomové jádro",
+    "txt": "Číslo časopisu Nature datované 29. února 1936 obsahuje článek Nielse Bohra o záchytu neutronů a struktuře atomového jádra.",
+    "kdo_en": "Bohr’s compound nucleus model",
+    "txt_en": "The issue of Nature dated 29 February 1936 includes Niels Bohr’s paper on neutron capture and the structure of the atomic nucleus.",
+    "sources": [
+      "https://doi.org/10.1038/137344a0"
+    ]
   },
   "03-01": {
     "day": 1,
@@ -3821,14 +3824,16 @@
     "day": 12,
     "month": 12,
     "kat": "Objev prvku",
-    "kdo": "První čistá sloučenina kalifornia",
-    "rok": "",
+    "kdo": "První čisté sloučeniny kalifornia",
+    "rok": "1960",
     "prvek": "Cf (98), komplexy kovů",
-    "txt": "Na zasedání Americké jaderné společnosti v roce 1960 vědci oznámili přípravu první čisté sloučeniny kalifornia. V tento den se narodili také Alfred Werner, průkopník koordinační chemie, a William Henry, který zkoumal rozpustnost plynů v kapalinách.",
-    "kdo_en": "First pure compound of californium",
-    "txt_en": "At a 1960 meeting of the American Nuclear Society, researchers reported the first pure compound of californium. This date is also the birthday of Alfred Werner, a pioneer of coordination chemistry, and William Henry, who studied the solubility of gases in liquids.",
+    "txt": "Na zasedání Americké jaderné společnosti v roce 1960 vědci oznámili přípravu prvních čistých sloučenin kalifornia. V tento den se narodili také Alfred Werner, průkopník koordinační chemie, a William Henry (1774), který zkoumal rozpustnost plynů v kapalinách.",
+    "kdo_en": "First pure compounds of californium",
+    "txt_en": "At a 1960 meeting of the American Nuclear Society, researchers reported the first pure compounds of californium. This date is also the birthday of Alfred Werner, a pioneer of coordination chemistry, and William Henry (1774), who studied the solubility of gases in liquids.",
     "sources": [
-      "https://webserver.lemoyne.edu/giunta/December.html"
+      "https://webserver.lemoyne.edu/giunta/December.html",
+      "https://edu.rsc.org/resources/on-this-day-dec-12--compounds-of-californium/11212.article",
+      "https://makingscience.royalsociety.org/people/na6846/william-henry"
     ]
   },
   "12-13": {
