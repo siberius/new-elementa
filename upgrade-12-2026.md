@@ -144,7 +144,7 @@ Testovací sestava je určená pro [GitHub Pages](https://siberius.github.io/new
 2. V Dalších pohledech porovnej uhlík-12 a uhlík-14. Na kartě vodíku přepni mezi 1s a 2s.
 3. Potvrď odpověď v misi, znovu otevři aplikaci offline a zkontroluj uložený pokrok. Testovací upozornění ověř v izolovaném profilu prohlížeče.
 
-Výsledky místních průchodů jsou popsané u jednotlivých kroků. Pilot se žáky a kompilace balíčku pro Google Play zatím nebyly součástí tohoto vydání.
+Místně prošla aktualizace cache v70 → v71 se zachováním pokroku. Na zveřejněné testovací adrese prošlo první načtení PWA, obnovení offline a výběr uhlíku-14. Školní aplikace na adrese [New Elementa v70](https://school.vibemaker.cz/new-elementa/) používá dosavadní cache v70. Pilot se žáky a kompilace balíčku pro Google Play zbývají.
 
 ## Kontrola před předáním každého vydání
 
