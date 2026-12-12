@@ -323,6 +323,17 @@ body.wfb-on #loader{display:none!important}
 .study-bond-point.is-active{outline:2px solid #fff;background:#fbc98b}
 .study-bond-point span{position:absolute;left:13px;top:-15px;font-weight:750;color:#fff;text-shadow:0 1px 3px #000}
 #studyOrigins .study-answer{padding:0 10px 4px;border:1px solid #415774;border-radius:9px}
+.teach-choice label,.teach-evidence label{display:grid;gap:4px;color:#dcecff;min-width:0}
+.teach-choice,.teach-evidence{display:grid;gap:8px;margin-block:8px}
+.teach-evidence:empty{display:none}
+.teach-choice select,.teach-evidence select{min-width:0;width:100%;min-height:40px;padding:4px 8px;border:1px solid #4f718e;border-radius:8px;background:#1b304a;color:#edf4ff;color-scheme:dark;font:inherit}
+.teach-action-btn:disabled{opacity:.55;cursor:default}
+.teach-modal.top .teach-card{max-height:46dvh;overflow:auto;overscroll-behavior:contain}
+.teach-modal.top .teach-q-sub{display:none}
+.teach-modal.top .teach-evidence:empty{display:none}
+.teach-modal.top .teach-mission-box{min-width:0}
+#teHints p{margin:4px 0}
+#teFeedback:focus-visible{outline:2px solid #aadfff;outline-offset:2px}
 </style>
 
 <!-- Embedded Three.js r180 and OrbitControls: The MIT License
@@ -359,7 +370,12 @@ THE SOFTWARE.
 <section class="section"><h3>Periody · vrstvy modelu</h3><div class="periods" id="periods"></div><div class="buttonrow"><button id="allPeriods">Zobrazit všechny</button></div></section>
 <section class="section"><h3 class="tb-lbl" data-cs="Vodicí spojnice" data-en="Guide Lines">Vodicí spojnice</h3><p class="fine tb-lbl" data-cs="Zobrazit spojnice mezi odpovídajícími tabulkovými polohami." data-en="Show guide lines between matching periodic positions.">Zobrazit spojnice mezi odpovídajícími tabulkovými polohami.</p><div class="guide-buttons"><button data-guide="group3" aria-pressed="false">Sc–Y–Lu–Lr</button><button data-guide="pair" aria-pressed="false">La ↔ Ac</button><button data-guide="none" aria-pressed="true" class="tb-lbl" data-cs="Bez spojnic" data-en="Hide guides">Bez spojnic</button></div></section>
 <section class="section"><h3>Vzhled a pohyb</h3><div class="row color-row"><span id="colorModeLabel">Barvy sektorů</span><div class="color-switch" id="colorMode" role="group" aria-labelledby="colorModeLabel"><button type="button" data-color-mode="period" class="is-active" aria-pressed="true"><span class="tb-lbl" data-cs="Periody" data-en="Periods">Periody</span></button><button type="button" data-color-mode="block" aria-pressed="false"><span class="tb-lbl" data-cs="Bloky" data-en="Blocks">Bloky</span></button><button type="button" data-color-mode="category" aria-pressed="false"><span class="tb-lbl" data-cs="Kategorie" data-en="Categories">Kategorie</span></button></div></div><div class="row"><span>3D atomové koule</span><button id="atomsToggle" class="switch" aria-label="3D atomové koule" aria-pressed="true"></button></div><p class="fine">Koule jsou usazené v lůžkách sektorů. Barvy CPK/Jmol podle prvku. H bílá, C šedá, N modrá, O červená, S žlutá. Chybějící barvy (Ds–Og) nahrazuje neutrální šedá. Jde o barevnou konvenci, nikoli skutečnou barvu atomů; všechny koule mají stejnou základní velikost.</p><p class="fine"><a href="https://wiki.jmol.org/index.php/Colors" target="_blank" rel="noopener">Jmol: barevné schéma prvků</a></p><div class="row"><span>Popisky prvků</span><button id="labelsToggle" class="switch" aria-label="Popisky prvků" aria-pressed="true"></button></div><div class="row"><span>Automatické otáčení</span><button id="spinToggle" class="switch" aria-label="Automatické otáčení" aria-pressed="true"></button></div><div class="row"><label for="opacity">Průsvitnost pásů</label><input type="range" id="opacity" min="0" max="75" value="60"></div><div class="row" id="rowUnfold"><span>Rozložit tři roviny</span><button id="unfoldToggle" class="switch" aria-label="Rozložit tři roviny" aria-pressed="false"></button></div><p class="fine" id="unfoldHelp">Rozložení oddělí roviny; jejich kolmost, barvy a příslušnost prvků zůstávají zachovány. Spojnice usnadňují sledování prostorových vztahů.</p><p id="motionNote" class="motion-note"></p><div class="row" id="rowSpread"><label for="spread">Rozestup vrstev</label><input type="range" id="spread" min="0" max="100" value="0"></div><div class="buttonrow"><button class="iconbtn" id="viewFront" title="Čelní pohled" aria-label="Čelní pohled"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="1.5"/></svg></button><button class="iconbtn" id="viewTop" title="Pohled shora" aria-label="Pohled shora"><svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9" ry="5"/><circle cx="12" cy="12" r="1.5"/></svg></button><button class="iconbtn" id="resetMenu" title="Perspektivní pohled" aria-label="Perspektivní pohled"><svg class="icon" viewBox="0 0 24 24"><path d="m21 16-9 5-9-5V8l9-5 9 5v8z"/><path d="m3.3 8 8.7 5 8.7-5M12 13v8.5"/></svg></button></div></section>
-<details class="fold" id="aboutFold"><summary id="aboutFoldSummary">Info o programu</summary><div class="fold-body"><p class="tb-lbl" data-cs="Aplikaci vytvořil Luděk Sušický s pomocí modelu GPT-6.2 Astra." data-en="Luděk Sušický developed this application with the help of GPT-6.2 Astra.">Aplikaci vytvořil Luděk Sušický s pomocí modelu GPT-6.2 Astra.</p><h4 data-cs="Jak je model zkonstruován" data-en="How the model is constructed">Jak je model zkonstruován</h4><ol><li><strong data-cs="Elipsy:" data-en="Ellipses:">Elipsy:</strong> <span data-cs="Tři elipsy sdílejí střed a leží ve vzájemně kolmých rovinách XY, XZ a YZ. Každá perioda tvoří soustředný pás s vlastní barvou. Prvky s a p sledují skupiny 1, 2 a 13–18; blok d skupiny 3–12; blok f protonové číslo." data-en="Three ellipses share a centre in the mutually perpendicular XY, XZ and YZ planes. Each period forms a band with its own colour. The s and p elements follow groups 1, 2 and 13–18. The d block follows groups 3–12. The f elements are ordered by atomic number.">Tři elipsy sdílejí střed a leží ve vzájemně kolmých rovinách XY, XZ a YZ. Každá perioda tvoří soustředný pás s vlastní barvou. Prvky s a p sledují skupiny 1, 2 a 13–18; blok d skupiny 3–12; blok f protonové číslo.</span></li><li><strong data-cs="Koule:" data-en="Sphere:">Koule:</strong> <span data-cs="Jeden sférický povrch se sedmi rovnoběžkami period a centrální hvězdou. Polohu prvku na rovnoběžce určuje skupina nebo pořadí v řadě f." data-en="A single spherical surface with seven period parallels and a central star. An element’s position on its parallel follows its group or its order in the f series.">Jeden sférický povrch se sedmi rovnoběžkami period a centrální hvězdou. Polohu prvku na rovnoběžce určuje skupina nebo pořadí v řadě f.</span></li><li><strong data-cs="Prostorová tabulka:" data-en="Spatial table:">Prostorová tabulka:</strong> <span data-cs="Klasické uspořádání periodické tabulky rozčleněné do prostorových blokových vrstev." data-en="The familiar periodic table is arranged in layers according to electron block.">Klasické uspořádání periodické tabulky rozčleněné do prostorových blokových vrstev.</span></li></ol><h4 data-cs="Mapa protínajících se rovin a sfér" data-en="Guide to the planes and spheres">Mapa protínajících se rovin a sfér</h4><div class="mapkey"><div><b>s / p</b><span data-cs="Hlavní svislá rovina · periody 1–7" data-en="Main vertical plane · periods 1–7">Hlavní svislá rovina · periody 1–7</span></div><div><b>d</b><span data-cs="Vodorovná rovina · periody 4–7" data-en="Horizontal plane · periods 4–7">Vodorovná rovina · periody 4–7</span></div><div><b>f</b><span data-cs="Kolmá svislá rovina · periody 6–7" data-en="Perpendicular vertical plane · periods 6–7">Kolmá svislá rovina · periody 6–7</span></div><div><b data-cs="Koule" data-en="Sphere"><span data-cs="Koule" data-en="Sphere">Koule</span></b><span data-cs="Sedm rovnoběžek period s centrální hvězdou" data-en="Seven period parallels and a central star">Sedm rovnoběžek period s centrální hvězdou</span></div></div><p data-cs="Barva určuje periodu, rovina nebo vrstva elektronový blok. Každý prvek má právě jeden sektor. Poloměr vyjadřuje pořadí periody, nikoli skutečnou velikost atomu." data-en="Colour identifies the period. The plane or layer identifies the electron block. Each element has one sector. The radius represents the period number.">Barva určuje periodu, rovina nebo vrstva elektronový blok. Každý prvek má právě jeden sektor. Poloměr vyjadřuje pořadí periody, nikoli skutečnou velikost atomu.</p><h4 data-cs="Co odpovídá fyzice" data-en="The physical meaning">Co odpovídá fyzice</h4><p data-cs="Protonové číslo, konfigurace a počet elektronů v jednotlivých slupkách popisují neutrální atom v základním stavu podle datového zdroje. Součet elektronů se kontroluje proti protonovému číslu." data-en="Atomic number, configuration and shell populations describe a neutral ground-state atom according to the data source. Electron totals are checked against atomic numbers.">Protonové číslo, konfigurace a počet elektronů v jednotlivých slupkách popisují neutrální atom v základním stavu podle datového zdroje. Součet elektronů se kontroluje proti protonovému číslu.</p><p data-cs="Elipsy a koule znázorňují uspořádání prvků v periodické soustavě. Orbital je kvantový stav popsaný vlnovou funkcí. Velikosti sektorů ani vzdálenosti mezi nimi nejsou fyzikální veličinou." data-en="The ellipses and sphere show how the elements are arranged in the periodic table. An orbital is a quantum state described by a wave function. The sizes of sectors and distances between them do not measure physical quantities.">Elipsy a koule znázorňují uspořádání prvků v periodické soustavě. Orbital je kvantový stav popsaný vlnovou funkcí. Velikosti sektorů ani vzdálenosti mezi nimi nejsou fyzikální veličinou.</p><p class="fine" data-cs="Blokové zařazení La–Yb / Ac–No a Lu / Lr přebírá konvenci zdroje; u hranice d/f existují různé tabulkové konvence. U velmi těžkých prvků jsou některé údaje teoreticky předpovězené." data-en="This table places La–Yb and Ac–No in the f block, and Lu and Lr in the d block. Other tables use different conventions at this boundary. Some properties of very heavy elements are theoretical predictions.">Blokové zařazení La–Yb / Ac–No a Lu / Lr přebírá konvenci zdroje; u hranice d/f existují různé tabulkové konvence. U velmi těžkých prvků jsou některé údaje teoreticky předpovězené.</p><h4 data-cs="Databáze a zdroje" data-en="Database &amp; sources">Databáze a zdroje</h4><p><a href="https://ciaaw.org/atomic-weights.htm">CIAAW · Standard Atomic Weights 2024</a> · <a href="https://chemdata.nist.gov/dokuwiki/lib/exe/fetch.php?media=chemdata%3Aasms2023%3Aasms2023_flyer_prepress.pdf">NIST SP 966 (2022)</a></p><p id="databaseStatus">Vložená databáze: 118 prvků.</p><p class="fine"><a href="https://github.com/Bowserinator/Periodic-Table-JSON" target="_blank" rel="noopener">Bowserinator / Periodic-Table-JSON</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a><span data-cs=". Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor." data-en=". The application includes selected fields from the database. The author added the Czech element names.">. Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor.</span></p><p class="fine"><a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener"><span data-cs="IUPAC: periodická soustava" data-en="IUPAC periodic table">IUPAC: periodická soustava</span></a> · <a href="https://goldbook.iupac.org/terms/view/A00500" target="_blank" rel="noopener"><span data-cs="IUPAC: atomový orbital" data-en="IUPAC definition of atomic orbital">IUPAC: atomový orbital</span></a><span data-cs=". Model i záložní databáze fungují bez internetu." data-en=". The model and built-in database work offline.">. Model i záložní databáze fungují bez internetu.</span></p><p class="fine"><span data-cs="Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT." data-en="Three.js r180 and OrbitControls are built into this page. Copyright © 2010–2025 three.js authors, MIT licence.">Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT.</span> <a href="https://threejs.org/license" target="_blank" rel="noopener">threejs.org/license</a></p></div></details><section class="section" id="teach"><h3 class="tb-lbl" data-cs="Výukové 3D mise" data-en="Interactive 3D Missions">Výukové 3D mise</h3><p class="fine tb-lbl" data-cs="Hledání prvků v 3D modelu pro žáky od 13 do 19 let." data-en="Find elements in the 3D model. Missions are designed for students aged 13 to 19.">Hledání prvků v 3D modelu pro žáky od 13 do 19 let.</p><button type="button" id="teachBtn" class="teach-launch-btn"><svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px;fill:currentColor;vertical-align:-2px;margin-right:6px;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span class="tb-lbl" data-cs="Spustit výukové mise" data-en="Start 3D Missions">Spustit výukové mise</span></button><button type="button" class="teach-launch-btn" id="openStudyLabs" aria-haspopup="dialog" data-cs="Výukové laboratoře" data-en="Learning labs">Výukové laboratoře</button></section><section class="section" id="install"><h3 id="installTitle">Nainstalovat na plochu</h3><p id="installNote">Aplikace funguje i bez internetu.</p><div id="installBox"><button type="button" id="installBtn" hidden>Nainstalovat</button><ol id="installSteps" hidden><li>Otevřete v Safari stránku s aplikací.</li><li>Klepněte na tlačítko Sdílet.</li><li>Zvolte Přidat na plochu.</li><li>Potvrďte Přidat.</li></ol></div></section><details class="fold"><summary>O autorovi</summary><div class="fold-body"><p><strong>Luděk Sušický</strong></p><p>Biolog, středoškolský a vysokoškolský učitel informatických předmětů</p><div class="author-links"><a href="mailto:ludek.susicky@gmail.com">ludek.susicky@gmail.com</a><a href="https://x.com/ludeksusicky" target="_blank" rel="noopener">X: @ludeksusicky</a><a href="https://www.linkedin.com/in/ludek-susicky/" target="_blank" rel="noopener">LinkedIn: Luděk Sušický</a></div><p>Aplikace byla vytvořena na počest Dmitrije Ivanoviče Mendělejeva jako osobní pocta autorovu oblíbenému a hluboce váženému vědci u příležitosti blížícího se 120. výročí jeho úmrtí (1907–2027). Je zároveň ukázkou moderní SPA (Single Page Application) v jediném souboru, vytvořené v GPT-6.2 Astra.</p><p><strong>MIT © 2026 Luděk Sušický</strong></p><p class="fine">Licence MIT platí pro vlastní kód aplikace. Three.js a OrbitControls mají vlastní licenci MIT; převzatá databáze zůstává pod CC BY-SA 3.0. Úplné znění je v souboru LICENSE v repozitáři aplikace.</p><p><a class="drawer-privacy" href="privacy.html" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px;margin-right:6px;stroke:currentColor;fill:none;stroke-width:2;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span class="tb-lbl" data-cs="Ochrana soukromí · Privacy Policy" data-en="Privacy Policy · Ochrana soukromí">Ochrana soukromí · Privacy Policy</span></a></p></div></details><a class="drawer-github" href="https://github.com/siberius/new-elementa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.74.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg><span>GitHub · siberius/new-elementa</span></a></nav><button class="scrim" id="teachScrim" hidden aria-label="Zavřít"></button><div class="modal-layer" id="teachModal" role="dialog" aria-modal="true" aria-labelledby="teachTitle" hidden><div class="teach-card"><div class="teach-head"><div class="teach-head-title"><svg class="icon" viewBox="0 0 24 24" style="width:20px;height:20px;fill:#64b5f6;flex-shrink:0;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><h3 id="teachTitle" data-cs="Výukové 3D mise" data-en="3D learning missions">Výukové 3D mise</h3></div><span class="teach-mode-label" id="teachModeLabel"></span><div class="teach-head-actions"><button type="button" class="iconbtn" id="teachLanguage" lang="en" aria-label="EN – Přepnout do angličtiny">EN</button><button class="iconbtn" id="teachToggle" aria-label="Připnout nahoru do 3D" title="Připnout nahoru do 3D"><svg class="icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><button class="iconbtn" id="teachClose" aria-label="Zavřít" title="Zavřít"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="teach-tabs" id="teachTabs"><button type="button" class="teach-tab-btn is-active" data-tm="zs"><span class="tab-badge" data-cs="ZŠ" data-en="13–15">ZŠ</span><strong data-cs="Základní škola" data-en="Lower secondary">Základní škola</strong><small class="tb-lbl" data-cs="13–15 let" data-en="Ages 13–15">13–15 let</small></button><button type="button" class="teach-tab-btn" data-tm="ss"><span class="tab-badge" data-cs="SŠ" data-en="16–19">SŠ</span><strong data-cs="Střední škola" data-en="Upper secondary">Střední škola</strong><small class="tb-lbl" data-cs="16–19 let" data-en="Ages 16–19">16–19 let</small></button><button type="button" class="teach-tab-btn" data-tm="flat"><span class="tab-badge">3D</span><strong data-cs="3D Periodická tabulka" data-en="3D periodic table">3D Periodická tabulka</strong><small data-cs="Prostorová tabulka a filtry" data-en="Spatial table and filters">Prostorová tabulka a filtry</small></button><button type="button" class="teach-tab-btn" data-tm="stats"><span class="tab-badge"><svg class="icon" viewBox="0 0 24 24" style="width:13px;height:13px;stroke-width:2;vertical-align:-1px;"><path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-4"/><path d="M4 3h16v6a8 8 0 0 1-7.1 7.95M12 17v4M8 21h8"/></svg></span><strong data-cs="Moje skóre" data-en="My score">Moje skóre</strong><small data-cs="Přehled pokroku" data-en="Progress overview">Přehled pokroku</small></button></div><div class="teach-body" id="teachBody"></div></div></div><div class="flat" id="flat" hidden><div class="flat-bar"><strong id="flatTitle">Periodická tabulka</strong><div class="flat-filters" id="flatFilters" role="toolbar" aria-label="Filtrovat podle bloku"><button type="button" class="flat-filter is-active" data-blk="all" data-cs="Vše" data-en="All">Vše</button><button type="button" class="flat-filter" data-blk="s" data-cs="s-blok" data-en="s-block">s-blok</button><button type="button" class="flat-filter" data-blk="p" data-cs="p-blok" data-en="p-block">p-blok</button><button type="button" class="flat-filter" data-blk="d" data-cs="d-blok" data-en="d-block">d-blok</button><button type="button" class="flat-filter" data-blk="f" data-cs="f-blok" data-en="f-block">f-blok</button></div><input class="search flat-search" id="flatSearch" type="search" autocomplete="off" placeholder="Značka, název nebo protonové číslo" aria-label="Hledat v periodické tabulce"><span class="flat-count" id="flatCount" aria-live="polite"></span><button class="iconbtn" id="flatClose" aria-label="Zavřít"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="flat-scroll" id="flatScroll"><div class="flat-grid" id="flatGrid"></div></div></div>
+<details class="fold" id="aboutFold"><summary id="aboutFoldSummary">Info o programu</summary><div class="fold-body"><p class="tb-lbl" data-cs="Aplikaci vytvořil Luděk Sušický s pomocí modelu GPT-6.2 Astra." data-en="Luděk Sušický developed this application with the help of GPT-6.2 Astra.">Aplikaci vytvořil Luděk Sušický s pomocí modelu GPT-6.2 Astra.</p><h4 data-cs="Jak je model zkonstruován" data-en="How the model is constructed">Jak je model zkonstruován</h4><ol><li><strong data-cs="Elipsy:" data-en="Ellipses:">Elipsy:</strong> <span data-cs="Tři elipsy sdílejí střed a leží ve vzájemně kolmých rovinách XY, XZ a YZ. Každá perioda tvoří soustředný pás s vlastní barvou. Prvky s a p sledují skupiny 1, 2 a 13–18; blok d skupiny 3–12; blok f protonové číslo." data-en="Three ellipses share a centre in the mutually perpendicular XY, XZ and YZ planes. Each period forms a band with its own colour. The s and p elements follow groups 1, 2 and 13–18. The d block follows groups 3–12. The f elements are ordered by atomic number.">Tři elipsy sdílejí střed a leží ve vzájemně kolmých rovinách XY, XZ a YZ. Každá perioda tvoří soustředný pás s vlastní barvou. Prvky s a p sledují skupiny 1, 2 a 13–18; blok d skupiny 3–12; blok f protonové číslo.</span></li><li><strong data-cs="Koule:" data-en="Sphere:">Koule:</strong> <span data-cs="Jeden sférický povrch se sedmi rovnoběžkami period a centrální hvězdou. Polohu prvku na rovnoběžce určuje skupina nebo pořadí v řadě f." data-en="A single spherical surface with seven period parallels and a central star. An element’s position on its parallel follows its group or its order in the f series.">Jeden sférický povrch se sedmi rovnoběžkami period a centrální hvězdou. Polohu prvku na rovnoběžce určuje skupina nebo pořadí v řadě f.</span></li><li><strong data-cs="Prostorová tabulka:" data-en="Spatial table:">Prostorová tabulka:</strong> <span data-cs="Klasické uspořádání periodické tabulky rozčleněné do prostorových blokových vrstev." data-en="The familiar periodic table is arranged in layers according to electron block.">Klasické uspořádání periodické tabulky rozčleněné do prostorových blokových vrstev.</span></li></ol><h4 data-cs="Mapa protínajících se rovin a sfér" data-en="Guide to the planes and spheres">Mapa protínajících se rovin a sfér</h4><div class="mapkey"><div><b>s / p</b><span data-cs="Hlavní svislá rovina · periody 1–7" data-en="Main vertical plane · periods 1–7">Hlavní svislá rovina · periody 1–7</span></div><div><b>d</b><span data-cs="Vodorovná rovina · periody 4–7" data-en="Horizontal plane · periods 4–7">Vodorovná rovina · periody 4–7</span></div><div><b>f</b><span data-cs="Kolmá svislá rovina · periody 6–7" data-en="Perpendicular vertical plane · periods 6–7">Kolmá svislá rovina · periody 6–7</span></div><div><b data-cs="Koule" data-en="Sphere"><span data-cs="Koule" data-en="Sphere">Koule</span></b><span data-cs="Sedm rovnoběžek period s centrální hvězdou" data-en="Seven period parallels and a central star">Sedm rovnoběžek period s centrální hvězdou</span></div></div><p data-cs="Barva určuje periodu, rovina nebo vrstva elektronový blok. Každý prvek má právě jeden sektor. Poloměr vyjadřuje pořadí periody, nikoli skutečnou velikost atomu." data-en="Colour identifies the period. The plane or layer identifies the electron block. Each element has one sector. The radius represents the period number.">Barva určuje periodu, rovina nebo vrstva elektronový blok. Každý prvek má právě jeden sektor. Poloměr vyjadřuje pořadí periody, nikoli skutečnou velikost atomu.</p><h4 data-cs="Jak se s aplikací učit" data-en="How to learn with the app">Jak se s aplikací učit</h4>
+<ul>
+<li data-cs="Předpověď, ověření a vysvětlení. Odhadni například skupenství gallia a rtuti, změň teplotu v laboratoři a výsledek odůvodni pomocí teplot tání." data-en="Predict, test and explain. For example, predict the states of gallium and mercury, change the temperature in the lab, and explain the result using their melting points.">Předpověď, ověření a vysvětlení. Odhadni například skupenství gallia a rtuti, změň teplotu v laboratoři a výsledek odůvodni pomocí teplot tání.</li>
+<li data-cs="Porovnávání reprezentací a práce s daty. Sleduj chlor v elipsách, na kouli a v tabulce. U beryllia a boru porovnej ionizační energie a vysvětli změnu pomocí konfigurace." data-en="Compare representations and interpret data. Follow chlorine through the ellipses, globe and table. Compare the ionization energies of beryllium and boron, then explain the change using their electron configurations.">Porovnávání reprezentací a práce s daty. Sleduj chlor v elipsách, na kouli a v tabulce. U beryllia a boru porovnej ionizační energie a vysvětli změnu pomocí konfigurace.</li>
+<li data-cs="Postupné nápovědy a práce s chybou. V misi můžeš volbu před potvrzením změnit. Po chybě dostaneš další vodítko a můžeš odpověď opravit." data-en="Step-by-step hints and learning from mistakes. In a mission, you can change your choice before confirming it. After a mistake, you get a clue and can try again.">Postupné nápovědy a práce s chybou. V misi můžeš volbu před potvrzením změnit. Po chybě dostaneš další vodítko a můžeš odpověď opravit.</li>
+</ul><h4 data-cs="Co odpovídá fyzice" data-en="The physical meaning">Co odpovídá fyzice</h4><p data-cs="Protonové číslo, konfigurace a počet elektronů v jednotlivých slupkách popisují neutrální atom v základním stavu podle datového zdroje. Součet elektronů se kontroluje proti protonovému číslu." data-en="Atomic number, configuration and shell populations describe a neutral ground-state atom according to the data source. Electron totals are checked against atomic numbers.">Protonové číslo, konfigurace a počet elektronů v jednotlivých slupkách popisují neutrální atom v základním stavu podle datového zdroje. Součet elektronů se kontroluje proti protonovému číslu.</p><p data-cs="Elipsy a koule znázorňují uspořádání prvků v periodické soustavě. Orbital je kvantový stav popsaný vlnovou funkcí. Velikosti sektorů ani vzdálenosti mezi nimi nejsou fyzikální veličinou." data-en="The ellipses and sphere show how the elements are arranged in the periodic table. An orbital is a quantum state described by a wave function. The sizes of sectors and distances between them do not measure physical quantities.">Elipsy a koule znázorňují uspořádání prvků v periodické soustavě. Orbital je kvantový stav popsaný vlnovou funkcí. Velikosti sektorů ani vzdálenosti mezi nimi nejsou fyzikální veličinou.</p><p class="fine" data-cs="Blokové zařazení La–Yb / Ac–No a Lu / Lr přebírá konvenci zdroje; u hranice d/f existují různé tabulkové konvence. U velmi těžkých prvků jsou některé údaje teoreticky předpovězené." data-en="This table places La–Yb and Ac–No in the f block, and Lu and Lr in the d block. Other tables use different conventions at this boundary. Some properties of very heavy elements are theoretical predictions.">Blokové zařazení La–Yb / Ac–No a Lu / Lr přebírá konvenci zdroje; u hranice d/f existují různé tabulkové konvence. U velmi těžkých prvků jsou některé údaje teoreticky předpovězené.</p><h4 data-cs="Databáze a zdroje" data-en="Database &amp; sources">Databáze a zdroje</h4><p><a href="https://ciaaw.org/atomic-weights.htm">CIAAW · Standard Atomic Weights 2024</a> · <a href="https://chemdata.nist.gov/dokuwiki/lib/exe/fetch.php?media=chemdata%3Aasms2023%3Aasms2023_flyer_prepress.pdf">NIST SP 966 (2022)</a></p><p id="databaseStatus">Vložená databáze: 118 prvků.</p><p class="fine"><a href="https://github.com/Bowserinator/Periodic-Table-JSON" target="_blank" rel="noopener">Bowserinator / Periodic-Table-JSON</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a><span data-cs=". Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor." data-en=". The application includes selected fields from the database. The author added the Czech element names.">. Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor.</span></p><p class="fine"><a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener"><span data-cs="IUPAC: periodická soustava" data-en="IUPAC periodic table">IUPAC: periodická soustava</span></a> · <a href="https://goldbook.iupac.org/terms/view/A00500" target="_blank" rel="noopener"><span data-cs="IUPAC: atomový orbital" data-en="IUPAC definition of atomic orbital">IUPAC: atomový orbital</span></a><span data-cs=". Model i záložní databáze fungují bez internetu." data-en=". The model and built-in database work offline.">. Model i záložní databáze fungují bez internetu.</span></p><p class="fine"><span data-cs="Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT." data-en="Three.js r180 and OrbitControls are built into this page. Copyright © 2010–2025 three.js authors, MIT licence.">Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT.</span> <a href="https://threejs.org/license" target="_blank" rel="noopener">threejs.org/license</a></p></div></details><section class="section" id="teach"><h3 class="tb-lbl" data-cs="Výukové 3D mise" data-en="Interactive 3D Missions">Výukové 3D mise</h3><p class="fine tb-lbl" data-cs="Hledání prvků v 3D modelu pro žáky od 13 do 19 let." data-en="Find elements in the 3D model. Missions are designed for students aged 13 to 19.">Hledání prvků v 3D modelu pro žáky od 13 do 19 let.</p><button type="button" id="teachBtn" class="teach-launch-btn"><svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px;fill:currentColor;vertical-align:-2px;margin-right:6px;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span class="tb-lbl" data-cs="Spustit výukové mise" data-en="Start 3D Missions">Spustit výukové mise</span></button><button type="button" class="teach-launch-btn" id="openStudyLabs" aria-haspopup="dialog" data-cs="Výukové laboratoře" data-en="Learning labs">Výukové laboratoře</button></section><section class="section" id="install"><h3 id="installTitle">Nainstalovat na plochu</h3><p id="installNote">Aplikace funguje i bez internetu.</p><div id="installBox"><button type="button" id="installBtn" hidden>Nainstalovat</button><ol id="installSteps" hidden><li>Otevřete v Safari stránku s aplikací.</li><li>Klepněte na tlačítko Sdílet.</li><li>Zvolte Přidat na plochu.</li><li>Potvrďte Přidat.</li></ol></div></section><details class="fold"><summary>O autorovi</summary><div class="fold-body"><p><strong>Luděk Sušický</strong></p><p>Biolog, středoškolský a vysokoškolský učitel informatických předmětů</p><div class="author-links"><a href="mailto:ludek.susicky@gmail.com">ludek.susicky@gmail.com</a><a href="https://x.com/ludeksusicky" target="_blank" rel="noopener">X: @ludeksusicky</a><a href="https://www.linkedin.com/in/ludek-susicky/" target="_blank" rel="noopener">LinkedIn: Luděk Sušický</a></div><p>Aplikace byla vytvořena na počest Dmitrije Ivanoviče Mendělejeva jako osobní pocta autorovu oblíbenému a hluboce váženému vědci u příležitosti blížícího se 120. výročí jeho úmrtí (1907–2027). Je zároveň ukázkou moderní SPA (Single Page Application) v jediném souboru, vytvořené v GPT-6.2 Astra.</p><p><strong>MIT © 2026 Luděk Sušický</strong></p><p class="fine">Licence MIT platí pro vlastní kód aplikace. Three.js a OrbitControls mají vlastní licenci MIT; převzatá databáze zůstává pod CC BY-SA 3.0. Úplné znění je v souboru LICENSE v repozitáři aplikace.</p><p><a class="drawer-privacy" href="privacy.html" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px;vertical-align:-2px;margin-right:6px;stroke:currentColor;fill:none;stroke-width:2;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span class="tb-lbl" data-cs="Ochrana soukromí · Privacy Policy" data-en="Privacy Policy · Ochrana soukromí">Ochrana soukromí · Privacy Policy</span></a></p></div></details><a class="drawer-github" href="https://github.com/siberius/new-elementa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.74.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg><span>GitHub · siberius/new-elementa</span></a></nav><button class="scrim" id="teachScrim" hidden aria-label="Zavřít"></button><div class="modal-layer" id="teachModal" role="dialog" aria-modal="true" aria-labelledby="teachTitle" hidden><div class="teach-card"><div class="teach-head"><div class="teach-head-title"><svg class="icon" viewBox="0 0 24 24" style="width:20px;height:20px;fill:#64b5f6;flex-shrink:0;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><h3 id="teachTitle" data-cs="Výukové 3D mise" data-en="3D learning missions">Výukové 3D mise</h3></div><span class="teach-mode-label" id="teachModeLabel"></span><div class="teach-head-actions"><button type="button" class="iconbtn" id="teachLanguage" lang="en" aria-label="EN – Přepnout do angličtiny">EN</button><button class="iconbtn" id="teachToggle" aria-label="Připnout nahoru do 3D" title="Připnout nahoru do 3D"><svg class="icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><button class="iconbtn" id="teachClose" aria-label="Zavřít" title="Zavřít"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="teach-tabs" id="teachTabs"><button type="button" class="teach-tab-btn is-active" data-tm="zs"><span class="tab-badge" data-cs="ZŠ" data-en="13–15">ZŠ</span><strong data-cs="Objevitel" data-en="Explorer">Objevitel</strong><small data-cs="Výběr prvku" data-en="Identify an element">Výběr prvku</small></button><button type="button" class="teach-tab-btn" data-tm="ss"><span class="tab-badge" data-cs="SŠ" data-en="16–19">SŠ</span><strong data-cs="Analytik" data-en="Analyst">Analytik</strong><small data-cs="Zdůvodnění volby" data-en="Explain your choice">Zdůvodnění volby</small></button><button type="button" class="teach-tab-btn" data-tm="research"><strong data-cs="Badatel" data-en="Investigator">Badatel</strong><small data-cs="Porovnání dat" data-en="Compare data">Porovnání dat</small></button><button type="button" class="teach-tab-btn" data-tm="defence"><strong data-cs="Obhájce modelu" data-en="Model defender">Obhájce modelu</strong><small data-cs="Důkazy napříč pohledy" data-en="Evidence across views">Důkazy napříč pohledy</small></button><button type="button" class="teach-tab-btn" data-tm="flat"><span class="tab-badge">3D</span><strong data-cs="3D Periodická tabulka" data-en="3D periodic table">3D Periodická tabulka</strong><small data-cs="Prostorová tabulka a filtry" data-en="Spatial table and filters">Prostorová tabulka a filtry</small></button><button type="button" class="teach-tab-btn" data-tm="stats"><span class="tab-badge"><svg class="icon" viewBox="0 0 24 24" style="width:13px;height:13px;stroke-width:2;vertical-align:-1px;"><path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-4"/><path d="M4 3h16v6a8 8 0 0 1-7.1 7.95M12 17v4M8 21h8"/></svg></span><strong data-cs="Moje skóre" data-en="My score">Moje skóre</strong><small data-cs="Přehled pokroku" data-en="Progress overview">Přehled pokroku</small></button></div><div class="teach-body" id="teachBody"></div></div></div><div class="flat" id="flat" hidden><div class="flat-bar"><strong id="flatTitle">Periodická tabulka</strong><div class="flat-filters" id="flatFilters" role="toolbar" aria-label="Filtrovat podle bloku"><button type="button" class="flat-filter is-active" data-blk="all" data-cs="Vše" data-en="All">Vše</button><button type="button" class="flat-filter" data-blk="s" data-cs="s-blok" data-en="s-block">s-blok</button><button type="button" class="flat-filter" data-blk="p" data-cs="p-blok" data-en="p-block">p-blok</button><button type="button" class="flat-filter" data-blk="d" data-cs="d-blok" data-en="d-block">d-blok</button><button type="button" class="flat-filter" data-blk="f" data-cs="f-blok" data-en="f-block">f-blok</button></div><input class="search flat-search" id="flatSearch" type="search" autocomplete="off" placeholder="Značka, název nebo protonové číslo" aria-label="Hledat v periodické tabulce"><span class="flat-count" id="flatCount" aria-live="polite"></span><button class="iconbtn" id="flatClose" aria-label="Zavřít"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="flat-scroll" id="flatScroll"><div class="flat-grid" id="flatGrid"></div></div></div>
 <div class="selection-status" role="status" id="selectionStatus"></div>
 <section class="detail" id="detail" aria-label="Detail vybraného prvku"><button type="button" class="sheet-handle" id="sheetHandle" aria-controls="detail" aria-label="Změnit výšku panelu"><span class="sheet-pill"></span></button><div class="detailTop"><div class="symbol"><small id="atomicNumber"></small><span id="symbol"></span></div><div class="detail-nav-arrows"><button type="button" class="iconbtn detail-nav-btn" id="previous" title="Předchozí prvek (←)" aria-label="Předchozí prvek"><svg class="icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="iconbtn detail-nav-btn" id="next" title="Následující prvek (→)" aria-label="Následující prvek"><svg class="icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div><div class="detail-head-actions"><button class="iconbtn" id="shareDetail" title="Sdílet prvek" aria-label="Sdílet prvek"><svg class="icon" viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button><button class="iconbtn sheet-toggle-btn" id="sheetExpand" aria-label="Přepnout velikost panelu"><svg class="icon sheet-icon-expand" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button><button class="iconbtn" id="closeDetail" aria-label="Zavřít detail"><svg class="icon" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></div><h2 id="elementName" tabindex="-1"></h2><p class="subtitle" id="englishName"></p><div class="tags" id="tags"></div><div class="detail-body" id="detailBody"><div class="detail-actions"><button class="iconbtn" id="focusElement" title="Zaostřit na prvek" aria-label="Zaostřit na prvek"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button><button class="iconbtn" id="unfoldDetail" title="Rozložit / složit model" aria-label="Rozložit model"><svg class="icon" viewBox="0 0 24 24"><path d="m2 17 10 5 10-5M2 12l10 5 10-5M12 2 2 7l10 5 10-5z"/></svg></button></div><section class="learning"><h3>Objevuj souvislosti</h3><div class="learning-segment" role="group" aria-label="Režim souvislostí"><button type="button" class="learn-btn" data-learn="period" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="12" r="2.5" fill="currentColor"/><circle cx="17" cy="12" r="2.5" fill="currentColor"/></svg><span data-cs="Perioda" data-en="Period">Perioda</span></button><button type="button" class="learn-btn" data-learn="group" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="7" r="2.5" fill="currentColor"/><circle cx="12" cy="17" r="2.5" fill="currentColor"/></svg><span data-cs="Skupina / řada" data-en="Group / series">Skupina / řada</span></button><button type="button" class="learn-btn" data-learn="pair" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="M7 16V8m0 0l-3 3m3-3l3 3M17 8v8m0 0l-3-3m3 3l3-3" stroke="currentColor" stroke-width="1.8"/></svg><span>Srovnat</span></button></div><p id="learningText"></p></section><div class="relation" id="relation" hidden></div><dl class="facts" id="facts"></dl><h3>Elektronová konfigurace · základní stav</h3><div class="config" id="config"></div><h3>Elektrony v jednotlivých slupkách</h3><div id="shells"></div><p class="fine" id="shellNote"></p><p class="fine">Neutrony závisejí na konkrétním izotopu. Z průměrné atomové hmotnosti jejich počet neurčujeme.</p><div class="source" id="detailSource"></div></div></section>
 <dialog id="studyDialog" class="study-dialog" aria-labelledby="studyTitle">
@@ -5136,15 +5152,21 @@ var shareBtn=ie("shareDetail");if(shareBtn){shareBtn.onclick=()=>{triggerHaptic(
 function triggerHaptic(ms=12){try{if(navigator.vibrate)navigator.vibrate(ms)}catch(e){}}
 var searchDetailOrigin=null;
 function openSearchDetail(z,input){
+  if(missionIsActive()){
+    if(input===ie("search"))In(!1);
+    TeHandleElementClick(TeEl(z));
+    ie("teCandidate")?.focus({preventScroll:true});
+    return;
+  }
   searchDetailOrigin=input;
   Bi(z,!1);
   if(input===ie("search"))In(!1);
   ie("elementName").focus({preventScroll:!0});
 }
-function Bi(i,e=!0,q=!1,refresh=!1){let t=en.find(l=>l.number===i);if(!t)return;if(!refresh){
+function Bi(i,e=!0,q=!1,refresh=!1,showMissionDetail=!1){let t=en.find(l=>l.number===i);if(!t)return;if(!refresh){
+  if(!showMissionDetail&&TeHandleElementClick(t))return;
   triggerHaptic(14);
   TeNote(i);
-  if(typeof TeHandleElementClick==="function")TeHandleElementClick(t);
   if(it?.number!==i)ie("selectionStatus").textContent=`${Gr(t)} (${t.symbol}), Z ${i}`;
   Wt.add(t.period);
 }it=t,ln(),Fi(),q||(ie("detail").classList.contains("open")||pushModalState("detail"),ie("detail").classList.add("open"),innerWidth<=760&&(!ie("detail").classList.contains("sheet-peek")&&!ie("detail").classList.contains("sheet-full")&&setSheetSnap("half")),updateThumbBar()),e&&In(!1),ie("detail").style.setProperty("--element",rl(t)),ie("atomicNumber").textContent=`Z = ${t.number}`,ie("symbol").textContent=t.symbol,ie("elementName").textContent=Gr(t),ie("englishName").textContent=(St==="cs"?t.name+" \xB7 ":"")+(t.family==="halogen"?halogenDescription(t,cx(t),St==="en"):cx(t)),ie("tags").replaceChildren();for(let l of[Xe(`${t.period}. perioda`,`Period ${t.period}`),Xe(`blok ${t.block}`,`block ${t.block}`),t.block==="f"?Xe("f-\u0159ada zvolen\xE9 konvence","f-series in this convention"):Xe(`skupina ${t.group}`,`group ${t.group}`)]){let c=document.createElement("span");c.className="tag",c.textContent=l,ie("tags").append(c)}let n=Xe("neuvedeno","not available");gx([[Xe("Protony / elektrony","Protons / electrons"),`${i} / ${i}`],[weightLabel(t.atomic_weight,St==="en"),formatAtomicWeight(t.atomic_weight,St==="en")],[Xe("Skupenstv\xED (zdroj)","Phase (source)"),St==="en"?t.phase||n:{Gas:"plyn",Liquid:"kapalina",Solid:"pevn\xE1 l\xE1tka"}[t.phase]||n],[Xe("Elektronegativita (Pauling)","Electronegativity (Pauling)"),nl(t.electronegativity_pauling)],...physicalRows(t,St==="en")]),_x(configurationLabel(t,St==="en")),ie("shells").replaceChildren(),t.shells.forEach((l,c)=>{let h=document.createElement("div");h.className="shellrow";let u=document.createElement("span");u.textContent=`n=${c+1}`;let d=document.createElement("div");d.className="shelltrack";let p=document.createElement("div");p.className="shellfill",p.style.width=l/Math.max(...t.shells)*100+"%",d.append(p);let g=document.createElement("span");g.textContent=l,h.append(u,d,g),ie("shells").append(h)});let s=t.shells.reduce((l,c)=>l+c,0);ie("shellNote").textContent=Xe(`Celkem ${s} elektron\u016F = ${t.number} proton\u016F. D\xE9lka pruhu porovn\xE1v\xE1 obsazen\xED slupek; nejde o jejich polom\u011Bry.`,`${s} electrons = ${t.number} protons. Bar lengths compare shell populations, not shell radii.`),ie("previous").disabled=i===1,ie("next").disabled=i===118,ie("detailSource").replaceChildren(document.createTextNode(Xe(`\xDAdaje: Periodic-Table-JSON \xB7 ${Xc()}. `,`Data: Periodic-Table-JSON \xB7 ${Xc()}. `)));let r=document.createElement("a");r.href=t.source,r.textContent=Xe("Podrobnosti a p\u016Fvod dat","Details and data origin"),r.target="_blank",r.rel="noopener",ie("detailSource").append(r);
@@ -5176,6 +5198,7 @@ addEventListener("pointerup",e=>{
   const z=Ud(e);
   if(!z){lastTapNum=null;return}
   const now=performance.now();
+  if(missionIsActive()){TeHandleElementClick(TeEl(z));return}
   if(lastTapNum===z&&now-lastTapTime<380){lastTapNum=null;mx();return}
   lastTapNum=z;lastTapTime=now;
   if(it?.number===z&&ie("detail").classList.contains("open")){
@@ -5186,7 +5209,12 @@ addEventListener("pointerup",e=>{
 },true);
 addEventListener("pointercancel",e=>{if(Fs.delete(e.pointerId)){Di=null;lastTapNum=null}},true);
 addEventListener("blur",()=>{Fs.clear();Di=null;lastTapNum=null});
-Bt.domElement.addEventListener("pointermove",i=>{cancelMovedTap(i);if(i.pointerType!=="mouse"||Fs.size)return;let e=Ud(i);il!==e&&(il=e,Fi(),Bt.domElement.style.cursor=e?"pointer":"grab");let t=ie("tooltip");if(t.style.display=e?"block":"none",e){let n=en.find(s=>s.number===e);t.textContent=`${n.symbol} \xB7 ${Gr(n)} \xB7 Z ${e}`,t.style.left=Math.min(i.clientX+14,innerWidth-200)+"px",t.style.top=Math.max(80,i.clientY-32)+"px"}});Bt.domElement.addEventListener("pointerleave",()=>{ie("tooltip").style.display="none",il=null,Fi()});document.addEventListener("keydown",i=>{i.key==="Escape"&&!studyDialog.open&&(ie("menu").classList.contains("open")?In(!1):dl())});var kbT=0;function Kb(i){if(studyDialog.open||i.ctrlKey||i.metaKey||i.altKey||i.shiftKey)return;let e=i.target,t=e&&(e.tagName||"");if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT"||e&&e.isContentEditable||ie("menu").classList.contains("open"))return;let o=new A().subVectors(ft.position,qe.target),r=o.length(),f=Math.acos(Ht.clamp(o.y/r,-1,1)),a=Math.atan2(o.x,o.z);if(i.key==="ArrowLeft")a-=.13;else if(i.key==="ArrowRight")a+=.13;else if(i.key==="ArrowUp")f-=.11;else if(i.key==="ArrowDown")f+=.11;else if(i.key==="+"||i.key==="=")r*=.9;else if(i.key==="-"||i.key==="_")r*=1.11;else if(i.key==="Home")return void Oi();else return;i.preventDefault(),kbT=performance.now(),f=Ht.clamp(f,qe.minPolarAngle,qe.maxPolarAngle),r=Ht.clamp(r,qe.minDistance,qe.maxDistance);let s=Math.sin(f);ul(qe.target.clone().add(o.set(r*s*Math.sin(a),r*Math.cos(f),r*s*Math.cos(a))),qe.target,.2)}addEventListener("keydown",Kb);var yx=new A,zr=new A,Li=new A,xd=performance.now(),Mx=0;var modelDirtyUntil,modelWasIdle=false,modelOffset;
+Bt.domElement.addEventListener("pointermove",i=>{cancelMovedTap(i);if(i.pointerType!=="mouse"||Fs.size)return;let e=Ud(i);il!==e&&(il=e,Fi(),Bt.domElement.style.cursor=e?"pointer":"grab");let t=ie("tooltip");if(t.style.display=e?"block":"none",e){let n=en.find(s=>s.number===e);t.textContent=`${n.symbol} \xB7 ${Gr(n)} \xB7 Z ${e}`,t.style.left=Math.min(i.clientX+14,innerWidth-200)+"px",t.style.top=Math.max(80,i.clientY-32)+"px"}});Bt.domElement.addEventListener("pointerleave",()=>{ie("tooltip").style.display="none",il=null,Fi()});document.addEventListener("keydown",event=>{
+  if(event.key!=="Escape"||studyDialog.open)return;
+  if(ie("menu").classList.contains("open"))In(false);
+  else if(!ie("teachModal").hidden)TeClose(true);
+  else if(ie("detail").classList.contains("open"))dl();
+});var kbT=0;function Kb(i){if(studyDialog.open||i.ctrlKey||i.metaKey||i.altKey||i.shiftKey)return;let e=i.target,t=e&&(e.tagName||"");if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT"||e&&e.isContentEditable||ie("menu").classList.contains("open"))return;let o=new A().subVectors(ft.position,qe.target),r=o.length(),f=Math.acos(Ht.clamp(o.y/r,-1,1)),a=Math.atan2(o.x,o.z);if(i.key==="ArrowLeft")a-=.13;else if(i.key==="ArrowRight")a+=.13;else if(i.key==="ArrowUp")f-=.11;else if(i.key==="ArrowDown")f+=.11;else if(i.key==="+"||i.key==="=")r*=.9;else if(i.key==="-"||i.key==="_")r*=1.11;else if(i.key==="Home")return void Oi();else return;i.preventDefault(),kbT=performance.now(),f=Ht.clamp(f,qe.minPolarAngle,qe.maxPolarAngle),r=Ht.clamp(r,qe.minDistance,qe.maxDistance);let s=Math.sin(f);ul(qe.target.clone().add(o.set(r*s*Math.sin(a),r*Math.cos(f),r*s*Math.cos(a))),qe.target,.2)}addEventListener("keydown",Kb);var yx=new A,zr=new A,Li=new A,xd=performance.now(),Mx=0;var modelDirtyUntil,modelWasIdle=false,modelOffset;
 function invalidateModel(){modelDirtyUntil=performance.now()+1450}
 Gn.addEventListener("change",invalidateModel);
 qe.addEventListener("change",invalidateModel);
@@ -5194,7 +5222,7 @@ function Nd(i){
 requestAnimationFrame(Nd);
 if(document.hidden)return;
 let e=Math.min(Math.max(0,i-xd)/1e3,.05);xd=i;
-let t=!!it||ie("menu").classList.contains("open");
+let t=!!it||missionIsActive()||ie("menu").classList.contains("open");
 if(i-Jc>4000&&!t&&!$c)userInterruptedSpin=!1;
 let allowSpin=Hr&&(targetViewMode==="ellipses"||targetViewMode==="sphere")&&!userInterruptedSpin;
 if(allowSpin&&!t&&!$c&&!jt&&!oi&&(!kbT||i-kbT>1500)&&!Gn.matches&&i-Jc>900){Ps=Math.min(1,Ps+e/.9),qe.autoRotate=!0,qe.autoRotateSpeed=.38*Gc(Ps)}else{Ps=0;qe.autoRotate=!1}
@@ -5219,7 +5247,7 @@ if(!Gn.matches&&!qL2&&!modelWasIdle){
 modelWasIdle=false;
 let uf=(Ns(7)+1.7)*Ds;
 for(let p=0;p<3;p++)K3[p]=K4.copy(ft.position).addScaledVector(PN[p],-uf).dot(PN[p])<0;
-if(jt){let h=Math.min(1,(i-jt.start)/jt.duration),u=Gc(h,.77,0,.175,1);ft.position.lerpVectors(jt.from,jt.to,u),qe.target.lerpVectors(jt.targetFrom,jt.targetTo,u),ft.lookAt(qe.target),h===1&&(jt=null)}if(oi){let h=Math.min(1,(i-oi.start)/650);Ds=Ht.lerp(oi.from,oi.to,Gc(h,.77,0,.175,1)),th(),eh(),h===1&&(oi=null)}tl=Gn.matches?Us:Ht.damp(tl,Us,12,e),Math.abs(tl)>.05?ft.setViewOffset(Qt.clientWidth,Qt.clientHeight,0,tl,Qt.clientWidth,Qt.clientHeight):ft.clearViewOffset(),ft.updateMatrixWorld();let s=hl(),r=Qc(),o=s.length?s:r.length?r:it?[it.number]:[],a=[],Lb=[],l=Qt.clientHeight/(2*Math.tan(Ht.degToRad(ft.fov/2)));var previousSphereT=sphereT,previousTableT=tableT;var targetT=targetViewMode==="sphere"?1:0;sphereT=Gn.matches?targetT:Ht.damp(sphereT,targetT,5.2,e);if(Math.abs(sphereT-targetT)<.002)sphereT=targetT;var easedT=Gc(sphereT,.23,1,.32,1);if(globeGroup){globeGroup.visible=sphereT>.005;if(globeGroup.visible){if(globeMat)globeMat.opacity=.04*easedT;for(var ri of periodRings)ri.material.opacity=.68*easedT;for(var mi of meridianRings)mi.material.opacity=.22*easedT;if(starGroup){var pulse=Gn.matches?0:i;var starPulse=1+.05*Math.sin(pulse*.0032);starGroup.scale.setScalar(starPulse);if(window.starRaysSprite){window.starRaysSprite.material.rotation+=Gn.matches?0:e*.09;}if(window.starCoreSprite){window.starCoreSprite.material.rotation-=Gn.matches?0:e*.025;}if(starCoreMat)starCoreMat.opacity=(.94+.06*Math.sin(pulse*.005))*easedT;if(starGlowMat)starGlowMat.opacity=(.35+.1*Math.sin(pulse*.0035))*easedT;if(starSpikeMat)starSpikeMat.opacity=(.75+.18*Math.sin(pulse*.006+1.2))*easedT}}}var targetTableT=targetViewMode==="table"?1:0;tableT=Gn.matches?targetTableT:Ht.damp(tableT,targetTableT,5.2,e);if(Math.abs(tableT-targetTableT)<.002)tableT=targetTableT;var easedTableT=Gc(tableT,.23,1,.32,1);if(Ds&&(previousSphereT!==sphereT||previousTableT!==tableT))th();var targetExtrudeT=(targetViewMode==="table"&&tableExtrude)?1:0;tableExtrudeT=Gn.matches?targetExtrudeT:Ht.damp(tableExtrudeT,targetExtrudeT,6.0,e);if(Math.abs(tableExtrudeT-targetExtrudeT)<.002)tableExtrudeT=targetExtrudeT;if(tablePlanesGroup){tablePlanesGroup.visible=tableT>.005;if(tablePlanesGroup.visible){for(var ttm of tableTileMeshList){var ttmVis=Wt.has(ttm.el.period);ttm.mesh.visible=ttmVis;ttm.edge.visible=ttmVis;if(ttmVis){var isTarget=it&&it.number===ttm.el.number;var isHit=tableSearchHits?tableSearchHits.has(ttm.el.number):true;var baseTileOp=isTarget?.7:(tableSearchHits?(isHit?.7:.08):(.36*ttm.d.dim));ttm.mesh.material.opacity=baseTileOp*easedTableT;ttm.edge.material.opacity=(isTarget?.95:(isHit?.85:.15))*easedTableT;var bZ=getTableBlockZOffset(ttm.el)*tableExtrudeT;ttm.mesh.position.z=ttm.d.tableAnchor.z+bZ+(ttm.d.lift||0);ttm.edge.position.z=ttm.d.tableAnchor.z+bZ+(ttm.d.lift||0)}}}}for(const link of tableRowLinks){
+if(jt){let h=Math.min(1,(i-jt.start)/jt.duration),u=Gc(h,.77,0,.175,1);ft.position.lerpVectors(jt.from,jt.to,u),qe.target.lerpVectors(jt.targetFrom,jt.targetTo,u),ft.lookAt(qe.target),h===1&&(jt=null)}if(oi){let h=Math.min(1,(i-oi.start)/650);Ds=Ht.lerp(oi.from,oi.to,Gc(h,.77,0,.175,1)),th(),eh(),h===1&&(oi=null)}tl=Gn.matches?Us:Ht.damp(tl,Us,12,e),Math.abs(tl)>.05?ft.setViewOffset(Qt.clientWidth,Qt.clientHeight,0,tl,Qt.clientWidth,Qt.clientHeight):ft.clearViewOffset(),ft.updateMatrixWorld();const selectedZ=missionCandidate()??it?.number;let s=hl(),r=Qc(),o=missionIsActive()?(selectedZ?[selectedZ]:[]):s.length?s:r.length?r:it?[it.number]:[],a=[],Lb=[],l=Qt.clientHeight/(2*Math.tan(Ht.degToRad(ft.fov/2)));var previousSphereT=sphereT,previousTableT=tableT;var targetT=targetViewMode==="sphere"?1:0;sphereT=Gn.matches?targetT:Ht.damp(sphereT,targetT,5.2,e);if(Math.abs(sphereT-targetT)<.002)sphereT=targetT;var easedT=Gc(sphereT,.23,1,.32,1);if(globeGroup){globeGroup.visible=sphereT>.005;if(globeGroup.visible){if(globeMat)globeMat.opacity=.04*easedT;for(var ri of periodRings)ri.material.opacity=.68*easedT;for(var mi of meridianRings)mi.material.opacity=.22*easedT;if(starGroup){var pulse=Gn.matches?0:i;var starPulse=1+.05*Math.sin(pulse*.0032);starGroup.scale.setScalar(starPulse);if(window.starRaysSprite){window.starRaysSprite.material.rotation+=Gn.matches?0:e*.09;}if(window.starCoreSprite){window.starCoreSprite.material.rotation-=Gn.matches?0:e*.025;}if(starCoreMat)starCoreMat.opacity=(.94+.06*Math.sin(pulse*.005))*easedT;if(starGlowMat)starGlowMat.opacity=(.35+.1*Math.sin(pulse*.0035))*easedT;if(starSpikeMat)starSpikeMat.opacity=(.75+.18*Math.sin(pulse*.006+1.2))*easedT}}}var targetTableT=targetViewMode==="table"?1:0;tableT=Gn.matches?targetTableT:Ht.damp(tableT,targetTableT,5.2,e);if(Math.abs(tableT-targetTableT)<.002)tableT=targetTableT;var easedTableT=Gc(tableT,.23,1,.32,1);if(Ds&&(previousSphereT!==sphereT||previousTableT!==tableT))th();var targetExtrudeT=(targetViewMode==="table"&&tableExtrude)?1:0;tableExtrudeT=Gn.matches?targetExtrudeT:Ht.damp(tableExtrudeT,targetExtrudeT,6.0,e);if(Math.abs(tableExtrudeT-targetExtrudeT)<.002)tableExtrudeT=targetExtrudeT;if(tablePlanesGroup){tablePlanesGroup.visible=tableT>.005;if(tablePlanesGroup.visible){for(var ttm of tableTileMeshList){var ttmVis=Wt.has(ttm.el.period);ttm.mesh.visible=ttmVis;ttm.edge.visible=ttmVis;if(ttmVis){var isTarget=selectedZ===ttm.el.number;var isHit=tableSearchHits?tableSearchHits.has(ttm.el.number):true;var baseTileOp=isTarget?.7:(tableSearchHits?(isHit?.7:.08):(.36*ttm.d.dim));ttm.mesh.material.opacity=baseTileOp*easedTableT;ttm.edge.material.opacity=(isTarget?.95:(isHit?.85:.15))*easedTableT;var bZ=getTableBlockZOffset(ttm.el)*tableExtrudeT;ttm.mesh.position.z=ttm.d.tableAnchor.z+bZ+(ttm.d.lift||0);ttm.edge.position.z=ttm.d.tableAnchor.z+bZ+(ttm.d.lift||0)}}}}for(const link of tableRowLinks){
   const [main,row]=link.userData.endpoints;
   link.visible=tableT>.3&&tableExtrudeT>.01&&Wt.has(row.e.period);
   if(link.visible){
@@ -5236,7 +5264,7 @@ ie("tableConnectorLegend").hidden=!(targetViewMode==="table"&&tableExtrude&&tabl
 var spNav=ie("sphereNav");if(spNav){spNav.hidden=targetViewMode!=="sphere"||sphereT<=.3;if(!spNav.hidden){var isIns=ft.position.distanceTo(qe.target)<5.5;
 var label=isIns?Xe("Pohled zvenčí","Outside view"):Xe("Pohled zevnitř","Inside view");
 if(ie("btnInsideLbl").textContent!==label)ie("btnInsideLbl").textContent=label;
-ie("btnInsideToggle").setAttribute("aria-pressed",String(isIns));}}var tbNav=ie("tableNav");if(tbNav){tbNav.hidden=targetViewMode!=="table"||tableT<=.3;if(!tbNav.hidden)updateTableTilt();}var activeTableSearch=targetViewMode==="table"?tableSearchHits:null;for(let h of yn){let u=h.e.number===it?.number,d=h.e.number===il,p=Wt.has(h.e.period),g=o.includes(h.e.number);Li.lerpVectors(h.ellipseAnchor,h.sphereAnchor,easedT);h.anchor.lerpVectors(Li,h.tableAnchor,easedTableT);if(tableT>0.005){h.anchor.z+=getTableBlockZOffset(h.e)*tableExtrudeT*easedTableT;}zr.lerpVectors(h.ellipseNormal,h.sphereNormal,easedT);h.normal.lerpVectors(zr,h.tableNormal,easedTableT).normalize();h.mesh.visible=sphereT<.05&&tableT<.05&&p,h.edge.visible=sphereT<.05&&tableT<.05&&p;let isSearchHit=activeTableSearch?activeTableSearch.has(h.e.number):true;let targetDim=activeTableSearch?(isSearchHit?1:.14):(o.length&&!g?.42:1);let targetLift=activeTableSearch?(isSearchHit?.22:0):(u?.075:0);let targetEmissive=activeTableSearch?(isSearchHit?.75:.02):(u?.38:g?.2:d?.16:.07);h.dim=Gn.matches?targetDim:Ht.damp(h.dim,targetDim,18,e),h.lift=Gn.matches?targetLift:Ht.damp(h.lift,targetLift,18,e),h.mesh.material.color.setScalar(h.dim),h.mesh.material.emissiveIntensity=Ht.damp(h.mesh.material.emissiveIntensity,targetEmissive,18,e),h.atom.position.copy(h.anchor).addScaledVector(h.normal,h.lift),h.atom.material.color.set(Td(h.e)).multiplyScalar(h.dim),h.edge.material.opacity=g||u||(activeTableSearch&&isSearchHit)?.85:.4,zr.copy(Pn?h.atom.position:h.anchor).add(h.group.position),h.label.position.copy(Pn?h.atom.position:h.anchor).addScaledVector(yx.copy(ft.position).sub(zr).normalize(),Pn?.27:.09),h.label.scale.set(u?.68:.57,u?.567:.475,1),zr.copy(h.label.position).add(h.group.position);let x=ft.position.distanceTo(zr),m=l*.57/x;Li.copy(zr).project(ft);var isIns=ft.position.distanceTo(qe.target)<5.5;let isBackface=sphereT>.25&&!isIns&&!u&&(zr.copy(h.sphereNormal).dot(yx.copy(ft.position).sub(h.sphereAnchor).normalize())<0.08);let prevLvl=h.label.userData.level||1;let f=(u||d)?3:(prevLvl===3?(m>85?3:(m>48?2:1)):prevLvl===2?(m>95?3:(m>42?2:1)):(m>95?3:(m>50?2:1)));(f!==h.label.userData.level||St!==h.label.userData.lang)&&Cd(h,f);h.label.visible=p&&Is&&!isBackface;if(h.label.visible&&Li.z<1&&Li.z>-1&&Math.abs(Li.x)<1.1&&Math.abs(Li.y)<1.1&&(m>14||u)){let isVisBonus=h.labelAlpha>.35?35:0;let basePrio=u?1e3:d?900:(activeTableSearch&&isSearchHit?850:g?500:(100-x));let wBox=tableT>.35?m*.38:(sphereT>.35?m*.55:m*.58);let hBox=tableT>.35?m*.32:(sphereT>.35?m*.46:m*.48);a.push({o:h,x:(Li.x+1)*Qt.clientWidth/2,y:(1-Li.y)*Qt.clientHeight/2,w:wBox,h:hBox,priority:basePrio+isVisBonus});}else{h.label.material.opacity=0;h.labelAlpha=0;}}updateModelGuides();a.sort((h,u)=>u.priority-h.priority);let c=[];for(let h of a){let d=c.some(p=>Math.abs(h.x-p.x)<(h.w+p.w)/2&&Math.abs(h.y-p.y)<(h.h+p.h)/2)&&h.o.e.number!==it?.number?0:h.o.dim;h.o.labelAlpha=Gn.matches?d:Ht.damp(h.o.labelAlpha,d,20,e);h.o.label.material.opacity=h.o.labelAlpha;d>0&&c.push(h);}it&&it.number!==TeSync&&(TeSync=it.number,TeSync2()),Mx++%20===0&&(ie("motionNote").textContent=Gn.matches?Xe("Omezen\xFD pohyb podle nastaven\xED syst\xE9mu.","Reduced motion follows your system setting."):Hr&&t?Xe("Automatick\xE1 rotace je p\u0159i \u010Dten\xED pozastavena.","Auto-rotation is paused while reading."):Xe("Dotyk p\u0159eru\u0161\xED automatick\xFD pohyb. P\u0159ibli\u017Ete pro podrobn\u011Bj\u0161\xED popisky.","Touch interrupts automatic motion. Zoom in for richer labels.")),Bt.render(Wr,ft)}try{if(!Ad(en))throw Error("Ne\xFApln\xE1 nebo nekonzistentn\xED data");cl(),Oi("perspective",!1),ie("loader").hidden=!0,requestAnimationFrame(Nd);try{var _u=new URLSearchParams(location.search),_m=_u.get("mode")||(location.hash&&!location.hash.startsWith("#element-")?location.hash.slice(1):"")||savedSettings.viewMode;setViewMode(_m==="sphere"||_m==="table"||_m==="ellipses"?_m:"ellipses");if(location.hash&&location.hash.startsWith("#element-")){var _elNum=parseInt(location.hash.replace("#element-",""),10);if(_elNum>=1&&_elNum<=118)setTimeout(()=>Bi(_elNum),300)}}catch(e){}}catch(i){ie("loader").querySelector("strong").textContent="Model se nepoda\u0159ilo sestavit",ie("loader").querySelector("span").textContent=i.message,console.error(i)}var Os={"New Elementa \xB7 prostorov\xE1 mapa prvk\u016F":"New Elementa \xB7 spatial map of the elements","PROSTOROV\xC1 MAPA PRVK\u016E":"SPATIAL MAP OF THE ELEMENTS","118 prvk\u016F \xB7 7 period \xB7 3 roviny":"118 elements \xB7 7 periods \xB7 3 planes","Periodick\xE1 soustava":"The periodic table","V nov\xE9 dimenzi":"In a new dimension","Prot\xEDnaj\xEDc\xED se elipsy, spole\u010Dn\xFD st\u0159ed.":"Intersecting ellipses, one shared centre.","Vyberte prvek a prozkoumejte jeho atom.":"Select an element and explore its atom.","P\u0159ipravuji 118 prvk\u016F\u2026":"Preparing 118 elements\u2026","Ta\u017Een\xEDm ot\xE1\u010Dejte \xB7 klepnut\xEDm objevujte":"Drag to rotate \xB7 tap to explore","Kl\xE1vesnice: \u2190 \u2192 ot\xE1\u010Den\xED \xB7 \u2191 \u2193 naklon\u011Bn\xED \xB7 + \u2212 zoom \xB7 Home v\xFDchoz\xED pohled":"Keyboard: \u2190 \u2192 rotate \xB7 \u2191 \u2193 tilt \xB7 + \u2212 zoom \xB7 Home reset view","Kole\u010Dko / dva prsty: zoom \xB7 prav\xE9 tla\u010D\xEDtko / dva prsty: posun":"Wheel / pinch: zoom \xB7 right drag / two fingers: pan","Mapa & ovl\xE1d\xE1n\xED":"Map & controls","NAJ\xCDT PRVEK":"FIND AN ELEMENT","Periody \xB7 vrstvy modelu":"Periods \xB7 model layers","Zobrazit v\u0161echny":"Show all","Jen vybran\xE1 perioda":"Isolate selected period","Mapa prot\xEDnaj\xEDc\xEDch se elips":"Map of intersecting ellipses","Hlavn\xED svisl\xE1 rovina \xB7 periody 1\u20137":"Main vertical plane \xB7 periods 1\u20137","Vodorovn\xE1 rovina \xB7 periody 4\u20137":"Horizontal plane \xB7 periods 4\u20137","Kolm\xE1 svisl\xE1 rovina \xB7 periody 6\u20137":"Perpendicular vertical plane \xB7 periods 6\u20137","Barva ur\u010Duje periodu, rovina elektronov\xFD blok. Ka\u017Ed\xFD prvek m\xE1 pr\xE1v\u011B jeden sektor. Polom\u011Br vyjad\u0159uje po\u0159ad\xED periody, nikoli velikost atomu.":"Colour represents the period; the plane represents the electron block. Each element occupies one sector. Radius represents period order, not atomic size.","Vzhled a pohyb":"Appearance & motion","Barvy sektor\u016F":"Sector colours",Periody:"Periods","Elektronov\xE9 bloky":"Electron blocks","Kategorie prvk\u016F":"Element categories","Popisky prvk\u016F":"Element labels","Automatick\xE9 ot\xE1\u010Den\xED":"Auto-rotate","Pr\u016Fsvitnost p\xE1s\u016F":"Band transparency","Rozestup vrstev":"Layer spacing",Zep\u0159edu:"Front",Shora:"Top",Perspektiva:"Perspective","Jak je model zkonstruov\xE1n":"How the model is constructed","T\u0159i elipsy sd\xEDlej\xED st\u0159ed a le\u017E\xED ve vz\xE1jemn\u011B kolm\xFDch rovin\xE1ch XY, XZ a YZ.":"Three ellipses share a centre in mutually perpendicular XY, XZ and YZ planes.","Ka\u017Ed\xE1 perioda tvo\u0159\xED soust\u0159edn\xFD p\xE1s s vlastn\xED barvou.":"Each period forms a concentric band with its own colour.","P\xE1s se rozd\u011Bl\xED na sektory. Prvky s a p sleduj\xED skupiny 1, 2 a 13\u201318; blok d skupiny 3\u201312; blok f protonov\xE9 \u010D\xEDslo.":"Bands are divided into sectors. The s and p elements follow groups 1, 2 and 13\u201318; the d block follows groups 3\u201312; the f block follows atomic number.","Rozestup vrstev m\u016F\u017Ee odhalit skryt\xE9 sektory bez zm\u011Bny jejich period a blok\u016F.":"Layer spacing reveals hidden sectors without changing their periods or blocks.","Co odpov\xEDd\xE1 fyzice":"The physical meaning","Protonov\xE9 \u010D\xEDslo, konfigurace a po\u010Det elektron\u016F v jednotliv\xFDch slupk\xE1ch popisuj\xED neutr\xE1ln\xED atom v z\xE1kladn\xEDm stavu podle datov\xE9ho zdroje. Sou\u010Det elektron\u016F se kontroluje proti protonov\xE9mu \u010D\xEDslu.":"Atomic number, configuration and shell populations describe a neutral ground-state atom according to the data source. Electron totals are checked against atomic numbers.","Elipsy jsou mapou soustavy, nejsou drahami elektron\u016F. Orbital je kvantov\xFD stav popsan\xFD vlnovou funkc\xED. Velikosti sektor\u016F ani vzd\xE1lenosti mezi nimi nejsou fyzik\xE1ln\xED veli\u010Dinou.":"The ellipses map the periodic table; they are not electron trajectories. An orbital is a quantum state described by a wavefunction. Sector sizes and distances are not physical quantities.","Blokov\xE9 za\u0159azen\xED La\u2013Yb / Ac\u2013No a Lu / Lr p\u0159eb\xEDr\xE1 konvenci zdroje; u hranice d/f existuj\xED r\u016Fzn\xE9 tabulkov\xE9 konvence. U velmi t\u011B\u017Ek\xFDch prvk\u016F jsou n\u011Bkter\xE9 \xFAdaje p\u0159edpov\u011Bzen\xE9.":"The La\u2013Yb / Ac\u2013No and Lu / Lr block placement follows the source convention; different conventions exist at the d/f boundary. Some properties of very heavy elements are predicted.","Datab\xE1ze a zdroje":"Database & sources","Vlo\u017Een\xE1 datab\xE1ze: 118 prvk\u016F.":"Embedded database: 118 elements.",". Z\xE1lo\u017En\xED v\xFDb\u011Br pol\xED ze zdroje v souboru; \u010Desk\xE9 n\xE1zvy prvk\u016F jsou vlastn\xED data aplikace. Online se data aktualizuj\xED. Z\xE1loha po\u0159\xEDzena 28. 9. 2026.":". A selection of fields from the source is embedded; the Czech element names are the app’s own data. Data updates online. Backup dated 28 September 2026.","IUPAC: periodick\xE1 soustava":"IUPAC: periodic table","IUPAC: atomov\xFD orbital":"IUPAC: atomic orbital",". Model i záložní databáze fungují bez internetu.":"The model and backup database work offline.","Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT.":"Three.js r180 + OrbitControls are embedded directly in this file: © 2010–2025 the three.js authors, MIT licence.","Elektronov\xE1 konfigurace \xB7 z\xE1kladn\xED stav":"Electron configuration \xB7 ground state","Elektrony v jednotliv\xFDch slupk\xE1ch":"Electrons in each shell","Neutrony z\xE1visej\xED na konkr\xE9tn\xEDm izotopu. Z pr\u016Fm\u011Brn\xE9 atomov\xE9 hmotnosti jejich po\u010Det neur\u010Dujeme.":"Neutron counts depend on the isotope. They cannot be determined from average atomic mass.",P\u0159edchoz\u00ED:"Previous",N\u00E1sleduj\u00EDc\u00ED:"Next","Sestavuji prostorovou mapu":"Building the spatial map","118 prvk\u016F \xB7 3 prot\xEDnaj\xEDc\xED se roviny":"118 elements \xB7 3 intersecting planes","Prostorov\xE1 periodick\xE1 soustava prvk\u016F":"Spatial periodic table","Otev\u0159\xEDt mapu a nastaven\xED":"Open map and settings","V\xFDchoz\xED pohled":"Reset view",Odd\u00E1lit:"Zoom out",P\u0159ibl\u00ED\u017Eit:"Zoom in","Mapa a nastaven\xED":"Map and settings","Zav\u0159\xEDt nab\xEDdku":"Close menu","Zna\u010Dka, n\xE1zev nebo protonov\xE9 \u010D\xEDslo":"Symbol, name or atomic number","Detail vybran\xE9ho prvku":"Selected element details","Zav\u0159\xEDt detail":"Close details","Pro\u010D Ac a Lr nele\u017E\xED nad sebou?":"Why are Ac and Lr not aligned?","Ac i Lr pat\u0159\xED do 7. periody. Ac za\u010D\xEDn\xE1 \u0159adu aktinoid\u016F, Lr ji uzav\xEDr\xE1. Jejich vz\xE1jemn\xFD posun nen\xED kv\u016Fli vm\u011Bstn\xE1n\xED do modelu.":"Ac and Lr both belong to period 7. Ac starts the actinoid series and Lr ends it. Their offset is not a space-saving adjustment.","Mezi 6. a 7. periodou porovn\xE1vejte La \u2194 Ac a Lu \u2194 Lr. Model pou\u017E\xEDv\xE1 konvenci skupiny 3: Sc\u2013Y\u2013Lu\u2013Lr; v jin\xFDch tabulk\xE1ch se setk\xE1te se Sc\u2013Y\u2013La\u2013Ac.":"Across periods 6 and 7, compare La \u2194 Ac and Lu \u2194 Lr. This model uses the Sc\u2013Y\u2013Lu\u2013Lr group 3 convention; other tables use Sc\u2013Y\u2013La\u2013Ac.","Bez spojnic":"Hide guides","Spojnice ukazuj\xED odpov\xEDdaj\xEDc\xED tabulkov\xE9 polohy, nikoli vazby mezi atomy. Ozna\u010Den\xED \u201Eaktinoidy\u201C (Ac\u2013Lr) nen\xED toto\u017En\xE9 se 14 m\xEDsty f-bloku zvolen\xE9 konvence. Konfigurace Lr m\xE1 elektron 7p; \u0161koln\xED pravidlo \u201Eposledn\xED elektron ur\u010Duje blok\u201C zde nesta\u010D\xED.":"Guides connect corresponding table positions, not bonded atoms. The actinoid series (Ac\u2013Lr) is not identical to the 14 f-block positions in this convention. Lr has a 7p electron; the school rule that the last electron determines the block is insufficient here.","RSC: lawrencium a skupina 3":"RSC: lawrencium and group 3","O autorovi":"About the author","Biolog, středoškolský a vysokoškolský učitel informatických předmětů":"Biologist and secondary-school and university teacher of computing subjects","Aplikace byla vytvo\u0159ena na po\u010dest Dmitrije Ivanovi\u010de Mend\u011blejeva jako osobn\u00ed pocta autorovu obl\u00edben\u00e9mu a hluboce v\u00e1\u017een\u00e9mu v\u011bdci u p\u0159\u00edle\u017eitosti bl\u00ed\u017e\u00edc\u00edho se 120. v\u00fdro\u010d\u00ed jeho \u00famrt\u00ed (1907\u20132027). Je z\u00e1rove\u0148 uk\u00e1zkou modern\u00ed SPA (Single Page Application) v jedin\u00e9m souboru, vytvo\u0159en\u00e9 v GPT-6.2 Astra.":"This application was created in honour of Dmitri Ivanovich Mendeleev as a personal tribute to the author\u2019s favourite and deeply esteemed scientist on the upcoming 120th anniversary of his passing (1907\u20132027). It also serves as an example of a modern single-file SPA created in GPT-6.2 Astra.","Licence MIT plat\xED pro vlastn\xED k\xF3d aplikace. Three.js a OrbitControls maj\xED vlastn\xED licenci MIT; p\u0159evzat\xE1 datab\xE1ze z\u016Fst\xE1v\xE1 pod CC BY-SA 3.0.":"The MIT licence applies to the original application code. Three.js and OrbitControls retain their own MIT licence; the included database remains under CC BY-SA 3.0.","MIT licence aplikace \u2014 \xFApln\xE9 zn\u011Bn\xED":"Application MIT licence \u2014 full text","1. perioda":"Period 1","Zobrazit periodu 1":"Toggle period 1","2 prvk\u016F":"2 elements","2. perioda":"Period 2","Zobrazit periodu 2":"Toggle period 2","8 prvk\u016F":"8 elements","3. perioda":"Period 3","Zobrazit periodu 3":"Toggle period 3","4. perioda":"Period 4","Zobrazit periodu 4":"Toggle period 4","18 prvk\u016F":"18 elements","5. perioda":"Period 5","Zobrazit periodu 5":"Toggle period 5","6. perioda":"Period 6","Zobrazit periodu 6":"Toggle period 6","32 prvk\u016F":"32 elements","7. perioda":"Period 7","Zobrazit periodu 7":"Toggle period 7"};Object.assign(Os,{"3D atomov\xE9 koule":"3D atom spheres","Koule jsou usazen\xE9 v l\u016F\u017Ek\xE1ch sektor\u016F. Barvy CPK/Jmol podle prvku. H b\xEDl\xE1, C \u0161ed\xE1, N modr\xE1, O \u010Derven\xE1, S \u017Elut\xE1. Chyb\u011Bj\xEDc\xED barvy (Ds\u2013Og) nahrazuje neutr\xE1ln\xED \u0161ed\xE1. Jde o barevnou konvenci, nikoli skute\u010Dnou barvu atom\u016F; v\u0161echny koule maj\xED stejnou z\xE1kladn\xED velikost.":"Spheres sit in sector sockets. CPK/Jmol element colours: H white, C grey, N blue, O red, S yellow. Missing colours (Ds\u2013Og) use neutral grey. This is a colour convention, not the actual colour of atoms; all spheres have the same base size.","Nainstalovat":"Install","Nainstalovat na plochu":"Install on the home screen","Aplikace funguje i bez internetu.":"The app also works offline.","Otevřete v Safari stránku s aplikací.":"Open the app page in Safari.","Klepněte na tlačítko Sdílet.":"Tap the Share button.","Zvolte Přidat na plochu.":"Choose Add to Home Screen.","Potvrďte Přidat.":"Confirm Add.","Jmol: barevn\xE9 sch\xE9ma prvk\u016F":"Jmol: element colour scheme","Jazyk automaticky podle zem\u011B IP p\u0159ipojen\xED (country.is): \u010Cesko \u2192 \u010De\u0161tina, ostatn\xED zem\u011B \u2192 angli\u010Dtina. Ru\u010Dn\xED volba m\xE1 p\u0159ednost. Offline: posledn\xED zem\u011B, jinak odhad podle \u010Dasov\xE9ho p\xE1sma. VPN m\u016F\u017Ee v\xFDsledek zm\u011Bnit.":"Language follows the connection's IP country (country.is): Czechia \u2192 Czech, other countries \u2192 English. A manual choice takes priority. Offline: the last known country, otherwise an estimate from the time zone. A VPN can change the result.","Sbalit re\u017Eim v\xFDuky":"Collapse teaching mode","Rozbalit re\u017Eim v\xFDuky":"Expand teaching mode","Re\u017Eim v\xFDuky":"Teaching mode","\xDAlohy, kter\xE9 prozkouman\xFD prvek obr\xE1t\xED zp\u011Bt.":"Tasks that turn the element you explored back into a question.","Otev\u0159\xEDt re\u017Eim v\xFDuky":"Open the teaching mode","P\u0159edpov\u011B\u010F prvku":"Predict the element","Nejd\u0159\xEDv odhadni periodu a blok, teprve pak klikne\u0161 na sektor.":"Estimate the period and block first, then click the sector.","Zkus, jestli v\xED\u0161":"Check yourself","\u010Cty\u0159i ot\xE1zky, kter\xE9 odhal\xED chybn\xFD p\u0159edpoklad.":"Four questions that expose a wrong assumption.","Tabulka \u2194 prostor":"Table \u2194 space","Ploh\xE1 periodick\xE1 tabulka vedle prostorov\xE9ho modelu.":"A flat periodic table next to the spatial model.","Postupn\xE9 n\xE1pov\u011Bdy":"Progressive hints","Od \u0161irok\xE9ho vod\xEDtka a\u017E k odpov\u011Bdi.":"From a broad pointer to the answer.","Co jsem prozkoumal":"What I explored","Kr\xE1tk\xE1 zp\u011Btn\xE1 vazba, co ti je\u0161t\u011B chyb\xED.":"Short feedback on what is still missing.","Hledat v periodick\xE9 tabulce":"Search the periodic table","Periodick\xE1 tabulka":"Periodic table","Zav\u0159\xEDt":"Close"});Object.assign(Os,{"Zaost\u0159it na prvek":"Focus element","Rozlo\u017Eit model":"Separate planes","Objevuj souvislosti":"Explore relationships",Perioda:"Period","Skupina / \u0159ada":"Group / series","Srovnat dvojici":"Compare pair",Zru\u0161it:"Clear","Rozlo\u017Eit t\u0159i roviny":"Separate the three planes","Rozlo\u017Een\xED odd\u011Bl\xED roviny; jejich kolmost, barvy a p\u0159\xEDslu\u0161nost prvk\u016F z\u016Fst\xE1vaj\xED zachov\xE1ny. Spojnice usnad\u0148uj\xED sledov\xE1n\xED prostorov\xFDch vztah\u016F.":"Separating the planes preserves their perpendicular orientation, colours and element assignments. Guide lines help track their spatial relationships."});Object.assign(Os,{
+ie("btnInsideToggle").setAttribute("aria-pressed",String(isIns));}}var tbNav=ie("tableNav");if(tbNav){tbNav.hidden=targetViewMode!=="table"||tableT<=.3;if(!tbNav.hidden)updateTableTilt();}var activeTableSearch=targetViewMode==="table"?tableSearchHits:null;for(let h of yn){let u=h.e.number===selectedZ,d=h.e.number===il,p=Wt.has(h.e.period),g=o.includes(h.e.number);Li.lerpVectors(h.ellipseAnchor,h.sphereAnchor,easedT);h.anchor.lerpVectors(Li,h.tableAnchor,easedTableT);if(tableT>0.005){h.anchor.z+=getTableBlockZOffset(h.e)*tableExtrudeT*easedTableT;}zr.lerpVectors(h.ellipseNormal,h.sphereNormal,easedT);h.normal.lerpVectors(zr,h.tableNormal,easedTableT).normalize();h.mesh.visible=sphereT<.05&&tableT<.05&&p,h.edge.visible=sphereT<.05&&tableT<.05&&p;let isSearchHit=activeTableSearch?activeTableSearch.has(h.e.number):true;let targetDim=activeTableSearch?(isSearchHit?1:.14):(o.length&&!g?.42:1);let targetLift=activeTableSearch?(isSearchHit?.22:0):(u?.075:0);let targetEmissive=activeTableSearch?(isSearchHit?.75:.02):(u?.38:g?.2:d?.16:.07);h.dim=Gn.matches?targetDim:Ht.damp(h.dim,targetDim,18,e),h.lift=Gn.matches?targetLift:Ht.damp(h.lift,targetLift,18,e),h.mesh.material.color.setScalar(h.dim),h.mesh.material.emissiveIntensity=Ht.damp(h.mesh.material.emissiveIntensity,targetEmissive,18,e),h.atom.position.copy(h.anchor).addScaledVector(h.normal,h.lift),h.atom.material.color.set(Td(h.e)).multiplyScalar(h.dim),h.edge.material.opacity=g||u||(activeTableSearch&&isSearchHit)?.85:.4,zr.copy(Pn?h.atom.position:h.anchor).add(h.group.position),h.label.position.copy(Pn?h.atom.position:h.anchor).addScaledVector(yx.copy(ft.position).sub(zr).normalize(),Pn?.27:.09),h.label.scale.set(u?.68:.57,u?.567:.475,1),zr.copy(h.label.position).add(h.group.position);let x=ft.position.distanceTo(zr),m=l*.57/x;Li.copy(zr).project(ft);var isIns=ft.position.distanceTo(qe.target)<5.5;let isBackface=sphereT>.25&&!isIns&&!u&&(zr.copy(h.sphereNormal).dot(yx.copy(ft.position).sub(h.sphereAnchor).normalize())<0.08);let prevLvl=h.label.userData.level||1;let f=(u||d)?3:(prevLvl===3?(m>85?3:(m>48?2:1)):prevLvl===2?(m>95?3:(m>42?2:1)):(m>95?3:(m>50?2:1)));(f!==h.label.userData.level||St!==h.label.userData.lang)&&Cd(h,f);h.label.visible=p&&Is&&!isBackface;if(h.label.visible&&Li.z<1&&Li.z>-1&&Math.abs(Li.x)<1.1&&Math.abs(Li.y)<1.1&&(m>14||u)){let isVisBonus=h.labelAlpha>.35?35:0;let basePrio=u?1e3:d?900:(activeTableSearch&&isSearchHit?850:g?500:(100-x));let wBox=tableT>.35?m*.38:(sphereT>.35?m*.55:m*.58);let hBox=tableT>.35?m*.32:(sphereT>.35?m*.46:m*.48);a.push({o:h,x:(Li.x+1)*Qt.clientWidth/2,y:(1-Li.y)*Qt.clientHeight/2,w:wBox,h:hBox,priority:basePrio+isVisBonus});}else{h.label.material.opacity=0;h.labelAlpha=0;}}updateModelGuides();a.sort((h,u)=>u.priority-h.priority);let c=[];for(let h of a){let d=c.some(p=>Math.abs(h.x-p.x)<(h.w+p.w)/2&&Math.abs(h.y-p.y)<(h.h+p.h)/2)&&h.o.e.number!==selectedZ?0:h.o.dim;h.o.labelAlpha=Gn.matches?d:Ht.damp(h.o.labelAlpha,d,20,e);h.o.label.material.opacity=h.o.labelAlpha;d>0&&c.push(h);}it&&it.number!==TeSync&&(TeSync=it.number,TeSync2()),Mx++%20===0&&(ie("motionNote").textContent=Gn.matches?Xe("Omezen\xFD pohyb podle nastaven\xED syst\xE9mu.","Reduced motion follows your system setting."):Hr&&t?Xe("Automatick\xE1 rotace je p\u0159i \u010Dten\xED pozastavena.","Auto-rotation is paused while reading."):Xe("Dotyk p\u0159eru\u0161\xED automatick\xFD pohyb. P\u0159ibli\u017Ete pro podrobn\u011Bj\u0161\xED popisky.","Touch interrupts automatic motion. Zoom in for richer labels.")),Bt.render(Wr,ft)}try{if(!Ad(en))throw Error("Ne\xFApln\xE1 nebo nekonzistentn\xED data");cl(),Oi("perspective",!1),ie("loader").hidden=!0,requestAnimationFrame(Nd);try{var _u=new URLSearchParams(location.search),_m=_u.get("mode")||(location.hash&&!location.hash.startsWith("#element-")?location.hash.slice(1):"")||savedSettings.viewMode;setViewMode(_m==="sphere"||_m==="table"||_m==="ellipses"?_m:"ellipses");if(location.hash&&location.hash.startsWith("#element-")){var _elNum=parseInt(location.hash.replace("#element-",""),10);if(_elNum>=1&&_elNum<=118)setTimeout(()=>Bi(_elNum),300)}}catch(e){}}catch(i){ie("loader").querySelector("strong").textContent="Model se nepoda\u0159ilo sestavit",ie("loader").querySelector("span").textContent=i.message,console.error(i)}var Os={"New Elementa \xB7 prostorov\xE1 mapa prvk\u016F":"New Elementa \xB7 spatial map of the elements","PROSTOROV\xC1 MAPA PRVK\u016E":"SPATIAL MAP OF THE ELEMENTS","118 prvk\u016F \xB7 7 period \xB7 3 roviny":"118 elements \xB7 7 periods \xB7 3 planes","Periodick\xE1 soustava":"The periodic table","V nov\xE9 dimenzi":"In a new dimension","Prot\xEDnaj\xEDc\xED se elipsy, spole\u010Dn\xFD st\u0159ed.":"Intersecting ellipses, one shared centre.","Vyberte prvek a prozkoumejte jeho atom.":"Select an element and explore its atom.","P\u0159ipravuji 118 prvk\u016F\u2026":"Preparing 118 elements\u2026","Ta\u017Een\xEDm ot\xE1\u010Dejte \xB7 klepnut\xEDm objevujte":"Drag to rotate \xB7 tap to explore","Kl\xE1vesnice: \u2190 \u2192 ot\xE1\u010Den\xED \xB7 \u2191 \u2193 naklon\u011Bn\xED \xB7 + \u2212 zoom \xB7 Home v\xFDchoz\xED pohled":"Keyboard: \u2190 \u2192 rotate \xB7 \u2191 \u2193 tilt \xB7 + \u2212 zoom \xB7 Home reset view","Kole\u010Dko / dva prsty: zoom \xB7 prav\xE9 tla\u010D\xEDtko / dva prsty: posun":"Wheel / pinch: zoom \xB7 right drag / two fingers: pan","Mapa & ovl\xE1d\xE1n\xED":"Map & controls","NAJ\xCDT PRVEK":"FIND AN ELEMENT","Periody \xB7 vrstvy modelu":"Periods \xB7 model layers","Zobrazit v\u0161echny":"Show all","Jen vybran\xE1 perioda":"Isolate selected period","Mapa prot\xEDnaj\xEDc\xEDch se elips":"Map of intersecting ellipses","Hlavn\xED svisl\xE1 rovina \xB7 periody 1\u20137":"Main vertical plane \xB7 periods 1\u20137","Vodorovn\xE1 rovina \xB7 periody 4\u20137":"Horizontal plane \xB7 periods 4\u20137","Kolm\xE1 svisl\xE1 rovina \xB7 periody 6\u20137":"Perpendicular vertical plane \xB7 periods 6\u20137","Barva ur\u010Duje periodu, rovina elektronov\xFD blok. Ka\u017Ed\xFD prvek m\xE1 pr\xE1v\u011B jeden sektor. Polom\u011Br vyjad\u0159uje po\u0159ad\xED periody, nikoli velikost atomu.":"Colour represents the period; the plane represents the electron block. Each element occupies one sector. Radius represents period order, not atomic size.","Vzhled a pohyb":"Appearance & motion","Barvy sektor\u016F":"Sector colours",Periody:"Periods","Elektronov\xE9 bloky":"Electron blocks","Kategorie prvk\u016F":"Element categories","Popisky prvk\u016F":"Element labels","Automatick\xE9 ot\xE1\u010Den\xED":"Auto-rotate","Pr\u016Fsvitnost p\xE1s\u016F":"Band transparency","Rozestup vrstev":"Layer spacing",Zep\u0159edu:"Front",Shora:"Top",Perspektiva:"Perspective","Jak je model zkonstruov\xE1n":"How the model is constructed","T\u0159i elipsy sd\xEDlej\xED st\u0159ed a le\u017E\xED ve vz\xE1jemn\u011B kolm\xFDch rovin\xE1ch XY, XZ a YZ.":"Three ellipses share a centre in mutually perpendicular XY, XZ and YZ planes.","Ka\u017Ed\xE1 perioda tvo\u0159\xED soust\u0159edn\xFD p\xE1s s vlastn\xED barvou.":"Each period forms a concentric band with its own colour.","P\xE1s se rozd\u011Bl\xED na sektory. Prvky s a p sleduj\xED skupiny 1, 2 a 13\u201318; blok d skupiny 3\u201312; blok f protonov\xE9 \u010D\xEDslo.":"Bands are divided into sectors. The s and p elements follow groups 1, 2 and 13\u201318; the d block follows groups 3\u201312; the f block follows atomic number.","Rozestup vrstev m\u016F\u017Ee odhalit skryt\xE9 sektory bez zm\u011Bny jejich period a blok\u016F.":"Layer spacing reveals hidden sectors without changing their periods or blocks.","Co odpov\xEDd\xE1 fyzice":"The physical meaning","Protonov\xE9 \u010D\xEDslo, konfigurace a po\u010Det elektron\u016F v jednotliv\xFDch slupk\xE1ch popisuj\xED neutr\xE1ln\xED atom v z\xE1kladn\xEDm stavu podle datov\xE9ho zdroje. Sou\u010Det elektron\u016F se kontroluje proti protonov\xE9mu \u010D\xEDslu.":"Atomic number, configuration and shell populations describe a neutral ground-state atom according to the data source. Electron totals are checked against atomic numbers.","Elipsy jsou mapou soustavy, nejsou drahami elektron\u016F. Orbital je kvantov\xFD stav popsan\xFD vlnovou funkc\xED. Velikosti sektor\u016F ani vzd\xE1lenosti mezi nimi nejsou fyzik\xE1ln\xED veli\u010Dinou.":"The ellipses map the periodic table; they are not electron trajectories. An orbital is a quantum state described by a wavefunction. Sector sizes and distances are not physical quantities.","Blokov\xE9 za\u0159azen\xED La\u2013Yb / Ac\u2013No a Lu / Lr p\u0159eb\xEDr\xE1 konvenci zdroje; u hranice d/f existuj\xED r\u016Fzn\xE9 tabulkov\xE9 konvence. U velmi t\u011B\u017Ek\xFDch prvk\u016F jsou n\u011Bkter\xE9 \xFAdaje p\u0159edpov\u011Bzen\xE9.":"The La\u2013Yb / Ac\u2013No and Lu / Lr block placement follows the source convention; different conventions exist at the d/f boundary. Some properties of very heavy elements are predicted.","Datab\xE1ze a zdroje":"Database & sources","Vlo\u017Een\xE1 datab\xE1ze: 118 prvk\u016F.":"Embedded database: 118 elements.",". Z\xE1lo\u017En\xED v\xFDb\u011Br pol\xED ze zdroje v souboru; \u010Desk\xE9 n\xE1zvy prvk\u016F jsou vlastn\xED data aplikace. Online se data aktualizuj\xED. Z\xE1loha po\u0159\xEDzena 28. 9. 2026.":". A selection of fields from the source is embedded; the Czech element names are the app’s own data. Data updates online. Backup dated 28 September 2026.","IUPAC: periodick\xE1 soustava":"IUPAC: periodic table","IUPAC: atomov\xFD orbital":"IUPAC: atomic orbital",". Model i záložní databáze fungují bez internetu.":"The model and backup database work offline.","Three.js r180 + OrbitControls jsou vloženy přímo do tohoto souboru: © 2010–2025 autoři three.js, licence MIT.":"Three.js r180 + OrbitControls are embedded directly in this file: © 2010–2025 the three.js authors, MIT licence.","Elektronov\xE1 konfigurace \xB7 z\xE1kladn\xED stav":"Electron configuration \xB7 ground state","Elektrony v jednotliv\xFDch slupk\xE1ch":"Electrons in each shell","Neutrony z\xE1visej\xED na konkr\xE9tn\xEDm izotopu. Z pr\u016Fm\u011Brn\xE9 atomov\xE9 hmotnosti jejich po\u010Det neur\u010Dujeme.":"Neutron counts depend on the isotope. They cannot be determined from average atomic mass.",P\u0159edchoz\u00ED:"Previous",N\u00E1sleduj\u00EDc\u00ED:"Next","Sestavuji prostorovou mapu":"Building the spatial map","118 prvk\u016F \xB7 3 prot\xEDnaj\xEDc\xED se roviny":"118 elements \xB7 3 intersecting planes","Prostorov\xE1 periodick\xE1 soustava prvk\u016F":"Spatial periodic table","Otev\u0159\xEDt mapu a nastaven\xED":"Open map and settings","V\xFDchoz\xED pohled":"Reset view",Odd\u00E1lit:"Zoom out",P\u0159ibl\u00ED\u017Eit:"Zoom in","Mapa a nastaven\xED":"Map and settings","Zav\u0159\xEDt nab\xEDdku":"Close menu","Zna\u010Dka, n\xE1zev nebo protonov\xE9 \u010D\xEDslo":"Symbol, name or atomic number","Detail vybran\xE9ho prvku":"Selected element details","Zav\u0159\xEDt detail":"Close details","Pro\u010D Ac a Lr nele\u017E\xED nad sebou?":"Why are Ac and Lr not aligned?","Ac i Lr pat\u0159\xED do 7. periody. Ac za\u010D\xEDn\xE1 \u0159adu aktinoid\u016F, Lr ji uzav\xEDr\xE1. Jejich vz\xE1jemn\xFD posun nen\xED kv\u016Fli vm\u011Bstn\xE1n\xED do modelu.":"Ac and Lr both belong to period 7. Ac starts the actinoid series and Lr ends it. Their offset is not a space-saving adjustment.","Mezi 6. a 7. periodou porovn\xE1vejte La \u2194 Ac a Lu \u2194 Lr. Model pou\u017E\xEDv\xE1 konvenci skupiny 3: Sc\u2013Y\u2013Lu\u2013Lr; v jin\xFDch tabulk\xE1ch se setk\xE1te se Sc\u2013Y\u2013La\u2013Ac.":"Across periods 6 and 7, compare La \u2194 Ac and Lu \u2194 Lr. This model uses the Sc\u2013Y\u2013Lu\u2013Lr group 3 convention; other tables use Sc\u2013Y\u2013La\u2013Ac.","Bez spojnic":"Hide guides","Spojnice ukazuj\xED odpov\xEDdaj\xEDc\xED tabulkov\xE9 polohy, nikoli vazby mezi atomy. Ozna\u010Den\xED \u201Eaktinoidy\u201C (Ac\u2013Lr) nen\xED toto\u017En\xE9 se 14 m\xEDsty f-bloku zvolen\xE9 konvence. Konfigurace Lr m\xE1 elektron 7p; \u0161koln\xED pravidlo \u201Eposledn\xED elektron ur\u010Duje blok\u201C zde nesta\u010D\xED.":"Guides connect corresponding table positions, not bonded atoms. The actinoid series (Ac\u2013Lr) is not identical to the 14 f-block positions in this convention. Lr has a 7p electron; the school rule that the last electron determines the block is insufficient here.","RSC: lawrencium a skupina 3":"RSC: lawrencium and group 3","O autorovi":"About the author","Biolog, středoškolský a vysokoškolský učitel informatických předmětů":"Biologist and secondary-school and university teacher of computing subjects","Aplikace byla vytvo\u0159ena na po\u010dest Dmitrije Ivanovi\u010de Mend\u011blejeva jako osobn\u00ed pocta autorovu obl\u00edben\u00e9mu a hluboce v\u00e1\u017een\u00e9mu v\u011bdci u p\u0159\u00edle\u017eitosti bl\u00ed\u017e\u00edc\u00edho se 120. v\u00fdro\u010d\u00ed jeho \u00famrt\u00ed (1907\u20132027). Je z\u00e1rove\u0148 uk\u00e1zkou modern\u00ed SPA (Single Page Application) v jedin\u00e9m souboru, vytvo\u0159en\u00e9 v GPT-6.2 Astra.":"This application was created in honour of Dmitri Ivanovich Mendeleev as a personal tribute to the author\u2019s favourite and deeply esteemed scientist on the upcoming 120th anniversary of his passing (1907\u20132027). It also serves as an example of a modern single-file SPA created in GPT-6.2 Astra.","Licence MIT plat\xED pro vlastn\xED k\xF3d aplikace. Three.js a OrbitControls maj\xED vlastn\xED licenci MIT; p\u0159evzat\xE1 datab\xE1ze z\u016Fst\xE1v\xE1 pod CC BY-SA 3.0.":"The MIT licence applies to the original application code. Three.js and OrbitControls retain their own MIT licence; the included database remains under CC BY-SA 3.0.","MIT licence aplikace \u2014 \xFApln\xE9 zn\u011Bn\xED":"Application MIT licence \u2014 full text","1. perioda":"Period 1","Zobrazit periodu 1":"Toggle period 1","2 prvk\u016F":"2 elements","2. perioda":"Period 2","Zobrazit periodu 2":"Toggle period 2","8 prvk\u016F":"8 elements","3. perioda":"Period 3","Zobrazit periodu 3":"Toggle period 3","4. perioda":"Period 4","Zobrazit periodu 4":"Toggle period 4","18 prvk\u016F":"18 elements","5. perioda":"Period 5","Zobrazit periodu 5":"Toggle period 5","6. perioda":"Period 6","Zobrazit periodu 6":"Toggle period 6","32 prvk\u016F":"32 elements","7. perioda":"Period 7","Zobrazit periodu 7":"Toggle period 7"};Object.assign(Os,{"3D atomov\xE9 koule":"3D atom spheres","Koule jsou usazen\xE9 v l\u016F\u017Ek\xE1ch sektor\u016F. Barvy CPK/Jmol podle prvku. H b\xEDl\xE1, C \u0161ed\xE1, N modr\xE1, O \u010Derven\xE1, S \u017Elut\xE1. Chyb\u011Bj\xEDc\xED barvy (Ds\u2013Og) nahrazuje neutr\xE1ln\xED \u0161ed\xE1. Jde o barevnou konvenci, nikoli skute\u010Dnou barvu atom\u016F; v\u0161echny koule maj\xED stejnou z\xE1kladn\xED velikost.":"Spheres sit in sector sockets. CPK/Jmol element colours: H white, C grey, N blue, O red, S yellow. Missing colours (Ds\u2013Og) use neutral grey. This is a colour convention, not the actual colour of atoms; all spheres have the same base size.","Nainstalovat":"Install","Nainstalovat na plochu":"Install on the home screen","Aplikace funguje i bez internetu.":"The app also works offline.","Otevřete v Safari stránku s aplikací.":"Open the app page in Safari.","Klepněte na tlačítko Sdílet.":"Tap the Share button.","Zvolte Přidat na plochu.":"Choose Add to Home Screen.","Potvrďte Přidat.":"Confirm Add.","Jmol: barevn\xE9 sch\xE9ma prvk\u016F":"Jmol: element colour scheme","Jazyk automaticky podle zem\u011B IP p\u0159ipojen\xED (country.is): \u010Cesko \u2192 \u010De\u0161tina, ostatn\xED zem\u011B \u2192 angli\u010Dtina. Ru\u010Dn\xED volba m\xE1 p\u0159ednost. Offline: posledn\xED zem\u011B, jinak odhad podle \u010Dasov\xE9ho p\xE1sma. VPN m\u016F\u017Ee v\xFDsledek zm\u011Bnit.":"Language follows the connection's IP country (country.is): Czechia \u2192 Czech, other countries \u2192 English. A manual choice takes priority. Offline: the last known country, otherwise an estimate from the time zone. A VPN can change the result.","Sbalit re\u017Eim v\xFDuky":"Collapse teaching mode","Rozbalit re\u017Eim v\xFDuky":"Expand teaching mode","Re\u017Eim v\xFDuky":"Teaching mode","\xDAlohy, kter\xE9 prozkouman\xFD prvek obr\xE1t\xED zp\u011Bt.":"Tasks that turn the element you explored back into a question.","Otev\u0159\xEDt re\u017Eim v\xFDuky":"Open the teaching mode","P\u0159edpov\u011B\u010F prvku":"Predict the element","Nejd\u0159\xEDv odhadni periodu a blok, teprve pak klikne\u0161 na sektor.":"Estimate the period and block first, then click the sector.","Zkus, jestli v\xED\u0161":"Check yourself","\u010Cty\u0159i ot\xE1zky, kter\xE9 odhal\xED chybn\xFD p\u0159edpoklad.":"Four questions that expose a wrong assumption.","Tabulka \u2194 prostor":"Table \u2194 space","Ploh\xE1 periodick\xE1 tabulka vedle prostorov\xE9ho modelu.":"A flat periodic table next to the spatial model.","Postupn\xE9 n\xE1pov\u011Bdy":"Progressive hints","Od \u0161irok\xE9ho vod\xEDtka a\u017E k odpov\u011Bdi.":"From a broad pointer to the answer.","Co jsem prozkoumal":"What I explored","Kr\xE1tk\xE1 zp\u011Btn\xE1 vazba, co ti je\u0161t\u011B chyb\xED.":"Short feedback on what is still missing.","Hledat v periodick\xE9 tabulce":"Search the periodic table","Periodick\xE1 tabulka":"Periodic table","Zav\u0159\xEDt":"Close"});Object.assign(Os,{"Zaost\u0159it na prvek":"Focus element","Rozlo\u017Eit model":"Separate planes","Objevuj souvislosti":"Explore relationships",Perioda:"Period","Skupina / \u0159ada":"Group / series","Srovnat dvojici":"Compare pair",Zru\u0161it:"Clear","Rozlo\u017Eit t\u0159i roviny":"Separate the three planes","Rozlo\u017Een\xED odd\u011Bl\xED roviny; jejich kolmost, barvy a p\u0159\xEDslu\u0161nost prvk\u016F z\u016Fst\xE1vaj\xED zachov\xE1ny. Spojnice usnad\u0148uj\xED sledov\xE1n\xED prostorov\xFDch vztah\u016F.":"Separating the planes preserves their perpendicular orientation, colours and element assignments. Guide lines help track their spatial relationships."});Object.assign(Os,{
   ". Výběr polí z databáze je vložen v aplikaci. České názvy prvků doplnil autor.": ". Selected fields from the database are embedded in the application. The author supplied the Czech element names.",
   "Elipsy:": "Ellipses:",
   "Koule:": "Sphere:",
@@ -5795,195 +5823,380 @@ ss:[
 ]
 };
 
-var TeLevel="zs",TeIdx={zs:0,ss:0},TeSolved={zs:new Set(),ss:new Set()},TeHintStep=0,TeLastFeedback=null;
-var TE_PROGRESS_KEY="elementa.teach.v1",TeProgressMsg=null;
-function TeProgressNums(a,min,max){
-  if(!Array.isArray(a))return [];
-  return a.map(Number).filter(function(n){return Number.isInteger(n)&&n>=min&&n<=max});
+const missionLevels={
+  zs:["Objevitel","Explorer"],ss:["Analytik","Analyst"],research:["Badatel","Investigator"],defence:["Obhájce modelu","Model defender"]
+};
+// Pevná mapa původních čísel a pozic z formátu v1. Nové mise do ní nepatří.
+const legacyMissionMap={
+  zs:[[80,"zs-liquid-metal"],[1,"zs-hydrogen"],[11,"zs-table-salt"],[9,"zs-fluorides"],[10,"zs-neon-shells"],[6,"zs-carbon-chains"],[7,"zs-air-nitrogen"],[26,"zs-haem-iron"]],
+  ss:[[9,"ss-fluorine-en"],[24,"ss-chromium-config"],[55,"ss-caesium-orbital"],[74,"ss-tungsten-filament"],[14,"ss-silicon-chip"],[92,"ss-uranium-isotopes"],[29,"ss-copper-config"],[54,"ss-xenon-fluoride"]]
+};
+const explainChoice=["Který údaj zdůvodňuje volbu?","Which fact supports your choice?"];
+const evidenceChoice=(options,correct,label=explainChoice)=>({label,options,correct});
+const analystEvidence={
+  "ss-fluorine-en":evidenceChoice([
+    ["Chlor při přijetí elektronu uvolní více energie.","Chlorine releases more energy when it gains an electron."],
+    ["Hodnota 3,98 je nejvyšší na Paulingově škále.","A value of 3.98 is the highest on the Pauling scale."],
+    ["Při odtržení elektronu měříme elektronovou afinitu.","Removing an electron measures electron affinity."]
+  ],1),
+  "ss-chromium-config":evidenceChoice([
+    ["V podslupce 3d je deset elektronů.","The 3d subshell contains ten electrons."],
+    ["Podslupka 4s má dva elektrony.","The 4s subshell contains two electrons."],
+    ["V podslupce 3d je pět elektronů a v 4s jeden.","The 3d subshell has five electrons and 4s has one."]
+  ],2),
+  "ss-caesium-orbital":evidenceChoice([
+    ["Za jádrem [Xe] zbývá jeden elektron v orbitalu 6s.","Beyond the [Xe] core, one electron occupies the 6s orbital."],
+    ["Orbital 6s je úplně obsazený.","The 6s orbital is full."],
+    ["Jediný valenční elektron je v podslupce 5d.","The single valence electron is in the 5d subshell."]
+  ],0),
+  "ss-tungsten-filament":evidenceChoice([
+    ["Vlákno se musí roztavit, aby vyzařovalo světlo.","The filament must melt to emit light."],
+    ["Teplota tání přibližně 3 420 °C umožňuje vláknu svítit v pevném stavu.","A melting point of about 3,420 °C lets the filament glow while remaining solid."],
+    ["Rozhoduje poloha v šesté periodě i bez údaje o teplotě.","Being in period 6 is enough to tell without a temperature value."]
+  ],1),
+  "ss-silicon-chip":evidenceChoice([
+    ["V krystalu vytváří každý atom čtyři vazby a vodivost lze upravit příměsemi.","In the crystal, each atom forms four bonds and impurities can change its conductivity."],
+    ["Čtyři valenční elektrony znamenají čtyři obsazené slupky.","Four valence electrons mean four occupied shells."],
+    ["Příměsi vždy znemožní vedení proudu.","Adding impurities always stops current from flowing."]
+  ],0),
+  "ss-uranium-isotopes":evidenceChoice([
+    ["Izotopy stejného prvku mají stejný počet neutronů.","Isotopes of an element have the same number of neutrons."],
+    ["Rozdíl tří jednotek znamená tři protony navíc.","A difference of three mass units means three additional protons."],
+    ["Oba izotopy mají 92 protonů. Počet neutronů se liší o tři.","Both isotopes have 92 protons. Their neutron counts differ by three."]
+  ],2),
+  "ss-copper-config":evidenceChoice([
+    ["Pět orbitalů 3d má po jednom elektronu.","The five 3d orbitals hold one electron each."],
+    ["Pět orbitalů 3d má po dvou elektronech a v orbitalu 4s je jeden.","The five 3d orbitals hold two electrons each, and 4s holds one."],
+    ["Podslupka 4s obsahuje deset elektronů.","The 4s subshell contains ten electrons."]
+  ],1),
+  "ss-xenon-fluoride":evidenceChoice([
+    ["Ve vzorci XeF₄ připadnou čtyři atomy fluoru na jeden atom xenonu.","In XeF₄, four fluorine atoms are bonded to one xenon atom."],
+    ["Dolní index 4 patří značce Xe.","The subscript 4 applies to Xe."],
+    ["Značka Xe označuje neon.","Xe is the symbol for neon."]
+  ],0)
+};
+TeMissions.research=[
+  {id:"research-be-b",target:5,choices:[4,5],
+    cat:["Odchylka Be a B","The Be–B exception"],
+    q:["Porovnej první ionizační energii Be (9,322699 eV) a B (8,298019 eV). U kterého prvku stačí méně energie a jak to vysvětlíš?","Compare the first ionization energies of Be (9.322699 eV) and B (8.298019 eV). Which element needs less energy, and why?"],
+    exp:["U boru se odebírá elektron 2p. Je v podslupce s vyšší energií než elektron 2s u beryllia, proto k jeho odtržení stačí méně energie.","Boron loses a 2p electron. It occupies a higher-energy subshell than beryllium’s 2s electron, so less energy is needed to remove it."],
+    hints:[["Porovnej vnější konfigurace Be 2s² a B 2s² 2p¹.","Compare the outer configurations Be 2s² and B 2s² 2p¹."]],
+    evidence:[evidenceChoice([
+      ["Bor má méně protonů než beryllium.","Boron has fewer protons than beryllium."],
+      ["Elektron 2p boru lze odtrhnout snáze než elektron 2s beryllia.","Boron’s 2p electron is easier to remove than beryllium’s 2s electron."],
+      ["V každé periodě ionizační energie s každým prvkem roste.","Ionization energy rises at every step across a period."]
+    ],1)]},
+  {id:"research-hg-ga",target:80,choices:[31,80],
+    cat:["Srovnání teplot tání","Comparing melting points"],
+    q:["Při stejném atmosférickém tlaku je teplota tání Hg 234,321 K a Ga 302,9146 K. Který z těchto kovů je kapalný při 293 K i při 310 K?","At the same atmospheric pressure, Hg melts at 234.321 K and Ga at 302.9146 K. Which metal is liquid at both 293 K and 310 K?"],
+    exp:["Obě teploty jsou nad teplotou tání rtuti a hluboko pod jejím bodem varu. Gallium je při 293 K pevné a při 310 K kapalné.","Both temperatures are above mercury’s melting point and well below its boiling point. Gallium is solid at 293 K and liquid at 310 K."],
+    hints:[["Porovnej každou z obou teplot s teplotou tání daného kovu.","Compare both temperatures with each metal’s melting point."]],
+    evidence:[evidenceChoice([
+      ["Obě zadané teploty jsou vyšší než 302,9146 K.","Both temperatures are above 302.9146 K."],
+      ["Nižší teplota tání znamená, že je kov už při 293 K plynný.","A lower melting point means the metal is already a gas at 293 K."],
+      ["293 K i 310 K leží nad teplotou tání 234,321 K a pod bodem varu rtuti.","Both 293 K and 310 K are above 234.321 K and below mercury’s boiling point."]
+    ],2)]}
+];
+TeMissions.defence=[
+  {id:"defence-chlorine-views",target:17,choices:[9,17,18],
+    cat:["Tentýž prvek ve třech pohledech","The same element in three views"],
+    q:["V každém pohledu hledej prvek ze 3. periody a 17. skupiny. Jak doložíš, že jsi ve všech pohledech sledoval tentýž prvek?","In each view, find the element in period 3 and group 17. How can you show that you followed the same element in all three views?"],
+    exp:["Chlor má ve všech pohledech 17 protonů. V tabulce čteš periodu z řádku, na kouli z rovnoběžky a v elipsách z pásu. Projekce mění polohu prvku na obrazovce.","Chlorine has 17 protons in every view. Read its period from a row in the table, a parallel on the globe, and a band in the ellipses. Changing the view changes the element’s position on screen."],
+    hints:[["Přepni pohled a u vybraného prvku sleduj jeho protonové číslo.","Switch views and track the selected element’s atomic number."]],
+    evidence:[
+      evidenceChoice([
+        ["Prvek zůstává na stejném místě na obrazovce.","The element stays in the same position on the screen."],
+        ["Prvek si zachová velký popisek.","The element keeps its large label."],
+        ["Protonové číslo je v každém pohledu 17.","The atomic number is 17 in every view."]
+      ],2,["Který údaj potvrzuje totožnost prvku?","Which fact confirms the element’s identity?"]),
+      evidenceChoice([
+        ["Periodu čtu z řádku v tabulce, rovnoběžky na kouli a pásu v elipsách.","The period is shown by a row in the table, a parallel on the globe, and a band in the ellipses."],
+        ["Periodu určuje vzdálenost bodu od okraje obrazovky.","The period is determined by the point’s distance from the edge of the screen."],
+        ["Při změně pohledu přechází prvek do jiné periody.","The element moves to another period when the view changes."]
+      ],0,["Jak doložíš, že prvek zůstává ve stejné periodě?","How can you show that the element stays in the same period?"])
+    ]}
+];
+for(const [level,entries] of Object.entries(legacyMissionMap)){
+  for(const [index,[number,id]] of entries.entries()){
+    const item=TeMissions[level][index];
+    if(item.target!==number)throw new Error("Nesoulad původních misí / Legacy mission mismatch");
+    item.id=id;
+    if(level==="ss")item.evidence=[analystEvidence[id]];
+  }
 }
-function TeApplyProgress(d,silent){
-  if(!d||typeof d!=="object")return false;
-  var solved=d.solved&&typeof d.solved==="object"?d.solved:{};
-  var zsSet=new Set(TeProgressNums(solved.zs,1,118));
-  var ssSet=new Set(TeProgressNums(solved.ss,1,118));
-  TeSolved.zs=new Set();TeSolved.ss=new Set();
-  TeMissions.zs.forEach(function(m,i){if(zsSet.has(m.target))TeSolved.zs.add(i)});
-  TeMissions.ss.forEach(function(m,i){if(ssSet.has(m.target))TeSolved.ss.add(i)});
-  TeE=new Set(TeProgressNums(d.explored,1,118));
-  TeP=new Set(TeProgressNums(d.periods,1,7));
-  TeB=new Set((Array.isArray(d.blocks)?d.blocks:[]).filter(function(b){return ["s","p","d","f"].includes(b)}));
-  var idx=d.idx&&typeof d.idx==="object"?d.idx:{};
-  function clampIdx(n,max){var v=Number(n);return isFinite(v)?Math.max(0,Math.min(max,Math.floor(v))):0}
-  TeIdx.zs=clampIdx(idx.zs,Math.max(0,TeMissions.zs.length-1));
-  TeIdx.ss=clampIdx(idx.ss,Math.max(0,TeMissions.ss.length-1));
-  TeLevel=d.level==="ss"?"ss":"zs";
-  if(["zs","ss","flat","stats"].includes(d.last))TeLast=d.last;
-  if(!silent){TeHintStep=0;TeLastFeedback=null}
+
+const missionLevelKeys=Object.keys(missionLevels);
+const missionIds=new Set(Object.values(TeMissions).flatMap(list=>list.map(item=>item.id)));
+const completionKinds=["legacy","guided","independent"];
+let TeLevel="zs";
+let TeIdx=Object.fromEntries(missionLevelKeys.map(level=>[level,0]));
+let TeSolved=new Map();
+let TeProgressMsg=null;
+let missionAttempt=newMissionAttempt();
+const TE_PROGRESS_V1="elementa.teach.v1",TE_PROGRESS_KEY="elementa.teach.v2";
+function newMissionAttempt(){return {candidate:null,evidence:[],feedback:null,hints:0}}
+function isMissionLevel(level){return Object.hasOwn(missionLevels,level)}
+function missionIsActive(){return !ie("teachModal").hidden&&isMissionLevel(TeLast)}
+function missionCandidate(){return missionIsActive()?missionAttempt.candidate:null}
+function currentMission(){return TeMissions[TeLevel][TeIdx[TeLevel]]}
+
+function TeProgressNums(a,min,max){
+  return Array.isArray(a)?a.map(Number).filter(n=>Number.isInteger(n)&&n>=min&&n<=max):[];
+}
+function progressObject(value){return value&&typeof value==="object"&&!Array.isArray(value)}
+function TeApplyProgress(data){
+  if(!progressObject(data)||(data.version!==1&&data.version!==2)||!progressObject(data.solved))return false;
+  const solved=new Map();
+  const indices=Object.fromEntries(missionLevelKeys.map(level=>[level,0]));
+  if(data.version===1){
+    for(const [level,entries] of Object.entries(legacyMissionMap)){
+      const numbers=new Set(TeProgressNums(data.solved[level],1,118));
+      for(const [number,id] of entries)if(numbers.has(number))solved.set(id,"legacy");
+      const rawIndex=Number(data.idx?.[level]);
+      const oldIndex=Number.isFinite(rawIndex)?Math.max(0,Math.min(entries.length-1,Math.floor(rawIndex))):0;
+      indices[level]=Math.max(0,TeMissions[level].findIndex(item=>item.id===entries[oldIndex][1]));
+    }
+  }else{
+    for(const [id,kind] of Object.entries(data.solved)){
+      if(missionIds.has(id)&&completionKinds.includes(kind))solved.set(id,kind);
+    }
+    for(const level of missionLevelKeys){
+      indices[level]=Math.max(0,TeMissions[level].findIndex(item=>item.id===data.active?.[level]));
+    }
+  }
+  TeSolved=solved;
+  TeIdx=indices;
+  TeE=new Set(TeProgressNums(data.explored,1,118));
+  TeP=new Set(TeProgressNums(data.periods,1,7));
+  TeB=new Set((Array.isArray(data.blocks)?data.blocks:[]).filter(block=>["s","p","d","f"].includes(block)));
+  TeLevel=isMissionLevel(data.level)?data.level:"zs";
+  TeLast=isMissionLevel(data.last)||["flat","stats"].includes(data.last)?data.last:TeLevel;
+  missionAttempt=newMissionAttempt();
   return true;
 }
 function TeLoadProgress(){
   try{
-    var raw=localStorage.getItem(TE_PROGRESS_KEY);
-    if(!raw)return;
-    var d=JSON.parse(raw);
-    if(!TeApplyProgress(d,true))localStorage.removeItem(TE_PROGRESS_KEY);
-  }catch(e){}
+    const current=localStorage.getItem(TE_PROGRESS_KEY);
+    if(current!==null){
+      TeApplyProgress(JSON.parse(current));
+      return;
+    }
+    const legacy=localStorage.getItem(TE_PROGRESS_V1);
+    if(legacy!==null&&TeApplyProgress(JSON.parse(legacy)))TeSaveProgress();
+  }catch{}
+}
+function TeProgressSnapshot(){
+  return {
+    version:2,solved:Object.fromEntries(TeSolved),
+    explored:Array.from(TeE).sort((a,b)=>a-b),
+    periods:Array.from(TeP).sort((a,b)=>a-b),
+    blocks:Array.from(TeB).sort(),
+    active:Object.fromEntries(missionLevelKeys.map(level=>[level,TeMissions[level][TeIdx[level]].id])),
+    level:TeLevel,last:TeLast
+  };
 }
 function TeSaveProgress(){
-  try{
-    var solved={zs:[],ss:[]};
-    ["zs","ss"].forEach(function(lvl){
-      TeSolved[lvl].forEach(function(i){
-        var m=TeMissions[lvl][i];
-        if(m&&m.target)solved[lvl].push(m.target);
-      });
-    });
-    localStorage.setItem(TE_PROGRESS_KEY,JSON.stringify({
-      version:1,
-      solved:solved,
-      explored:Array.from(TeE).sort(function(a,b){return a-b}),
-      periods:Array.from(TeP).sort(function(a,b){return a-b}),
-      blocks:Array.from(TeB).sort(),
-      idx:{zs:TeIdx.zs,ss:TeIdx.ss},
-      level:TeLevel,
-      last:TeLast
-    }));
-  }catch(e){}
+  try{localStorage.setItem(TE_PROGRESS_KEY,JSON.stringify(TeProgressSnapshot()));return true}
+  catch{return false}
 }
 function TeResetProgress(){
-  TeSolved.zs.clear();TeSolved.ss.clear();TeE.clear();TeP.clear();TeB.clear();
-  TeIdx.zs=0;TeIdx.ss=0;TeHintStep=0;TeLastFeedback=null;TeProgressMsg=null;
-  try{localStorage.removeItem(TE_PROGRESS_KEY)}catch(e){}
+  try{
+    localStorage.removeItem(TE_PROGRESS_V1);
+    localStorage.removeItem(TE_PROGRESS_KEY);
+  }catch{return false}
+  TeSolved.clear();TeE.clear();TeP.clear();TeB.clear();
+  for(const level of missionLevelKeys)TeIdx[level]=0;
+  missionAttempt=newMissionAttempt();
+  return true;
 }
 function TeExportProgress(){
-  TeSaveProgress();
-  var raw="{}";
-  try{raw=localStorage.getItem(TE_PROGRESS_KEY)||"{}"}catch(e){}
-  var url=URL.createObjectURL(new Blob([raw],{type:"application/json"}));
-  var a=document.createElement("a");
-  a.href=url;a.download=St==="en"?"new-elementa-progress.json":"new-elementa-pokrok.json";
-  document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(url)},1500);
+  const url=URL.createObjectURL(new Blob([JSON.stringify(TeProgressSnapshot())],{type:"application/json"}));
+  const link=document.createElement("a");
+  link.href=url;
+  link.download=St==="en"?"new-elementa-progress.json":"new-elementa-pokrok.json";
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
 }
-function TeImportProgress(file){
+function TeReportProgress(ok,cs,en){
+  TeProgressMsg={ok,text:[cs,en]};
+  TeRender("stats");
+}
+async function TeImportProgress(file){
   if(!file)return;
-  var reader=new FileReader();
-  reader.onload=function(){
-    try{
-      var d=JSON.parse(String(reader.result));
-      if(!d||typeof d!=="object")throw new Error("invalid");
-      TeApplyProgress(d,false);
-      TeSaveProgress();
-      TeProgressMsg={ok:true,text:TeTr("Pokrok byl úspěšně načten.","Progress imported successfully.")};
-    }catch(e){
-      TeProgressMsg={ok:false,text:TeTr("Soubor se nepodařilo načíst. Vyber platný soubor s pokrokem New Elementa.","Could not read the file. Choose a valid New Elementa progress file.")};
-    }
-    TeRender("stats");
-  };
-  reader.onerror=function(){
-    TeProgressMsg={ok:false,text:TeTr("Soubor se nepodařilo načíst.","Could not read the file.")};
-    TeRender("stats");
-  };
-  reader.readAsText(file);
+  try{
+    if(file.size>65536||!TeApplyProgress(JSON.parse(await file.text())))throw new Error("invalid");
+    const saved=TeSaveProgress();
+    if(saved)TeReportProgress(true,"Pokrok byl načten.","Progress imported.");
+    else TeReportProgress(false,"Pokrok je načtený pro tuto relaci. Uložení v prohlížeči se nezdařilo.","Progress was imported for this session. The browser could not save it.");
+  }catch{
+    TeReportProgress(false,"Vyber platný soubor s pokrokem New Elementa.","Choose a valid New Elementa progress file.");
+  }
 }
 TeLoadProgress();
 
+
 function TeRenderMission(){
-  var list=TeMissions[TeLevel],idx=TeIdx[TeLevel],item=list[idx],b=ie("teachBody");
-  if(!item)return;
-  var isSolved=TeSolved[TeLevel].has(idx);
-  var solvedCount=TeSolved[TeLevel].size;
-  var totalCount=list.length;
-  var pct=Math.round((solvedCount/totalCount)*100);
-  var lvlLabel=TeLevel==="zs"?TeTr("ZŠ (13–15 let)","Lower secondary (ages 13–15)"):TeTr("SŠ (16–19 let)","Upper secondary (ages 16–19)");
+  const item=currentMission(),body=ie("teachBody"),attempt=missionAttempt;
+  const list=TeMissions[TeLevel],idx=TeIdx[TeLevel],evidence=item.evidence??[];
+  const solved=TeSolved.has(item.id),count=list.filter(task=>TeSolved.has(task.id)).length;
+  const pinned=ie("teachModal").classList.contains("top");
+  const focus=body.contains(document.activeElement)?document.activeElement.id:null;
 
-  ie("teachModeLabel").textContent=lvlLabel+" · "+TeTr("Mise ","Mission ")+(idx+1)+"/"+totalCount;
-
-  var fbHtml="";
-  if(TeLastFeedback){
-    fbHtml='<div class="teach-feedback-box '+(TeLastFeedback.ok?'is-ok':'is-hint')+'">'+TeFeedbackText(TeEl(TeLastFeedback.number),item,TeLastFeedback.ok)+'</div>';
-  } else if(isSolved){
-    fbHtml='<div class="teach-feedback-box is-ok"><strong><svg viewBox="0 0 24 24" style="width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:#4fbf8b;display:inline-block"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>'+TeTr("Mise splněna!","Mission accomplished!")+'</strong><div style="margin-top:4px;">'+TeTr(item.exp[0],item.exp[1])+'</div></div>';
+  ie("teachModeLabel").textContent=TeTr(...missionLevels[TeLevel])+" · "+TeTr("Mise ","Mission ")+(idx+1)+"/"+list.length;
+  body.innerHTML=`<section class="teach-mission-box" aria-labelledby="teQuestion">
+    <div class="teach-mission-meta">
+      <span class="teach-pill">${idx+1}/${list.length} · <span id="teCategory"></span></span>
+      <span>${count}/${list.length} ${TeTr("splněno","completed")}</span>
+    </div>
+    <h3 class="teach-q-main" id="teQuestion"></h3>
+    <p class="teach-q-sub">${TeTr("Vyber prvek v poli nebo připni misi a klepni do modelu.","Choose an element from the list, or pin the mission and select an element in the model.")}</p>
+    <div class="teach-choice">
+      <label>${TeTr("Vybraný prvek","Selected element")} <select id="teCandidate"></select></label>
+      <span class="selection-status" role="status" id="teCandidateStatus"></span>
+    </div>
+    <div class="teach-evidence" id="teEvidence"></div>
+    <div class="teach-feedback-box is-hint" id="teHints" hidden></div>
+    <div class="teach-action-bar">
+      ${solved?'':'<button type="button" class="teach-action-btn btn-accent" id="teConfirmBtn">'+TeTr("Potvrdit odpověď","Confirm answer")+'</button>'}
+      ${!solved&&attempt.hints<item.hints.length?'<button type="button" class="teach-action-btn" id="teHintBtn">'+TeTr("Nápověda","Hint")+'</button>':''}
+      <button type="button" class="teach-action-btn" id="tePinBtn">${pinned?TeTr("Rozbalit misi","Expand mission"):TeTr("Připnout k modelu","Pin above model")}</button>
+      ${solved?'<button type="button" class="teach-action-btn" id="teAnswerDetail">'+TeTr("Otevřít kartu prvku","Open element details")+'</button>':''}
+      <button type="button" class="teach-action-btn" id="${solved?'teNextBtn':'teSkipBtn'}">${solved?TeTr("Další mise","Next mission"):TeTr("Přeskočit","Skip")}</button>
+    </div>
+    <div class="teach-feedback-box" id="teFeedback" role="status" tabindex="-1" hidden></div>
+  </section>`;
+  ie("teQuestion").textContent=TeTr(...item.q);
+  ie("teCategory").textContent=TeTr(...item.cat);
+  const control=ie("teCandidate");
+  control.add(new Option(TeTr("Vyber prvek","Choose an element"),""));
+  const elements=item.choices?item.choices.map(TeEl):en;
+  for(const element of elements){
+    control.add(new Option(element.symbol+" · "+Gr(element),String(element.number)));
   }
+  control.value=String(attempt.candidate??(solved?item.target:""));
+  control.disabled=solved;
+  control.onchange=()=>TeHandleElementClick(control.value?TeEl(Number(control.value)):null);
 
-  var hintHtml="";
-  if(TeHintStep>0){
-    var currentClues=item.hints.slice(0,TeHintStep).map(function(h,i){
-      return '<div><strong>'+TeTr("Nápověda ","Hint ")+(i+1)+':</strong> '+TeTr(h[0],h[1])+'</div>';
-    }).join("");
-    hintHtml='<div class="teach-feedback-box is-hint" style="margin-bottom:12px;">'+currentClues+'</div>';
-  }
-
-  b.innerHTML='<div class="teach-mission-box">'
-    +'<div class="teach-mission-meta">'
-      +'<span class="teach-pill"><strong>'+(idx+1)+'/'+totalCount+'</strong> · '+TeTr(item.cat[0],item.cat[1])+'</span>'
-      +'<div class="teach-progress-wrap">'
-        +'<span>'+solvedCount+'/'+totalCount+' '+TeTr("splněno","solved")+'</span>'
-        +'<div class="teach-progress-bar"><div class="teach-progress-fill" style="width:'+pct+'%;"></div></div>'
-      +'</div>'
-    +'</div>'
-    +'<div class="teach-q-main">'+TeTr(item.q[0],item.q[1])+'</div>'
-    +'<div class="teach-q-sub"><svg class="icon" viewBox="0 0 24 24" style="width:14px;height:14px;fill:#64b5f6;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>'+TeTr("Klepni na hledaný prvek přímo v 3D modelu nebo na kouli.","Click the target element in the 3D model or sphere.")+'</div>'
-    +hintHtml
-    +'<div class="teach-action-bar">'
-      +'<button type="button" class="teach-action-btn" id="teHintBtn"><svg class="icon" viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>'+TeTr("Nápověda","Hint")+(TeHintStep<item.hints.length?' ('+(TeHintStep+1)+'/3)':'')+'</button>'
-      +'<button type="button" class="teach-action-btn" id="tePinBtn"><svg class="icon" viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M16 12V4h1V2H7v2h1v8l-2 2v2h5.2v6h1.6v-6H18v-2l-2-2z"/></svg>'+(ie("teachModal").classList.contains("top")?TeTr("Rozbalit","Expand"):TeTr("Připnout nahoru","Pin to top"))+'</button>'
-      +(isSolved?'<button type="button" class="teach-action-btn btn-accent" id="teNextBtn">'+TeTr("Další mise →","Next mission →")+'</button>':'<button type="button" class="teach-action-btn" id="teSkipBtn">'+TeTr("Přeskočit","Skip")+'</button>')
-    +'</div>'
-    +fbHtml
-  +'</div>';
-
-  ie("teHintBtn").onclick=function(){
-    TeHintStep=Math.min(TeHintStep+1,item.hints.length);
-    TeRenderMission();
-  };
-  ie("tePinBtn").onclick=function(){
-    TeTop(!ie("teachModal").classList.contains("top"));
-    TeRenderMission();
-  };
-  if(ie("teNextBtn")){
-    ie("teNextBtn").onclick=function(){
-      TeIdx[TeLevel]=(TeIdx[TeLevel]+1)%list.length;
-      TeHintStep=0;
-      TeLastFeedback=null;
-      TeSaveProgress();
-      TeRenderMission();
+  for(const [index,question] of evidence.entries()){
+    if(solved)break;
+    const label=document.createElement("label");
+    label.textContent=TeTr(...question.label);
+    const select=document.createElement("select");
+    select.id="teEvidence"+index;
+    select.add(new Option(TeTr("Vyber zdůvodnění","Choose your reasoning"),""));
+    question.options.forEach((option,n)=>select.add(new Option(TeTr(...option),String(n))));
+    select.value=String(attempt.evidence[index]??"");
+    select.onchange=()=>{
+      attempt.evidence[index]=select.value===""?null:Number(select.value);
+      TeClearMissionFeedback();
+      TeSyncMissionControls();
     };
+    label.append(select);
+    ie("teEvidence").append(label);
   }
-  if(ie("teSkipBtn")){
-    ie("teSkipBtn").onclick=function(){
-      TeIdx[TeLevel]=(TeIdx[TeLevel]+1)%list.length;
-      TeHintStep=0;
-      TeLastFeedback=null;
-      TeSaveProgress();
-      TeRenderMission();
-    };
+
+  if(attempt.hints){
+    ie("teHints").hidden=false;
+    for(const hint of item.hints.slice(0,attempt.hints)){
+      const line=document.createElement("p");
+      line.textContent=TeTr(...hint);
+      ie("teHints").append(line);
+    }
   }
-}
-
-function TeHandleElementClick(t){
-  if(ie("teachModal").hidden)return;
-  if(TeLast!=="zs"&&TeLast!=="ss")return;
-  var list=TeMissions[TeLevel],idx=TeIdx[TeLevel],item=list[idx];
-  if(!item)return;
-
-  const ok=t.number===item.target;
-  if(ok){
-    TeSolved[TeLevel].add(idx);
+  if(ie("teConfirmBtn"))ie("teConfirmBtn").onclick=TeConfirmMission;
+  if(ie("teHintBtn"))ie("teHintBtn").onclick=()=>{
+    attempt.hints++;
+    TeRenderMission();
+    if(!ie("teHintBtn"))ie("teHints").scrollIntoView({block:"nearest"});
+  };
+  ie("tePinBtn").onclick=()=>TeTop(!pinned);
+  if(ie("teAnswerDetail"))ie("teAnswerDetail").onclick=()=>{
+    Bi(item.target,false,false,false,true);
+    TeClose(true);
+    ie("elementName").focus({preventScroll:true});
+  };
+  (ie("teNextBtn")||ie("teSkipBtn")).onclick=()=>{
+    TeIdx[TeLevel]=(idx+1)%list.length;
+    missionAttempt=newMissionAttempt();
     TeSaveProgress();
+    invalidateModel();
+    TeRenderMission();
+    ie("teQuestion").tabIndex=-1;
+    ie("teQuestion").focus({preventScroll:true});
+  };
+  TeSyncMissionControls();
+  TeRenderMissionFeedback();
+  if(focus){
+    const target=ie(focus);
+    (target&&!target.disabled?target:ie("teFeedback").hidden?ie("teCandidate"):ie("teFeedback")).focus({preventScroll:true});
   }
-  TeLastFeedback={ok,number:t.number};
-  TeRenderMission();
 }
-function TeFeedbackText(t,item,ok){
-  const selected=Gr(t)+' ('+t.symbol+', Z='+t.number+')';
-  if(ok)return '<strong>'+TeTr("Správně! ","Correct! ")+selected+'</strong><div>'+TeTr(...item.exp)+'</div>';
-  const target=TeEl(item.target);
-  let clue;
-  if(t.period!==target.period)clue=TeTr("Hledej v "+target.period+". periodě.","Look in period "+target.period+".");
-  else if(t.block!==target.block)clue=TeTr("Hledej v "+TeBlkL(target.block)+".","Look in "+TeBlkL(target.block)+".");
-  else clue=TeTr("Perioda i blok souhlasí. Zkus jiný prvek.","Both the period and block match. Try another element.");
-  return '<strong>'+selected+'</strong><div>'+clue+'</div>';
+
+function TeSyncMissionControls(){
+  const button=ie("teConfirmBtn");
+  if(!button)return;
+  button.disabled=missionAttempt.candidate===null||(currentMission().evidence??[]).some((_,i)=>missionAttempt.evidence[i]==null);
+}
+function TeClearMissionFeedback(){
+  missionAttempt.feedback=null;
+  const feedback=ie("teFeedback");
+  if(feedback)feedback.hidden=true;
+}
+function TeHandleElementClick(element){
+  if(!missionIsActive())return false;
+  const item=currentMission();
+  if(TeSolved.has(item.id))return true;
+  if(element&&item.choices&&!item.choices.includes(element.number)){
+    ie("teCandidateStatus").textContent=TeTr("Vyber jeden z prvků uvedených v zadání.","Choose an element listed in the question.");
+    return true;
+  }
+  missionAttempt.candidate=element?.number??null;
+  TeClearMissionFeedback();
+  ie("teCandidate").value=String(missionAttempt.candidate??"");
+  ie("teCandidateStatus").textContent=element?TeTr("Vybraný prvek ","Selected element ")+Gr(element)+" ("+element.symbol+")":"";
+  invalidateModel();
+  TeSyncMissionControls();
+  return true;
+}
+function TeConfirmMission(){
+  const item=currentMission(),attempt=missionAttempt;
+  if(!missionIsActive()||TeSolved.has(item.id)||ie("teConfirmBtn")?.disabled)return;
+  const elementCorrect=attempt.candidate===item.target;
+  const evidenceCorrect=(item.evidence??[]).every((question,index)=>attempt.evidence[index]===question.correct);
+  attempt.feedback={elementCorrect,evidenceCorrect};
+  if(elementCorrect&&evidenceCorrect){
+    TeSolved.set(item.id,attempt.hints?"guided":"independent");
+    TeSaveProgress();
+    TeRenderMission();
+  }else TeRenderMissionFeedback();
+  ie("teFeedback").focus({preventScroll:true});
+  ie("teFeedback").scrollIntoView({block:"nearest"});
+}
+function TeRenderMissionFeedback(){
+  const item=currentMission(),feedback=missionAttempt.feedback,kind=TeSolved.get(item.id);
+  const box=ie("teFeedback");
+  box.hidden=!kind&&!feedback;
+  if(box.hidden)return;
+  box.classList.toggle("is-ok",Boolean(kind));
+  box.classList.toggle("is-hint",!kind);
+  if(kind){
+    box.textContent=(kind==="guided"?TeTr("Splněno s nápovědou.","Completed with a hint."):TeTr("Mise splněna.","Mission completed."))+" "+TeTr(...item.exp);
+    return;
+  }
+  if(feedback.elementCorrect){
+    box.textContent=TeTr("Prvek sedí. Zkontroluj, zda zvolené zdůvodnění vychází z údajů v zadání, a zkus to znovu.","You chose the right element. Check your reasoning against the data in the question and try again.");
+    return;
+  }
+  const picked=TeEl(missionAttempt.candidate),target=TeEl(item.target);
+  if(item.id==="zs-liquid-metal"){
+    box.textContent=TeTr(Gr(picked)+" není hledaný kov. Porovnej skupenství při 20 °C a zkus jiný kov ze 6. periody.",Gr(picked)+" is not the metal in the question. Compare the states at 20 °C and try another period 6 metal.");
+  }else if(item.choices){
+    box.textContent=TeTr("Zkontroluj údaje v zadání a porovnej vybraný prvek s druhou možností.","Check the data in the question and compare your element with the alternatives.");
+  }else if(picked.period!==target.period){
+    box.textContent=TeTr("Vybraný prvek leží v jiné periodě. Hledej v "+target.period+". periodě.","The selected element is in a different period. Look in period "+target.period+".");
+  }else{
+    box.textContent=TeTr("Perioda souhlasí. Porovnej další podmínky v zadání a zkus jiný prvek.","The period matches. Compare the remaining clues and try another element.");
+  }
 }
 
 function TeRenderFlat(){
@@ -5997,8 +6210,8 @@ function TeRenderFlat(){
       +TeTr("Prostorové zobrazení standardní tabulky IUPAC. Využijte filtry period (1–7) v horní liště nebo okamžité vyhledávání. Klepnutím na libovolný prvek zobrazíte detailní kartu.","Spatial rendering of standard IUPAC table. Use the period filters (1–7) or instant search above. Click any element to inspect its full atomic properties.")
     +'</div>'
     +'<div class="teach-action-bar" style="margin-top:8px;gap:8px;">'
-      +'<button type="button" class="teach-action-btn btn-accent" id="teBackZsFromTable">'+TeTr("Zpět k misím ZŠ","Back to Primary missions")+'</button>'
-      +'<button type="button" class="teach-action-btn btn-accent" id="teBackSsFromTable">'+TeTr("Zpět k misím SŠ","Back to Secondary missions")+'</button>'
+      +'<button type="button" class="teach-action-btn btn-accent" id="teBackZsFromTable">'+TeTr("Zpět k Objeviteli","Back to Explorer")+'</button>'
+      +'<button type="button" class="teach-action-btn btn-accent" id="teBackSsFromTable">'+TeTr("Zpět k Analytikovi","Back to Analyst")+'</button>'
       +'<button type="button" class="teach-action-btn" id="teCloseTable">'+TeTr("Prohlížet celou tabulku","Inspect full table")+'</button>'
     +'</div>'
   +'</div>';
@@ -6010,14 +6223,16 @@ function TeRenderFlat(){
 
 function TeRenderStats(){
   ie("teachModeLabel").textContent=TeTr("Moje skóre","My score");
-  var solvedZs=TeSolved.zs.size,totalZs=TeMissions.zs.length;
-  var solvedSs=TeSolved.ss.size,totalSs=TeMissions.ss.length;
+  const levelStats=missionLevelKeys.map(level=>{
+    const list=TeMissions[level];
+    const count=list.filter(item=>TeSolved.has(item.id)).length;
+    return '<div><strong>'+count+' / '+list.length+'</strong><span>'+TeTr(...missionLevels[level])+'</span></div>';
+  }).join("");
   ie("teachBody").innerHTML='<div class="teach-mission-box">'
     +'<div class="teach-q-main" style="margin-bottom:14px;">'+TeTr("Přehled tvého bádání v prostorové tabulce","Overview of your spatial periodic explorations")+'</div>'
     +'<div class="teach-stats">'
       +'<div><strong>'+TeE.size+'</strong><span>'+TeTr("prozkoumaných prvků z 118","elements explored of 118")+'</span></div>'
-      +'<div><strong>'+solvedZs+' / '+totalZs+'</strong><span>'+TeTr("misí ZŠ splněno","Primary missions solved")+'</span></div>'
-      +'<div><strong>'+solvedSs+' / '+totalSs+'</strong><span>'+TeTr("misí SŠ splněno","Secondary missions solved")+'</span></div>'
+      +levelStats
       +'<div><strong>'+TeP.size+' / 7</strong><span>'+TeTr("navštívených period","periods visited")+'</span></div>'
     +'</div>'
     +'<div style="margin-top:18px;padding-top:14px;border-top:1px solid rgba(137,217,253,.18);">'
@@ -6025,7 +6240,7 @@ function TeRenderStats(){
         +'<strong style="font-size:12px;color:#dceeff;">'+TeTr("Pokrok v tomto zařízení","Progress on this device")+'</strong>'
         +'<span style="font-size:11px;color:#8fa8c2;">'+TeTr("Ukládá se automaticky","Saved automatically")+'</span>'
       +'</div>'
-      +(TeProgressMsg?'<div class="teach-feedback-box '+(TeProgressMsg.ok?'is-ok':'is-hint')+'" style="margin:10px 0 0 0;">'+TeProgressMsg.text+'</div>':'')
+      +(TeProgressMsg?'<div class="teach-feedback-box '+(TeProgressMsg.ok?'is-ok':'is-hint')+'" style="margin:10px 0 0 0;">'+TeTr(...TeProgressMsg.text)+'</div>':'')
       +'<div class="teach-action-bar" style="margin-top:12px;">'
         +'<button type="button" class="teach-action-btn" id="teExportBtn">'+TeTr("Exportovat pokrok","Export progress")+'</button>'
         +'<button type="button" class="teach-action-btn" id="teImportBtn">'+TeTr("Načíst pokrok","Import progress")+'</button>'
@@ -6034,8 +6249,8 @@ function TeRenderStats(){
       +'</div>'
     +'</div>'
     +'<div class="teach-action-bar" style="margin-top:16px;">'
-      +'<button type="button" class="teach-action-btn btn-accent" id="teBackZs">'+TeTr("Pokračovat v misích ZŠ","Continue Primary missions")+'</button>'
-      +'<button type="button" class="teach-action-btn btn-accent" id="teBackSs">'+TeTr("Pokračovat v misích SŠ","Continue Secondary missions")+'</button>'
+      +'<button type="button" class="teach-action-btn btn-accent" id="teBackZs">'+TeTr("Pokračovat jako Objevitel","Continue as Explorer")+'</button>'
+      +'<button type="button" class="teach-action-btn btn-accent" id="teBackSs">'+TeTr("Pokračovat jako Analytik","Continue as Analyst")+'</button>'
       +'<button type="button" class="teach-action-btn" id="teCloseStats">'+TeTr("Zpět do 3D modelu","Back to 3D model")+'</button>'
     +'</div>'
   +'</div>';
@@ -6047,9 +6262,8 @@ function TeRenderStats(){
   ie("teImportFile").onchange=function(){var f=this.files&&this.files[0];this.value="";TeImportProgress(f)};
   ie("teResetBtn").onclick=function(){
     if(!confirm(TeTr("Opravdu vymazat všechny výsledky misí a prozkoumané prvky v tomto zařízení?","Really reset all mission results and explored elements on this device?")))return;
-    TeResetProgress();
-    TeProgressMsg={ok:true,text:TeTr("Pokrok byl vymazán.","Progress was reset.")};
-    TeRenderStats();
+    if(TeResetProgress())TeReportProgress(true,"Pokrok byl vymazán.","Progress was reset.");
+    else TeReportProgress(false,"Pokrok se nepodařilo vymazat.","The browser could not reset progress.");
   };
 }
 
@@ -6070,7 +6284,7 @@ function TePlanes(){var g=ie("flatGrid"),gr=g.getBoundingClientRect(),rows=g.que
  function set(cls,a,b,t,bt){var e=lay.querySelector("."+cls);if(!e)return;e.style.left=a+"px";e.style.width=Math.max(0,b-a)+"px";e.style.top=t+"px";e.style.height=Math.max(0,bt-t)+"px"}
  set("pl-sp",L(1)[0],L(2)[1],top,bot);set("pl-d",L(3)[0],L(12)[1],top,bot);set("pl-p",L(13)[0],L(18)[1],top,bot);
  set("pl-f",L(1)[0],L(15)[1],ra.getBoundingClientRect().top-gr2.top-4,rb.getBoundingClientRect().bottom-gr2.top)}
-function TeTop(on){on=on!==!1;ie("teachModal").classList.toggle("top",on);document.body.classList.toggle("teaching",on);ie("teachScrim").hidden=on||ie("teachModal").hidden;var b=ie("teachToggle");b.setAttribute("aria-label",on?Xe("Rozbalit režim výuky","Expand teaching mode"):Xe("Sbalit režim výuky","Collapse teaching mode"));b.title=b.getAttribute("aria-label");ie("teachModeLabel").textContent=TeLabel()}
+function TeTop(on){on=on!==!1;ie("teachModal").classList.toggle("top",on);document.body.classList.toggle("teaching",on);ie("teachScrim").hidden=on||ie("teachModal").hidden;var b=ie("teachToggle");b.setAttribute("aria-label",on?Xe("Rozbalit režim výuky","Expand teaching mode"):Xe("Sbalit režim výuky","Collapse teaching mode"));b.title=b.getAttribute("aria-label");if(isMissionLevel(TeLast))TeRenderMission();else ie("teachModeLabel").textContent=TeLabel()}
 function TeLabel(){var b=document.querySelector('[data-tm="'+TeLast+'"] strong');return b?b.textContent:Xe("Režim výuky","Teaching mode")}
 function TeFind2(n){TeTop(!0);Bi(n,!1,!0);mx()}
 function TePick2(k){var i=ie("flatSearch");i.value="",TeFind("");TeFlat(false);TeFind2(k)}
@@ -6100,8 +6314,8 @@ function TeRender(m){
   var prevTm = TeLast;
   TeLast=m||TeLast||"zs";
   if(prevTm && prevTm !== TeLast){
-    TeLastFeedback = null;
-    TeHintStep = 0;
+    missionAttempt=newMissionAttempt();
+    invalidateModel();
     if(TeLast!=="stats")TeProgressMsg=null;
   }
   document.querySelectorAll("#teachTabs .teach-tab-btn").forEach(function(b){
@@ -6109,7 +6323,7 @@ function TeRender(m){
     b.classList.toggle("is-active",active);
     b.setAttribute("aria-pressed",String(active));
   });
-  if(TeLast==="zs"||TeLast==="ss"){
+  if(isMissionLevel(TeLast)){
     TeLevel=TeLast;
     TeRenderMission();
   } else if(TeLast==="flat"){
@@ -6127,7 +6341,11 @@ function TeOpen(){
   ie("teachModal").hidden=!1;
   ie("teachScrim").hidden=!1;
   wasHidden&&pushModalState("teach");
-  ie("menu").classList.contains("open")&&In(!1);
+  if(ie("menu").classList.contains("open"))In(false);
+  if(isMissionLevel(TeLast)&&ie("detail").classList.contains("open")){
+    searchDetailOrigin=null;
+    dl();
+  }
   ie("teachClose").focus();
   TeRender(TeLast||"zs");
 }
@@ -6139,6 +6357,8 @@ function TeClose(close){
   ie("teachModal").hidden=!0;
   ie("teachScrim").hidden=!0;
   document.body.classList.remove("teaching");
+  missionAttempt=newMissionAttempt();
+  invalidateModel();
   wasVisible&&popModalState("teach");
 }
 
@@ -6244,7 +6464,7 @@ var btnTableExtrude=ie("btnTableExtrude");if(btnTableExtrude)btnTableExtrude.onc
 var btnIn=ie("btnInsideToggle");if(btnIn)btnIn.onclick=toggleInsideOutside;
 
 }
-function TeInit(){setupMobileErgonomics();ie("teachBtn").onclick=TeOpen;ie("teachToggle").onclick=function(){TeTop(!ie("teachModal").classList.contains("top"))};ie("teachClose").onclick=function(){TeClose(!0)};ie("teachScrim").onclick=function(){TeClose(!0)};ie("flatClose").onclick=function(){TeFlat(false);if(!ie("teachModal").hidden)TeTop(false);};document.querySelectorAll("[data-tm]").forEach(function(b){b.onclick=function(){TeRender(b.dataset.tm)}});addEventListener("keydown",function(e){if(e.key==="Escape"&&!ie("teachModal").hidden){TeClose(!0);e.stopPropagation()}});addEventListener("resize",function(){!ie("flat").hidden&&TePlanes()})}
+function TeInit(){setupMobileErgonomics();ie("teachBtn").onclick=TeOpen;ie("teachToggle").onclick=function(){TeTop(!ie("teachModal").classList.contains("top"))};ie("teachClose").onclick=function(){TeClose(!0)};ie("teachScrim").onclick=function(){TeClose(!0)};ie("flatClose").onclick=function(){TeFlat(false);if(!ie("teachModal").hidden)TeTop(false);};document.querySelectorAll("[data-tm]").forEach(function(b){b.onclick=function(){TeRender(b.dataset.tm)}});addEventListener("resize",function(){!ie("flat").hidden&&TePlanes()})}
 function TeNote(n){TeE.add(n);var t=TeEl(n);if(t){TeP.add(t.period);TeB.add(t.block)}TeSaveProgress()}
 
 var mb=/android|iphone|ipad|ipod|mobile/i.test(navigator.userAgent),ip=null,iu=/iphone|ipad|ipod/i.test(navigator.userAgent)&&matchMedia("(display-mode: standalone)").matches===!1;function up(){ie("install").hidden=!mb;if(!mb)return;ie("installTitle").textContent=Xe("Nainstalovat na plochu","Install on the home screen"),ie("installNote").textContent=Xe("Aplikace funguje i bez internetu.","The app also works offline."),ie("installBtn").hidden=!ip,ie("installSteps").hidden=!iu;for(let i=0;i<4;i++)ie("installSteps").children[i].firstChild.textContent=Xe(["Otevřete v Safari stránku s aplikací.","Klepněte na tlačítko Sdílet.","Zvolte Přidat na plochu.","Potvrďte Přidat."][i],["Open the app page in Safari.","Tap the Share button.","Choose Add to Home Screen.","Confirm Add."][i])}addEventListener("beforeinstallprompt",e=>{mb&&(e.preventDefault(),ip=e,up())});addEventListener("appinstalled",()=>{ip=null,up()});ie("installBtn").onclick=async()=>{if(ip){let e=ip;ip=null,up();e.prompt();await e.userChoice;return}ie("installSteps").hidden=!ie("installSteps").hidden};up();TeInit();setupStudy();setupTableControls();syncSettingsUI();var hadSWController=!!navigator.serviceWorker?.controller;function showUpdateToast(){var t=ie("updateToast");if(!t)return;t.hidden=false;ie("updateToastText").textContent=Xe("Je dostupná nová verze aplikace.","A new version of the app is available.");ie("updateReload").textContent=Xe("Obnovit","Reload");ie("updateDismiss").setAttribute("aria-label",Xe("Zavřít oznámení","Dismiss notification"))}function setupSW(){if(!("serviceWorker" in navigator)||!/^https?:$/.test(location.protocol))return;navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(function(reg){reg.update().catch(function(){})}).catch(function(){});navigator.serviceWorker.addEventListener("controllerchange",function(){if(!navigator.serviceWorker.controller)return;if(hadSWController)showUpdateToast();hadSWController=true})}if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))addEventListener("load",setupSW);ie("updateReload").onclick=function(){location.reload()};ie("updateDismiss").onclick=function(){ie("updateToast").hidden=true};ln();window.Bi=Bi;window.dl=dl;window.mx=mx;window.Oi=Oi;window.TeFlat=TeFlat;window.setSheetSnap=setSheetSnap;window.setFlatBlockFilter=setFlatBlockFilter;window.setViewMode=setViewMode;window.toggleInsideOutside=toggleInsideOutside;window.toggleTableExtrude=toggleTableExtrude;window.TeTop=TeTop;window.TeRender=TeRender;window.TeOpen=TeOpen;window.TeClose=TeClose;window.TeHandleElementClick=TeHandleElementClick;window.tableTileMeshList=tableTileMeshList;window.apply3dTableSearch=apply3dTableSearch;window.__elementaBooted=!0;})();
